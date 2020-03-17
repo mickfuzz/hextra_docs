@@ -4,11 +4,19 @@ subtitle: No. 1 - Autumn Equinox 1991
 date: 2020-03-01
 tags: ["news", "action"]
 ---
-# WORLDWIDE RAINFOREST PROTESTS INTENSIFY!
+# Issue One Links
+
+- [Alpha 101](#alpha-101)
+
+## WORLDWIDE RAINFOREST PROTESTS INTENSIFY!
 
 **As the tribal people of Sarawak continued their brave struggle for their rainforest homelands, activists around the world joined them in solidarity actions to draw attention to the rape of the forests. In 7 western countries and in Sarawak itself western people expressed outrage at the rainforest destruction and human rights abuses in Sarawak.**
 
-<div class="au_article_1" id="3">
+
+
+## Alpha 101 {#alpha-101}
+
+-   Link (with description) to a heading with section number:
 
 ## SOS SARAWAK!
 
@@ -28,9 +36,6 @@ Five activists were arrested outside of the Japanese embassy on the 3rd June aft
 
 Activists were joined by Swiss activist Bruno Manser and David Bellamy at protests during the G7 economic summit.
 
-</div>
-
-<div class="au_article_2" id="5">
 
 ### PENAN DAY - OCTOBER 7th
 
