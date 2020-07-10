@@ -1,4 +1,4 @@
-baseurl = "https://scavengerlabs.flossmanuals.net"
+baseurl = "https://scavengers.flossmanuals.net"
 DefaultContentLanguage = "en"
 #DefaultContentLanguage = "ja"
 title = "Scavenger Labs"

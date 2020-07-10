@@ -2,22 +2,22 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>show on Scavenger Labs</title>
-    <link>https://scavengerlabs.flossmanuals.net/tags/show/</link>
+    <link>https://scavengers.flossmanuals.net/tags/show/</link>
     <description>Recent content in show on Scavenger Labs</description>
     <generator>Hugo -- gohugo.io</generator>
     <managingEditor>admin@scavengerlabs.org.uk (Scavengerlabs)</managingEditor>
     <webMaster>admin@scavengerlabs.org.uk (Scavengerlabs)</webMaster>
     <lastBuildDate>Fri, 10 Jul 2020 00:00:00 +0000</lastBuildDate>
     
-	<atom:link href="https://scavengerlabs.flossmanuals.net/tags/show/index.xml" rel="self" type="application/rss+xml" />
+	<atom:link href="https://scavengers.flossmanuals.net/tags/show/index.xml" rel="self" type="application/rss+xml" />
     
     
     <item>
       <title>Scavengers Stage Show</title>
-      <link>https://scavengerlabs.flossmanuals.net/post/scavengers_stage_show/</link>
+      <link>https://scavengers.flossmanuals.net/post/scavengers_stage_show/</link>
       <pubDate>Fri, 10 Jul 2020 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.flossmanuals.net/post/scavengers_stage_show/</guid>
+      <guid>https://scavengers.flossmanuals.net/post/scavengers_stage_show/</guid>
       <description>In this show Steve Summers demonstrates a selection of upcycled Noisy Toys built from e-waste, we learn about what is inside some everyday electronic items (by breaking them open), where some of the materials come from and where they go to when the thing breaks. Some weighty topics around the human and environmental consequences of disposable electronics, as well as a dash of electromagnetism, but the style is fun and entertaining, with a focus on what we can do to help, and how we can take back the control of our technology.</description>
     </item>
     

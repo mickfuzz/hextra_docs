@@ -2,32 +2,32 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>action on Scavenger Labs</title>
-    <link>https://scavengerlabs.flossmanuals.net/tags/action/</link>
+    <link>https://scavengers.flossmanuals.net/tags/action/</link>
     <description>Recent content in action on Scavenger Labs</description>
     <generator>Hugo -- gohugo.io</generator>
     <managingEditor>admin@scavengerlabs.org.uk (Scavengerlabs)</managingEditor>
     <webMaster>admin@scavengerlabs.org.uk (Scavengerlabs)</webMaster>
     <lastBuildDate>Sun, 01 Mar 2020 00:00:00 +0000</lastBuildDate>
     
-	<atom:link href="https://scavengerlabs.flossmanuals.net/tags/action/index.xml" rel="self" type="application/rss+xml" />
+	<atom:link href="https://scavengers.flossmanuals.net/tags/action/index.xml" rel="self" type="application/rss+xml" />
     
     
     <item>
       <title>EFAU Issue One</title>
-      <link>https://scavengerlabs.flossmanuals.net/post/1_issue1/</link>
+      <link>https://scavengers.flossmanuals.net/post/1_issue1/</link>
       <pubDate>Sun, 01 Mar 2020 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.flossmanuals.net/post/1_issue1/</guid>
+      <guid>https://scavengers.flossmanuals.net/post/1_issue1/</guid>
       <description>Issue One Links  Alpha 101  WORLDWIDE RAINFOREST PROTESTS INTENSIFY! As the tribal people of Sarawak continued their brave struggle for their rainforest homelands, activists around the world joined them in solidarity actions to draw attention to the rape of the forests. In 7 western countries and in Sarawak itself western people expressed outrage at the rainforest destruction and human rights abuses in Sarawak.
 Alpha 101  Link (with description) to a heading with section number:  SOS SARAWAK!</description>
     </item>
     
     <item>
       <title>New post with EFAU Content</title>
-      <link>https://scavengerlabs.flossmanuals.net/post/2_test_efau_post/</link>
+      <link>https://scavengers.flossmanuals.net/post/2_test_efau_post/</link>
       <pubDate>Sat, 29 Feb 2020 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.flossmanuals.net/post/2_test_efau_post/</guid>
+      <guid>https://scavengers.flossmanuals.net/post/2_test_efau_post/</guid>
       <description>You can write regular markdown here and Hugo will automatically convert it to a nice webpage. I strongly encourage you to take 5 minutes to learn how to write in markdown - it&amp;rsquo;ll teach you how to transform regular text into bold/italics/headings/tables/etc.
 The Debt Crisis 10th May Three banks in Leicester were the focus for protests about the High Street Banks’ involvement in the continuing 3rd World Debt Crisis. About 60 activists dressed as chickens, parrots, tomatoes, and various other animals and vegetables wandered into Lloyds, Barclays and Midland and chained themselves inside the banks.</description>
     </item>
