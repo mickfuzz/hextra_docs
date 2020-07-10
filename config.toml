@@ -46,7 +46,7 @@ homeTitle = "Scavenger Labs" # Set a different text for the header on the home p
 
 [Author]
   name = "Scavengerlabs"
-  website = "scavengerlabs.flossmanuals.net"
+  website = "http://scavengerlabs.flossmanuals.net"
   email = "admin@scavengerlabs.org.uk"
   facebook = "scavengerlabs"
   github = "flossmanuals"
