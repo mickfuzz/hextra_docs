@@ -1,7 +1,7 @@
-baseurl = "https://efau.flossmanuals.net"
+baseurl = "https://scavengerlabs.flossmanuals.net"
 DefaultContentLanguage = "en"
 #DefaultContentLanguage = "ja"
-title = "Earth First Action Update"
+title = "Scavenger Labs"
 theme = "beautifulhugo"
 metaDataFormat = "yaml"
 pygmentsStyle = "trac"
@@ -14,8 +14,8 @@ pygmentsCodefencesGuessSyntax = true
 #googleAnalytics = "XXX"
 
 [Params]
-homeTitle = "Earth First Action Update" # Set a different text for the header on the home page
-  subtitle = "EFAU subtitle text"
+homeTitle = "Scavenger Labs" # Set a different text for the header on the home page
+  subtitle = "Hands on tinkering to build a feeling of empowerment and possibility about technology"
   mainSections = ["post","posts"]
   logo = "img/avatar-icon.png" # Expecting square dimensions
   favicon = "img/favicon.ico"
@@ -45,8 +45,8 @@ homeTitle = "Earth First Action Update" # Set a different text for the header on
 #  desc = "Hexagon"
 
 [Author]
-  name = "EFAU"
-  website = "efau.flossmanuals.net"
+  name = "Scavengerlabs"
+  website = "scavengerlabs.flossmanuals.net"
   email = "admin@scavengerlabs.org.uk"
   facebook = "scavengerlabs"
   github = "flossmanuals"
