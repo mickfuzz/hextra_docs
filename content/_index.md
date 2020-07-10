@@ -1,2 +1,2 @@
-## About EFAU in a Nut Shell
-Hi Folks. A starting comment about EFAU - what you need to know.  Edit `/content/_index.md` to change what appears here. Delete `/content/_index.md` if you don't want any content here.
+## About Scavenger Labs in a Nut Shell
+We create workshops and educational materials to demystify science, engineering and communication technology. We promote hands on tinkering to build a feeling of empowerment and possibility about technology and to kick start conversations on environmental and ethical approaches.
