@@ -96,6 +96,21 @@ homeTitle = "Scavenger Labs" # Set a different text for the header on the home p
     weight = 1
 
     [[menu.main]]
+        identifier = "projects"
+        name = "Projects"
+        weight = 2
+
+    [[menu.main]]
+        parent = "projects"
+        name = "Making Change #iwill"
+        url = "post/making_change_project"
+        weight = 1
+    [[menu.main]]
+        parent = "projects"
+        name = "Repair Cafe"
+        url = "page/repair_cafe"
+        weight = 1
+    [[menu.main]]
         identifier = "workshops"
         name = "Workshops"
         weight = 2
