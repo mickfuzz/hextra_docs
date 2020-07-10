@@ -85,27 +85,28 @@ homeTitle = "Scavenger Labs" # Set a different text for the header on the home p
     weight = 3
 
 [[menu.main]]
-    identifier = "samples"
-    name = "Samples"
+    identifier = "events"
+    name = "Events"
     weight = 2
 
 [[menu.main]]
-    parent = "samples"
-    name = "Big Image Sample"
-    url = "post/2017-03-07-bigimg-sample"
+    parent = "events"
+    name = "Scavengers Stage Show"
+    url = "post/scavengers_stage_show"
     weight = 1
 
-[[menu.main]]
-    parent = "samples"
-    name = "Math Sample"
-    url = "post/2017-03-05-math-sample"
-    weight = 2
+    [[menu.main]]
+        identifier = "workshops"
+        name = "Workshops"
+        weight = 2
 
-[[menu.main]]
-    parent = "samples"
-    name = "Code Sample"
-    url = "post/2016-03-08-code-sample"
-    weight = 3
+    [[menu.main]]
+        parent = "workshops"
+        name = "Summary of Workshops"
+        url = "page/about"
+        weight = 1
+
+
 
 [[menu.main]]
     name = "Tags"
