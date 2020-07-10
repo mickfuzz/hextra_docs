@@ -108,7 +108,7 @@ homeTitle = "Scavenger Labs" # Set a different text for the header on the home p
     [[menu.main]]
         parent = "projects"
         name = "Repair Cafe"
-        url = "page/repair_cafe"
+        url = "tags/repair-cafe"
         weight = 1
     [[menu.main]]
         identifier = "workshops"

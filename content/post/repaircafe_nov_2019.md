@@ -1,8 +1,8 @@
 ---
 title: PR - Todmorden Repair Cafe
-subtitle: learn about what is inside some everyday electronic items
+subtitle: A repair cafe is when volunteers come together to fix visitors' things
 date: 2019-10-06
-tags: ["scavengerlabs", "making Change", "repair cafe"]
+tags: ["scavengerlabs", "Making Change", "repair cafe"]
 ---
 
 ## <span class="c1">Todmorden Repair Cafe </span>
@@ -19,7 +19,7 @@ tags: ["scavengerlabs", "making Change", "repair cafe"]
 <span class="c4">Find out more at</span> <span class="c4 c5">[repaircafe.org](https://www.google.com/url?q=http://repaircafe.org&sa=D&ust=1594394235953000&usg=AOvVaw0pT0RGeXUHDiIl9A6vkVdm)</span> <span class="c4"></span><span class="c4">- or our facebook page -</span> <span class="c5 c4">[https://www.facebook.com/todrepaircafe](https://www.google.com/url?q=https://www.facebook.com/todrepaircafe&sa=D&ust=1594394235954000&usg=AOvVaw1WojAWJ0J0n9C1uCgKGomo)</span>
 
 <span class="c7 c4"></span>
-
+<!--more-->
 <span class="c7 c4">12:00 - 15:00 - Repair Cafe</span>
 
 <span class="c7 c4">15:00 - 16:00 - Open meeting about doing a regular repair cafe  
