@@ -7,7 +7,7 @@
     <generator>Hugo -- gohugo.io</generator>
     <managingEditor>admin@scavengerlabs.org.uk (Scavengerlabs)</managingEditor>
     <webMaster>admin@scavengerlabs.org.uk (Scavengerlabs)</webMaster>
-    <lastBuildDate>Sat, 26 Oct 2019 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 03 Jul 2020 00:00:00 +0000</lastBuildDate>
     
 	<atom:link href="https://scavengers.flossmanuals.net/tags/report/index.xml" rel="self" type="application/rss+xml" />
     
@@ -15,10 +15,12 @@
     <item>
       <title>The Global E-waste Monitor 2020</title>
       <link>https://scavengers.flossmanuals.net/links/globalewaste/</link>
-      <pubDate>Sat, 26 Oct 2019 00:00:00 +0000</pubDate>
+      <pubDate>Fri, 03 Jul 2020 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
       <guid>https://scavengers.flossmanuals.net/links/globalewaste/</guid>
-      <description>The Global E-waste Monitor 2020 Quantities, flows and the circular economy potential</description>
+      <description>The Global E-waste Monitor 2020 Quantities, flows and the circular economy potential
+Article in the Verge
+Article in the Guardian</description>
     </item>
     
   </channel>
