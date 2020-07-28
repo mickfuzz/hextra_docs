@@ -6,7 +6,7 @@ comments: false
 
 ## Unmaking
 
-![Unmaking at Bridge Rectifier](images/unmaking_pilot.jpg)
+![Unmaking at Bridge Rectifier](/page/images/unmaking_pilot.jpg)
 
 Screwdrivers in hand we will take apart old computers and other electrical cadavers and find the treasure inside, and then we learn how to easily and safely turn it into mechanical, acoustic and electromagnetic instruments that we use to make glorious noise machines.
 
