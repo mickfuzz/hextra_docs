@@ -1,7 +1,7 @@
 ---
 title: "Report from Green Alliance on Circular Economy"
 date: 2020-07-05
-tags: ["campaign", "report", "circular economy"]
+tags: ["campaign", "report", "circular economy", "waste"]
 description: "Report from Green Alliance on Circular Economy"
 draft: false
 ---

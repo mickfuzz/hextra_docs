@@ -1,7 +1,7 @@
 ---
 title: "Restart Campaigns for Right to Repair"
 date: 2019-10-26
-tags: ["campaign", "link", "restart"]
+tags: ["campaign", "link", "restart", "waste"]
 description: "The Restart Project helps people learn how to repair their broken electronic"
 draft: false
 ---

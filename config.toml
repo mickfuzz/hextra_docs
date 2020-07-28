@@ -106,12 +106,23 @@ homeTitle = "Scavenger Labs" # Set a different text for the header on the home p
         name = "Repair Cafe"
         url = "tags/repair-cafe"
         weight = 1
+    [[menu.main]]
+        parent = "projects"
+        name = "Unmaking"
+        url = "page/unmaking"
+        weight = 1
+    [[menu.main]]
+        parent = "projects"
+        name = "Waste Awareness"
+        url = "tags/waste"
+        weight = 1
+
 [[menu.main]]
         identifier = "workshops"
         name = "Workshops"
         weight = 3
 
-    [[menu.main]]
+  [[menu.main]]
         parent = "workshops"
         name = "Summary of Workshops"
         url = "page/about"

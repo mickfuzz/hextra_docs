@@ -7,15 +7,24 @@
     <generator>Hugo -- gohugo.io</generator>
     <managingEditor>admin@scavengerlabs.org.uk (Scavengerlabs)</managingEditor>
     <webMaster>admin@scavengerlabs.org.uk (Scavengerlabs)</webMaster>
-    <lastBuildDate>Fri, 10 Jul 2020 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 28 Jul 2020 00:00:00 +0000</lastBuildDate>
     
 	<atom:link href="https://scavengers.flossmanuals.net/tags/index.xml" rel="self" type="application/rss+xml" />
     
     
     <item>
+      <title>making Change</title>
+      <link>https://scavengers.flossmanuals.net/tags/making-change/</link>
+      <pubDate>Tue, 28 Jul 2020 00:00:00 +0000</pubDate>
+      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
+      <guid>https://scavengers.flossmanuals.net/tags/making-change/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>scavengerlabs</title>
       <link>https://scavengers.flossmanuals.net/tags/scavengerlabs/</link>
-      <pubDate>Fri, 10 Jul 2020 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 28 Jul 2020 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
       <guid>https://scavengers.flossmanuals.net/tags/scavengerlabs/</guid>
       <description></description>
@@ -54,6 +63,15 @@
       <pubDate>Sun, 05 Jul 2020 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
       <guid>https://scavengers.flossmanuals.net/tags/report/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>waste</title>
+      <link>https://scavengers.flossmanuals.net/tags/waste/</link>
+      <pubDate>Sun, 05 Jul 2020 00:00:00 +0000</pubDate>
+      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
+      <guid>https://scavengers.flossmanuals.net/tags/waste/</guid>
       <description></description>
     </item>
     
@@ -108,15 +126,6 @@
       <pubDate>Sat, 26 Oct 2019 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
       <guid>https://scavengers.flossmanuals.net/tags/restart/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>making Change</title>
-      <link>https://scavengers.flossmanuals.net/tags/making-change/</link>
-      <pubDate>Sun, 06 Oct 2019 00:00:00 +0000</pubDate>
-      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengers.flossmanuals.net/tags/making-change/</guid>
       <description></description>
     </item>
     

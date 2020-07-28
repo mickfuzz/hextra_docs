@@ -1,7 +1,7 @@
 ---
 title: "The Global E-waste Monitor 2020"
 date: 2020-07-03
-tags: ["campaign", "report", "global ewaste"]
+tags: ["campaign", "report", "global ewaste", "waste"]
 description: "https://globalewaste.org/publications/"
 draft: false
 ---

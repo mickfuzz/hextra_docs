@@ -3,24 +3,44 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   
   <url>
+    <loc>https://scavengers.flossmanuals.net/post/waste-awareness-overview/</loc>
+    <lastmod>2020-05-10T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
     <loc>https://scavengers.flossmanuals.net/links/</loc>
     <lastmod>2020-07-05T00:00:00+00:00</lastmod>
   </url>
   
   <url>
     <loc>https://scavengers.flossmanuals.net/</loc>
-    <lastmod>2020-07-10T00:00:00+00:00</lastmod>
+    <lastmod>2020-07-28T00:00:00+00:00</lastmod>
     <priority>0</priority>
   </url>
   
   <url>
+    <loc>https://scavengers.flossmanuals.net/tags/making-change/</loc>
+    <lastmod>2020-07-28T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://scavengers.flossmanuals.net/post/making_change_project_update/</loc>
+    <lastmod>2020-07-28T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
     <loc>https://scavengers.flossmanuals.net/post/</loc>
-    <lastmod>2020-07-10T00:00:00+00:00</lastmod>
+    <lastmod>2020-07-28T00:00:00+00:00</lastmod>
   </url>
   
   <url>
     <loc>https://scavengers.flossmanuals.net/tags/scavengerlabs/</loc>
-    <lastmod>2020-07-10T00:00:00+00:00</lastmod>
+    <lastmod>2020-07-28T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://scavengers.flossmanuals.net/tags/</loc>
+    <lastmod>2020-07-28T00:00:00+00:00</lastmod>
   </url>
   
   <url>
@@ -30,11 +50,6 @@
   
   <url>
     <loc>https://scavengers.flossmanuals.net/tags/show/</loc>
-    <lastmod>2020-07-10T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>https://scavengers.flossmanuals.net/tags/</loc>
     <lastmod>2020-07-10T00:00:00+00:00</lastmod>
   </url>
   
@@ -55,6 +70,11 @@
   
   <url>
     <loc>https://scavengers.flossmanuals.net/links/circulareconomy_ga/</loc>
+    <lastmod>2020-07-05T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://scavengers.flossmanuals.net/tags/waste/</loc>
     <lastmod>2020-07-05T00:00:00+00:00</lastmod>
   </url>
   
@@ -106,11 +126,6 @@
   <url>
     <loc>https://scavengers.flossmanuals.net/post/repair_cafe_nov_2019_photos/</loc>
     <lastmod>2019-10-23T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>https://scavengers.flossmanuals.net/tags/making-change/</loc>
-    <lastmod>2019-10-06T00:00:00+00:00</lastmod>
   </url>
   
   <url>
@@ -188,6 +203,10 @@
   
   <url>
     <loc>https://scavengers.flossmanuals.net/page/</loc>
+  </url>
+  
+  <url>
+    <loc>https://scavengers.flossmanuals.net/page/unmaking/</loc>
   </url>
   
 </urlset>
