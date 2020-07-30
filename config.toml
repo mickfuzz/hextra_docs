@@ -109,7 +109,7 @@ homeTitle = "Scavenger Labs" # Set a different text for the header on the home p
     [[menu.main]]
         parent = "projects"
         name = "Unmaking"
-        url = "page/unmaking"
+        url = "unmaking"
         weight = 1
     [[menu.main]]
         parent = "projects"

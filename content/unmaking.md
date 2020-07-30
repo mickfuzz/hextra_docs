@@ -10,7 +10,7 @@ Like Making things, but the other way around
 
 
 
-![Unmaking photo ](post/images/unmaking/NT-Scv-Thrift17-4439-web.jpg)
+![Unmaking photo ](/post/images/unmaking/NT-Scv-Thrift17-4439-web.jpg)
 
 
 
@@ -24,7 +24,7 @@ Jump down to our Guide to Unmaking HERE. Avoid the hazards are reap the rewards.
 
 We are producing a short video ‘the Art of Unmaking’ in association with the Festival of Thrift Upcycled 2020 which will be released as part of the festival September 12-13. Check back here for the link.
 
-![Unmaking photo ](post/images/unmaking/NT-Scv-Thrift17-4456-web.jpg)
+![Unmaking photo ](/post/images/unmaking/NT-Scv-Thrift17-4456-web.jpg)
 
 
 **What?**
