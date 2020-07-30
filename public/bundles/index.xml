@@ -2,22 +2,22 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Bundles on Scavenger Labs</title>
-    <link>https://scavengers.flossmanuals.net/bundles/</link>
+    <link>https://scavengerlabs.org.uk/bundles/</link>
     <description>Recent content in Bundles on Scavenger Labs</description>
     <generator>Hugo -- gohugo.io</generator>
     <managingEditor>admin@scavengerlabs.org.uk (Scavengerlabs)</managingEditor>
     <webMaster>admin@scavengerlabs.org.uk (Scavengerlabs)</webMaster>
     <lastBuildDate>Fri, 20 Feb 2015 00:00:00 +0000</lastBuildDate>
     
-	<atom:link href="https://scavengers.flossmanuals.net/bundles/index.xml" rel="self" type="application/rss+xml" />
+	<atom:link href="https://scavengerlabs.org.uk/bundles/index.xml" rel="self" type="application/rss+xml" />
     
     
     <item>
       <title>Test markdown</title>
-      <link>https://scavengers.flossmanuals.net/bundles/my-bundle-test/</link>
+      <link>https://scavengerlabs.org.uk/bundles/my-bundle-test/</link>
       <pubDate>Fri, 20 Feb 2015 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengers.flossmanuals.net/bundles/my-bundle-test/</guid>
+      <guid>https://scavengerlabs.org.uk/bundles/my-bundle-test/</guid>
       <description>You can write regular markdown here and Hugo will automatically convert it to a nice webpage. I strongly encourage you to take 5 minutes to learn how to write in markdown - it&amp;rsquo;ll teach you how to transform regular text into bold/italics/headings/tables/etc.
 Here is some bold text
 Here is a secondary heading Here&amp;rsquo;s a useless table:

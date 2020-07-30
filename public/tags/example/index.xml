@@ -2,22 +2,22 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>example on Scavenger Labs</title>
-    <link>https://scavengers.flossmanuals.net/tags/example/</link>
+    <link>https://scavengerlabs.org.uk/tags/example/</link>
     <description>Recent content in example on Scavenger Labs</description>
     <generator>Hugo -- gohugo.io</generator>
     <managingEditor>admin@scavengerlabs.org.uk (Scavengerlabs)</managingEditor>
     <webMaster>admin@scavengerlabs.org.uk (Scavengerlabs)</webMaster>
     <lastBuildDate>Wed, 20 Feb 2019 00:00:00 +0000</lastBuildDate>
     
-	<atom:link href="https://scavengers.flossmanuals.net/tags/example/index.xml" rel="self" type="application/rss+xml" />
+	<atom:link href="https://scavengerlabs.org.uk/tags/example/index.xml" rel="self" type="application/rss+xml" />
     
     
     <item>
       <title>Test markdown</title>
-      <link>https://scavengers.flossmanuals.net/sample-templates/1_template/</link>
+      <link>https://scavengerlabs.org.uk/sample-templates/1_template/</link>
       <pubDate>Wed, 20 Feb 2019 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengers.flossmanuals.net/sample-templates/1_template/</guid>
+      <guid>https://scavengerlabs.org.uk/sample-templates/1_template/</guid>
       <description>You can write regular markdown here and Hugo will automatically convert it to a nice webpage. I strongly encourage you to take 5 minutes to learn how to write in markdown - it&amp;rsquo;ll teach you how to transform regular text into bold/italics/headings/tables/etc.
 Here is some bold text
 Here is a secondary heading Here&amp;rsquo;s a useless table:
@@ -26,10 +26,10 @@ Here is a secondary heading Here&amp;rsquo;s a useless table:
     
     <item>
       <title>Photoswipe Gallery Sample</title>
-      <link>https://scavengers.flossmanuals.net/sample-templates/2017-03-20-photoswipe-gallery-sample/</link>
+      <link>https://scavengerlabs.org.uk/sample-templates/2017-03-20-photoswipe-gallery-sample/</link>
       <pubDate>Mon, 20 Mar 2017 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengers.flossmanuals.net/sample-templates/2017-03-20-photoswipe-gallery-sample/</guid>
+      <guid>https://scavengerlabs.org.uk/sample-templates/2017-03-20-photoswipe-gallery-sample/</guid>
       <description>&lt;p&gt;Beautiful Hugo adds a few custom shortcodes created by &lt;a href=&#34;https://www.liwen.id.au/heg/&#34;&gt;Li-Wen Yip&lt;/a&gt; and &lt;a href=&#34;https://github.com/GjjvdBurg/HugoPhotoSwipe&#34;&gt;Gert-Jan van den Berg&lt;/a&gt; for making galleries with &lt;a href=&#34;http://photoswipe.com&#34;&gt;PhotoSwipe&lt;/a&gt; .&lt;/p&gt;
 
 
@@ -37,13 +37,13 @@ Here is a secondary heading Here&amp;rsquo;s a useless table:
 &lt;div class=&#34;gallery caption-position-bottom caption-effect-fade hover-effect-zoom hover-transition&#34; itemscope itemtype=&#34;http://schema.org/ImageGallery&#34;&gt;
 	  
   
-&lt;link rel=&#34;stylesheet&#34; href=&#34;https://scavengers.flossmanuals.net/css/hugo-easy-gallery.css&#34; /&gt;
+&lt;link rel=&#34;stylesheet&#34; href=&#34;https://scavengerlabs.org.uk/css/hugo-easy-gallery.css&#34; /&gt;
 &lt;div class=&#34;box&#34; &gt;
   &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
-    &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;https://scavengers.flossmanuals.net/img/hexagon-thumb.jpg&#39;);&#34;&gt;
-      &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengers.flossmanuals.net/img/hexagon-thumb.jpg&#34; alt=&#34;/img/hexagon-thumb.jpg&#34;/&gt;
+    &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;https://scavengerlabs.org.uk/img/hexagon-thumb.jpg&#39;);&#34;&gt;
+      &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org.uk/img/hexagon-thumb.jpg&#34; alt=&#34;/img/hexagon-thumb.jpg&#34;/&gt;
     &lt;/div&gt;
-    &lt;a href=&#34;https://scavengers.flossmanuals.net/img/hexagon.jpg&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
+    &lt;a href=&#34;https://scavengerlabs.org.uk/img/hexagon.jpg&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
   &lt;/figure&gt;
 &lt;/div&gt;
 
@@ -51,10 +51,10 @@ Here is a secondary heading Here&amp;rsquo;s a useless table:
 
 &lt;div class=&#34;box&#34; &gt;
   &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
-    &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;https://scavengers.flossmanuals.net/img/sphere-thumb.jpg&#39;);&#34;&gt;
-      &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengers.flossmanuals.net/img/sphere-thumb.jpg&#34; alt=&#34;Sphere&#34;/&gt;
+    &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;https://scavengerlabs.org.uk/img/sphere-thumb.jpg&#39;);&#34;&gt;
+      &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org.uk/img/sphere-thumb.jpg&#34; alt=&#34;Sphere&#34;/&gt;
     &lt;/div&gt;
-    &lt;a href=&#34;https://scavengers.flossmanuals.net/img/sphere.jpg&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
+    &lt;a href=&#34;https://scavengerlabs.org.uk/img/sphere.jpg&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
       &lt;figcaption&gt;
           &lt;p&gt;Sphere&lt;/p&gt;
       &lt;/figcaption&gt;
@@ -65,10 +65,10 @@ Here is a secondary heading Here&amp;rsquo;s a useless table:
 
 &lt;div class=&#34;box&#34; &gt;
   &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
-    &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;https://scavengers.flossmanuals.net/img/triangle-thumb.jpg&#39;);&#34;&gt;
-      &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengers.flossmanuals.net/img/triangle-thumb.jpg&#34; alt=&#34;This is a long comment about a triangle&#34;/&gt;
+    &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;https://scavengerlabs.org.uk/img/triangle-thumb.jpg&#39;);&#34;&gt;
+      &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org.uk/img/triangle-thumb.jpg&#34; alt=&#34;This is a long comment about a triangle&#34;/&gt;
     &lt;/div&gt;
-    &lt;a href=&#34;https://scavengers.flossmanuals.net/img/triangle.jpg&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
+    &lt;a href=&#34;https://scavengerlabs.org.uk/img/triangle.jpg&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
       &lt;figcaption&gt;
           &lt;p&gt;Triangle&lt;/p&gt;
       &lt;/figcaption&gt;
@@ -81,19 +81,19 @@ Here is a secondary heading Here&amp;rsquo;s a useless table:
     
     <item>
       <title>Big Image Sample</title>
-      <link>https://scavengers.flossmanuals.net/sample-templates/2017-03-07-bigimg-sample/</link>
+      <link>https://scavengerlabs.org.uk/sample-templates/2017-03-07-bigimg-sample/</link>
       <pubDate>Tue, 07 Mar 2017 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengers.flossmanuals.net/sample-templates/2017-03-07-bigimg-sample/</guid>
+      <guid>https://scavengerlabs.org.uk/sample-templates/2017-03-07-bigimg-sample/</guid>
       <description>&lt;p&gt;The image banners at the top of the page are refered to as &amp;ldquo;bigimg&amp;rdquo; in this theme. They are optional, and one more more can be specified. If more than one is specified, the images rotate every 10 seconds. In the front matter, bigimgs are specified using an array of hashes.&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>Test markdown</title>
-      <link>https://scavengers.flossmanuals.net/bundles/my-bundle-test/</link>
+      <link>https://scavengerlabs.org.uk/bundles/my-bundle-test/</link>
       <pubDate>Fri, 20 Feb 2015 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengers.flossmanuals.net/bundles/my-bundle-test/</guid>
+      <guid>https://scavengerlabs.org.uk/bundles/my-bundle-test/</guid>
       <description>You can write regular markdown here and Hugo will automatically convert it to a nice webpage. I strongly encourage you to take 5 minutes to learn how to write in markdown - it&amp;rsquo;ll teach you how to transform regular text into bold/italics/headings/tables/etc.
 Here is some bold text
 Here is a secondary heading Here&amp;rsquo;s a useless table:
@@ -102,10 +102,10 @@ Here is a secondary heading Here&amp;rsquo;s a useless table:
     
     <item>
       <title>Test markdown</title>
-      <link>https://scavengers.flossmanuals.net/sample-templates/2015-02-20-test-markdown/</link>
+      <link>https://scavengerlabs.org.uk/sample-templates/2015-02-20-test-markdown/</link>
       <pubDate>Fri, 20 Feb 2015 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengers.flossmanuals.net/sample-templates/2015-02-20-test-markdown/</guid>
+      <guid>https://scavengerlabs.org.uk/sample-templates/2015-02-20-test-markdown/</guid>
       <description>You can write regular markdown here and Hugo will automatically convert it to a nice webpage. I strongly encourage you to take 5 minutes to learn how to write in markdown - it&amp;rsquo;ll teach you how to transform regular text into bold/italics/headings/tables/etc.
 Here is some bold text
 Here is a secondary heading Here&amp;rsquo;s a useless table:
