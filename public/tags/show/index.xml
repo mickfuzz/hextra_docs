@@ -2,23 +2,23 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>show on Scavenger Labs</title>
-    <link>https://scavengerlabs.org.uk/tags/show/</link>
+    <link>https://scavengerlabs.org/tags/show/</link>
     <description>Recent content in show on Scavenger Labs</description>
     <generator>Hugo -- gohugo.io</generator>
     <managingEditor>admin@scavengerlabs.org.uk (Scavengerlabs)</managingEditor>
     <webMaster>admin@scavengerlabs.org.uk (Scavengerlabs)</webMaster>
     <lastBuildDate>Fri, 10 Jul 2020 00:00:00 +0000</lastBuildDate>
     
-	<atom:link href="https://scavengerlabs.org.uk/tags/show/index.xml" rel="self" type="application/rss+xml" />
+	<atom:link href="https://scavengerlabs.org/tags/show/index.xml" rel="self" type="application/rss+xml" />
     
     
     <item>
       <title>Scavengers Stage Show</title>
-      <link>https://scavengerlabs.org.uk/post/scavengers_stage_show/</link>
+      <link>https://scavengerlabs.org/post/scavengers_stage_show/</link>
       <pubDate>Fri, 10 Jul 2020 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org.uk/post/scavengers_stage_show/</guid>
-      <description>&lt;p&gt;&lt;img src=&#34;https://scavengerlabs.org.uk/post/images/showweb-300x200.jpg&#34; alt=&#34;Show&#34;&gt;&lt;/p&gt;
+      <guid>https://scavengerlabs.org/post/scavengers_stage_show/</guid>
+      <description>&lt;p&gt;&lt;img src=&#34;https://scavengerlabs.org/post/images/showweb-300x200.jpg&#34; alt=&#34;Show&#34;&gt;&lt;/p&gt;
 &lt;p&gt;In this show Steve Summers demonstrates a selection of upcycled Noisy Toys built from e-waste, we learn about what is inside some everyday electronic items (by breaking them open), where some of the materials come from and where they go to when the thing breaks. Some weighty topics around the human and environmental consequences of disposable electronics, as well as a dash of electromagnetism, but the style is fun and entertaining, with a focus on what we can do to help, and how we can take back the control of our technology.&lt;/p&gt;</description>
     </item>
     
