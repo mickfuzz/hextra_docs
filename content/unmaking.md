@@ -6,17 +6,11 @@ comments: false
 
 **Unmaking**
 
-Like Making things, but the other way around
-
-
 
 ![Unmaking photo ](/post/images/unmaking/NT-Scv-Thrift17-4439-web.jpg)
 
 
-
 We didn’t invent this- people have been dismantling things as long as they have been mantling them. We did invent the term ‘Unmaking’ so it’s only fair that we should get all of the credit, because that’s what branding is all about.
-
-
 
 **How?**
 
