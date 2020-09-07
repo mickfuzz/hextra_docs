@@ -111,3 +111,5 @@ It is very important that you take e-waste that you don’t use to the WEEE sect
 <span style="text-decoration:underline;">Genuine waste</span>
 
 If we break something that could have been repaired and used by someone then we are contributing to global e-waste ourselves. There is a lot of grey area here: an old computer could potentially be fixed up, but will anyone actually want it? As designed obsolescence ensures that older machines will not run updated apps and software, it is often the case with digital technology the hardware could work for years but would still be obsolete very soon after manufacture.
+
+![Unmaking photo ](/link/images/unmaking/PICT0026.jpg)
