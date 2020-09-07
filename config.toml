@@ -88,7 +88,7 @@ homeTitle = "Scavenger Labs" # Set a different text for the header on the home p
     [[menu.main]]
     parent = "events"
     name = "500 Million Tons"
-    url = "post/50MillionTons"
+    url = "post/50milliontons"
     weight = 1
     [[menu.main]]
     parent = "events"
