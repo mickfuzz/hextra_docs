@@ -1,3 +1,7 @@
+title: UnMaking with Scavenger Labs
+subtitle: Like making things, but the other way around.
+comments: false
+
 Electronic Waste
 More than 50 Million tons of e-waste was produced globally last year.
 More than ever before, more than expected, with more predicted every year:
