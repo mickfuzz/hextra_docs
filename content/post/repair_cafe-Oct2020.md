@@ -8,15 +8,15 @@ tags: ["scavengerlabs", "Making Change", "repair cafe"]
 ## <span class="c1">Todmorden Repair Cafe </span>
 
 
-<span class="c7 c12">23rd Nov - 12.00 - 16.00</span>
+<span class="c7 c12">3rd Oct 2020 - 12.00 - 15.45</span>
 
-<span class="c7 c4">Free Event at the Masonic Hall, White Hart Fold near Train Station.</span>
+<span class="c7 c4">Free Event at Todmorden Cricket Club.</span>
 
 <span class="c7 c18"></span>
 
 <span class="c7 c4">A repair cafe is when volunteers come together to fix visitors things in a friendly cafe style setting. You can even just come along for a brew and a chat.</span>
 
-<span class="c4">Find out more at</span> <span class="c4 c5">[repaircafe.org](https://www.google.com/url?q=http://repaircafe.org&sa=D&ust=1594394235953000&usg=AOvVaw0pT0RGeXUHDiIl9A6vkVdm)</span> <span class="c4"></span><span class="c4">- or our facebook page -</span> <span class="c5 c4">[https://www.facebook.com/todrepaircafe](https://www.google.com/url?q=https://www.facebook.com/todrepaircafe&sa=D&ust=1594394235954000&usg=AOvVaw1WojAWJ0J0n9C1uCgKGomo)</span>
+<span class="c4">Find out more at</span> <span class="c4 c5">[repaircafe.org](https://www.google.com/url?q=http://repaircafe.org&sa=D&ust=1594394235953000&usg=AOvVaw0pT0RGeXUHDiIl9A6vkVdm)</span> <span class="c4"></span><span class="c4">- or our facebook page -</span> <span class="c5 c4">[https://www.facebook.com/todrepaircafe](https://www.google.com/url?q=https://https://www.facebook.com/events/1431567547049288/)</span>
 
 <span class="c7 c4"></span>
 <!--more-->
