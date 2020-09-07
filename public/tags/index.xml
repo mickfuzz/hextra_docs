@@ -7,10 +7,28 @@
     <generator>Hugo -- gohugo.io</generator>
     <managingEditor>admin@scavengerlabs.org.uk (Scavengerlabs)</managingEditor>
     <webMaster>admin@scavengerlabs.org.uk (Scavengerlabs)</webMaster>
-    <lastBuildDate>Tue, 28 Jul 2020 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Sep 2020 00:00:00 +0000</lastBuildDate>
     
 	<atom:link href="https://scavengerlabs.org/tags/index.xml" rel="self" type="application/rss+xml" />
     
+    
+    <item>
+      <title>events</title>
+      <link>https://scavengerlabs.org/tags/events/</link>
+      <pubDate>Sun, 06 Sep 2020 00:00:00 +0000</pubDate>
+      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
+      <guid>https://scavengerlabs.org/tags/events/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>scavengerlabs</title>
+      <link>https://scavengerlabs.org/tags/scavengerlabs/</link>
+      <pubDate>Sun, 06 Sep 2020 00:00:00 +0000</pubDate>
+      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
+      <guid>https://scavengerlabs.org/tags/scavengerlabs/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>making Change</title>
@@ -18,15 +36,6 @@
       <pubDate>Tue, 28 Jul 2020 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
       <guid>https://scavengerlabs.org/tags/making-change/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>scavengerlabs</title>
-      <link>https://scavengerlabs.org/tags/scavengerlabs/</link>
-      <pubDate>Tue, 28 Jul 2020 00:00:00 +0000</pubDate>
-      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/tags/scavengerlabs/</guid>
       <description></description>
     </item>
     
@@ -126,15 +135,6 @@
       <pubDate>Sat, 26 Oct 2019 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
       <guid>https://scavengerlabs.org/tags/restart/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>events</title>
-      <link>https://scavengerlabs.org/tags/events/</link>
-      <pubDate>Sun, 06 Oct 2019 00:00:00 +0000</pubDate>
-      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/tags/events/</guid>
       <description></description>
     </item>
     
