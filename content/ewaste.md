@@ -6,7 +6,7 @@ annual e-waste is currently worth more then $62.5 billion
 
 On this page we hope to give some simple advice on what you can do with your dead tech, and to provide useful links where you can find out more. 
 
-[![Our Ewaste links](/links/images/globalewaste.png)](/tags/waste/))
+[![Our Ewaste links](/links/images/globalewaste.png)](/tags/waste/)
 
 [Go to our list of ewaste information and find out more.](/tags/waste/) 
 
