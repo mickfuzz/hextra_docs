@@ -2,7 +2,7 @@
 title: PR - Todmorden Repair Cafe
 subtitle: A repair cafe is when volunteers come together to fix visitors' things
 date: 2019-10-06
-tags: ["scavengerlabs", "Making Change", "repair cafe"]
+tags: ["scavengerlabs", "Making Change", "repair cafe", "events"]
 ---
 
 ## <span class="c1">Todmorden Repair Cafe </span>

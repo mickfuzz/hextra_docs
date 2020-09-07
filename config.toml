@@ -83,12 +83,13 @@ homeTitle = "Scavenger Labs" # Set a different text for the header on the home p
 [[menu.main]]
     identifier = "events"
     name = "Events"
-    weight = 2
+    url = "tags/events"
+    weight = 1
 
     [[menu.main]]
     parent = "events"
-    name = "Scavengers Stage Show"
-    url = "post/scavengers_stage_show"
+    name = "500 Million Tons"
+    url = "post/50MillionTons"
     weight = 1
 
 [[menu.main]]
