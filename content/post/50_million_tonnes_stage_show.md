@@ -1,11 +1,11 @@
 ---
 title: 50 Million Tons
 subtitle: New stage show for Bradford Science Festival- e-waste, upcycling & hardware hacking
-date: 2020-09-10
+date: 2020-09-08
 tags: ["scavengerlabs", "show"]
 cover-img: /post/images/50-million-tonnes.jpg
 ---
-![Show](/post/images/showweb-300x200.jpg)
+![Show](/post/images/50-million-tonnes.jpg)
 
 50 Million Tonnes
 …of electronic waste was produced last year. More than ever before, more every year. We buy more, it breaks more quickly, and more of it piles up in the poorest parts of the world.
