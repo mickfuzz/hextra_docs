@@ -3,7 +3,7 @@ title: Waste Awareness Project
 subtitle: Consequences of disposable electronic consumer products
 date: 2020-05-10
 tags: ["scavengerlabs", "waste"]
-weight: 1
+
 
 ---
 ![Show](/links/images/ewaste_china_verge.jpg)
