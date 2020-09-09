@@ -1,7 +1,7 @@
 ---
 title: 50 Million Tons
 subtitle: New stage show for Bradford Science Festival- e-waste, upcycling & hardware hacking
-date: 2020-07-10
+date: 2020-09-10
 tags: ["scavengerlabs", "show"]
 cover-img: /post/images/50-million-tonnes.jpg
 ---
