@@ -6,7 +6,7 @@ description: "GPS trackers hidden in e-waste reveal a fascinating story of illeg
 draft: false
 ---
 
-[![Restart](/links/images/BAN-holes.png)](http://wiki.ban.org/images/f/f4/Holes_in_the_Circular_Economy-_WEEE_Leakage_from_Europe.pdf)
+[![Ban](/links/images/BAN-holes.png)](http://wiki.ban.org/images/f/f4/Holes_in_the_Circular_Economy-_WEEE_Leakage_from_Europe.pdf)
 
 Report on how GPS trackers hidden in e-waste reveal a fascinating story of illegal 'recycling' from rich countries including the UK. [Read the report here](http://wiki.ban.org/images/f/f4/Holes_in_the_Circular_Economy-_WEEE_Leakage_from_Europe.pdf)
 
