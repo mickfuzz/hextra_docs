@@ -7,10 +7,20 @@
     <generator>Hugo -- gohugo.io</generator>
     <managingEditor>admin@scavengerlabs.org.uk (Scavengerlabs)</managingEditor>
     <webMaster>admin@scavengerlabs.org.uk (Scavengerlabs)</webMaster>
-    <lastBuildDate>Tue, 08 Sep 2020 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 21 Oct 2020 00:00:00 +0000</lastBuildDate>
     
 	<atom:link href="https://scavengerlabs.org/index.xml" rel="self" type="application/rss+xml" />
     
+    
+    <item>
+      <title>Basel Action Network &#39;Holes in the Circular Economy&#39;</title>
+      <link>https://scavengerlabs.org/links/basel/</link>
+      <pubDate>Wed, 21 Oct 2020 00:00:00 +0000</pubDate>
+      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
+      <guid>https://scavengerlabs.org/links/basel/</guid>
+      <description>Report on how GPS trackers hidden in e-waste reveal a fascinating story of illegal &amp;lsquo;recycling&amp;rsquo; from rich countries including the UK. Read the report here
+Also have a look at the BAN website: https://www.ban.org/</description>
+    </item>
     
     <item>
       <title>50 Million Tons</title>
@@ -501,8 +511,11 @@ Here is a secondary heading Here&amp;rsquo;s a useless table:
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
       <guid>https://scavengerlabs.org/ewaste/</guid>
-      <description>Electronic Waste More than 50 Million tons of e-waste was produced globally last year. More than ever before, more than expected, with more predicted every year: ? by the year ??? annual e-waste is currently worth more then $62.5 billion
-On this page we hope to give some simple advice on what you can do with your dead tech, and to provide useful links where you can find out more.</description>
+      <description>On this page we hope to give some simple advice on what you can do with your dead tech, and to provide useful links where you can find out more.
+
+Go to our list of ewaste information and find out more.
+Electronic Waste
+Over 50 million metric tonnes of electrical waste was produced globally in 2019. This is more than the combined weight of all of the adults in Europe.</description>
     </item>
     
     <item>
