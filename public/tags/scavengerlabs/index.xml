@@ -7,10 +7,19 @@
     <generator>Hugo -- gohugo.io</generator>
     <managingEditor>admin@scavengerlabs.org.uk (Scavengerlabs)</managingEditor>
     <webMaster>admin@scavengerlabs.org.uk (Scavengerlabs)</webMaster>
-    <lastBuildDate>Mon, 16 Nov 2020 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 29 Jan 2021 00:00:00 +0000</lastBuildDate>
     
 	<atom:link href="https://scavengerlabs.org/tags/scavengerlabs/index.xml" rel="self" type="application/rss+xml" />
     
+    
+    <item>
+      <title>Buggy Battles</title>
+      <link>https://scavengerlabs.org/post/buggy-battles/</link>
+      <pubDate>Fri, 29 Jan 2021 00:00:00 +0000</pubDate>
+      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
+      <guid>https://scavengerlabs.org/post/buggy-battles/</guid>
+      <description>Date TBC This will be the first of what we hope will become a regular event. Buggies built from recycled materials and controlled by portable programmable devices will battle and race against each other. All participants will get experience at coding and Making and together we can start to build more intelligent, complex and brutal buggies for the next round. Workshops, resources and support will initially be available online through lockdown.</description>
+    </item>
     
     <item>
       <title>50 Million Tonnes Video</title>
@@ -24,7 +33,7 @@ In this film we learn the way of the Scavenger: all this e-waste is free stuff t
     </item>
     
     <item>
-      <title>50 Million Tonness</title>
+      <title>50 Million Tonnes</title>
       <link>https://scavengerlabs.org/post/50_million_tonnes_stage_show/</link>
       <pubDate>Thu, 08 Oct 2020 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
