@@ -7,9 +7,12 @@ cover-img:
 ---
 
 ## Date TBC
+Buggy Battles is now full but please contact - steve (at) noisytoys (dot) org - if you would like to take part in futures rounds.
 This will be the first of what we hope will become a regular event. Buggies built from recycled materials and controlled by portable programmable devices will battle and race against each other. All participants will get experience at coding and Making and together we can start to build more intelligent, complex and brutal buggies for the next round. Workshops, resources and support will initially be available online through lockdown.
 
 ![Design, build, code your own Battle Buggy](/post/images/BBug1.png)
+
+Details [HERE](https://noisytoys.org/buggy-battles/).
 
 We are recommending the Crumble controller as it's easy to get started and you can connect the motors straight on to it, but there is no reason that Microbits, Arduinos or Pi could not be your controller. The Buggies must be built and coded by the participants NOT THEIR PARENTS. There will be workshops to help with this.
 
@@ -19,10 +22,11 @@ This project is currently only accepting participants who are already working wi
 The exact Rules of Engagement have not been finalised. These are provisional and open to suggestions.
 
 Buggies
-	•	Must be built from cardboard? [Should we allow any UPCYCLED material including metal?]
-	•	Must be programmed and controlled using a Crumble, Microbit, Arduino or Raspberry Pi 
-	•	Cannot be physically adapted between rounds, but can be re-coded
-	•	Newly recharged batteries will be inserted before each round [all the same brand?}
+
+- Must be built from cardboard? [Should we allow any UPCYCLED material including metal?]
+- Must be programmed and controlled using a Crumble, Microbit, Arduino or Raspberry Pi 
+- Cannot be physically adapted between rounds, but can be re-coded
+- Newly recharged batteries will be inserted before each round [all the same brand?}
 
 Challenges:
 
