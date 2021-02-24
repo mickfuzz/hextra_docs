@@ -9,6 +9,8 @@ cover-img:
 ## Date TBC
 This will be the first of what we hope will become a regular event. Buggies built from recycled materials and controlled by portable programmable devices will battle and race against each other. All participants will get experience at coding and Making and together we can start to build more intelligent, complex and brutal buggies for the next round. Workshops, resources and support will initially be available online through lockdown.
 
+![Design, build, code your own Battle Buggy](/post/images/BBug1.png)
+
 We are recommending the Crumble controller as it's easy to get started and you can connect the motors straight on to it, but there is no reason that Microbits, Arduinos or Pi could not be your controller. The Buggies must be built and coded by the participants NOT THEIR PARENTS. There will be workshops to help with this.
 
 The Battles will take place… when we’re ready. No date fixed as yet. 
