@@ -5,6 +5,7 @@ date: 2021-06-18
 tags: ["makery", "todmorden", "maker space", "repair cafe"]
 cover-img: /post/images/bike-repair.png
 ---
+![Image of the first Repair Cafe at the new Todmorden Makery workshop](/post/images/bike_repair.png)
 
 # Press Release – For immediate Release
 
@@ -12,7 +13,6 @@ cover-img: /post/images/bike-repair.png
 
 _We have been awarded Town Council grant funding to establish_ _a community workshop located in Todmorden Community College._
 
-![Image of the first Repair Cafe at the new Todmorden Makery workshop](/post/images/bike_repair.png)
 
 **Image of a Repair Cafe at the new Todmorden Makery workshop**
 
