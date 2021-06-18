@@ -3,7 +3,7 @@ title: Todmorden Makery - a new maker space project
 subtitle: Scavenger Labs start a new space for making, repairing and inventing
 date: 2021-06-18
 tags: ["makery", "todmorden", "maker space", "repair cafe"]
-cover-img: /post/images/bike-repair.jpg
+cover-img: /post/images/bike-repair.png
 ---
 
 # Press Release – For immediate Release
@@ -14,7 +14,7 @@ _We have been awarded Town Council grant funding to establish_ _a community work
 
 ![Image of the first Repair Cafe at the new Todmorden Makery workshop](/post/images/bike_repair.png)
 
-**Image of the first Repair Cafe at the new Todmorden Makery workshop**
+**Image of a Repair Cafe at the new Todmorden Makery workshop**
 
 Following the success of the pre-covid monthly Repair Café held in Todmorden Masonic Hall, Mick Chesterman decided more could be done to create a long-term space for people to make, create and repair, as well as provide a home for like-minded community focused projects.
 
