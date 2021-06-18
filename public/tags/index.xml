@@ -7,10 +7,46 @@
     <generator>Hugo -- gohugo.io</generator>
     <managingEditor>admin@scavengerlabs.org.uk (Scavengerlabs)</managingEditor>
     <webMaster>admin@scavengerlabs.org.uk (Scavengerlabs)</webMaster>
-    <lastBuildDate>Fri, 29 Jan 2021 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Jun 2021 00:00:00 +0000</lastBuildDate>
     
 	<atom:link href="https://scavengerlabs.org/tags/index.xml" rel="self" type="application/rss+xml" />
     
+    
+    <item>
+      <title>maker space</title>
+      <link>https://scavengerlabs.org/tags/maker-space/</link>
+      <pubDate>Fri, 18 Jun 2021 00:00:00 +0000</pubDate>
+      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
+      <guid>https://scavengerlabs.org/tags/maker-space/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>makery</title>
+      <link>https://scavengerlabs.org/tags/makery/</link>
+      <pubDate>Fri, 18 Jun 2021 00:00:00 +0000</pubDate>
+      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
+      <guid>https://scavengerlabs.org/tags/makery/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>repair cafe</title>
+      <link>https://scavengerlabs.org/tags/repair-cafe/</link>
+      <pubDate>Fri, 18 Jun 2021 00:00:00 +0000</pubDate>
+      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
+      <guid>https://scavengerlabs.org/tags/repair-cafe/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>todmorden</title>
+      <link>https://scavengerlabs.org/tags/todmorden/</link>
+      <pubDate>Fri, 18 Jun 2021 00:00:00 +0000</pubDate>
+      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
+      <guid>https://scavengerlabs.org/tags/todmorden/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>scavengerlabs</title>
@@ -144,24 +180,6 @@
       <pubDate>Sun, 23 Feb 2020 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
       <guid>https://scavengerlabs.org/tags/gallery/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>repair cafe</title>
-      <link>https://scavengerlabs.org/tags/repair-cafe/</link>
-      <pubDate>Sun, 23 Feb 2020 00:00:00 +0000</pubDate>
-      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/tags/repair-cafe/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>todmorden</title>
-      <link>https://scavengerlabs.org/tags/todmorden/</link>
-      <pubDate>Sun, 23 Feb 2020 00:00:00 +0000</pubDate>
-      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/tags/todmorden/</guid>
       <description></description>
     </item>
     
