@@ -3,11 +3,10 @@ title: Todmorden Makery - a new maker space project
 subtitle: Scavenger Labs start a new space for making, repairing and inventing
 date: 2021-06-18
 tags: ["makery", "todmorden", "maker space", "repair cafe"]
-cover-img:
+cover-img: /post/images/bike-repair.jpg
 ---
 
 # Press Release – For immediate Release
-
 
 ## Todmorden Makery A Big Thank You to Todmorden
 
@@ -69,7 +68,7 @@ We are inviting the community to get in touch with ideas or just sign up for upd
 
 [http://facebook.com/todmordenmakery](http://facebook.com/todmordenmakery)
 
-todmordenmakery@gmail.com
+Please email us on - todmordenmakery@gmail.com
 
 
 ## What’s next?
