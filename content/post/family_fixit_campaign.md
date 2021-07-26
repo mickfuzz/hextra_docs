@@ -4,9 +4,10 @@ subtitle: A campaign by Ferney Lee schoolchildren to encourage fixing to reduce 
 date: 2021-07-21
 tags: ["scavengerlabs", "iwill", "campaign", "ewaste", "textiles"  ]
 cover-img: /post/images/campaign/campaign_slide_test.jpg
-draft: true
+draft: false
 ---
 ![campaign summary slide](/post/images/campaign/campaign_slide_test.jpg)
+
 ## About this Campaign
 
 This campaign was created by Year 6 students at Ferney Lee Primary School in the Summer of 2021. The aim was to reduce waste. Later in this report you can find our more about how it came to life. This report covers the following:
@@ -46,9 +47,10 @@ At Ferney Lee we found out about some important facts as we started this #iwill 
 
 {{< youtube elU32XNj8PM >}}
 
+
 #### Less than 1% of textile waste is really recycled
 
-Globally about **92 million tonnes of textiles waste **is created each year!
+Globally about **92 million tonnes of textiles waste** is created each year!
 
 **Less than 1 percent** - actually gets reused into other fabric materials.
 
