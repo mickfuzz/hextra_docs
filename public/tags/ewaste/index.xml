@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>ewaste on Scavenger Labs</title>
+    <link>https://scavengerlabs.org/tags/ewaste/</link>
+    <description>Recent content in ewaste on Scavenger Labs</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <managingEditor>admin@scavengerlabs.org.uk (Scavengerlabs)</managingEditor>
+    <webMaster>admin@scavengerlabs.org.uk (Scavengerlabs)</webMaster>
+    
+	<atom:link href="https://scavengerlabs.org/tags/ewaste/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title>Family Fixit Campaign</title>
+      <link>https://scavengerlabs.org/post/family_fixit_campaign/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
+      <guid>https://scavengerlabs.org/post/family_fixit_campaign/</guid>
+      <description>Watch us smashing up a printer and disecting a flashing trainer to find out more about e-waste HERE on the Bradford Science and Media Museum youtube.
+50 Million Tonnes …of electronic waste was produced last year. More than ever before, more every year. We buy more, it breaks more quickly, and more of it piles up in the poorest parts of the world.
+In this film we learn the way of the Scavenger: all this e-waste is free stuff that we can learn to hack and use for our own inventions.</description>
+    </item>
+    
+  </channel>
+</rss>

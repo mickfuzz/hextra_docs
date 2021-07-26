@@ -264,11 +264,27 @@
   </url>
   
   <url>
+    <loc>https://scavengerlabs.org/tags/2textiles/</loc>
+  </url>
+  
+  <url>
     <loc>https://scavengerlabs.org/page/about/</loc>
   </url>
   
   <url>
     <loc>https://scavengerlabs.org/categories/</loc>
+  </url>
+  
+  <url>
+    <loc>https://scavengerlabs.org/tags/ewaste/</loc>
+  </url>
+  
+  <url>
+    <loc>https://scavengerlabs.org/post/family_fixit_campaign/</loc>
+  </url>
+  
+  <url>
+    <loc>https://scavengerlabs.org/tags/iwill/</loc>
   </url>
   
   <url>
@@ -285,6 +301,10 @@
   
   <url>
     <loc>https://scavengerlabs.org/unmaking/</loc>
+  </url>
+  
+  <url>
+    <loc>https://scavengerlabs.org/post/sketchy-circuits/</loc>
   </url>
   
 </urlset>
