@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>textiles on Scavenger Labs</title>
+    <link>https://scavengerlabs.org/tags/textiles/</link>
+    <description>Recent content in textiles on Scavenger Labs</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <managingEditor>admin@scavengerlabs.org.uk (Scavengerlabs)</managingEditor>
+    <webMaster>admin@scavengerlabs.org.uk (Scavengerlabs)</webMaster>
+    <lastBuildDate>Wed, 21 Jul 2021 00:00:00 +0000</lastBuildDate>
+    
+	<atom:link href="https://scavengerlabs.org/tags/textiles/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title>Family Fixit Campaign</title>
+      <link>https://scavengerlabs.org/post/family_fixit_campaign/</link>
+      <pubDate>Wed, 21 Jul 2021 00:00:00 +0000</pubDate>
+      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
+      <guid>https://scavengerlabs.org/post/family_fixit_campaign/</guid>
+      <description></description>
+    </item>
+    
+  </channel>
+</rss>
