@@ -9,7 +9,7 @@ cover-img: /post/images/campaign/campaign_slide_test.jpg
 ## About this Campaign
 
 This campaign was created by Year 6 students at Ferney Lee Primary School in the Summer of 2021. The aim was to reduce waste. Later in this report you can find our more about how it came to life. This report covers the following:
-- The Family Fixit Campaign to reduce textile and electronic waste 
+- The Family Fixit Campaign to reduce textile and electronic waste
 - How the campaign was created by young people
 - How you can get involved now!
 
@@ -29,6 +29,36 @@ Find out more about how to join us on Tuesdays after school on the [Fixit Club p
 
 ![campaign summary slide](/post/images/campaign/campaign_slide_test.jpg)
 
+### Why our campaign matters.
+
+This project has been a lot of fun but it’s important too!
+
+We love our clothes and electronics when we have them. But they become dangerous when they leave us and become waste.
+
+In our repair club we  will reduce our waste and find out the, hidden story of Textile and e-Waste (electronic waste). It doesn’t just disappear into thin air.
+
+At Ferney Lee we found out about some important facts as we started this #iwill campaign project.
+
+#### Video Report - High cost of Fast fashion
+
+{{< youtube elU32XNj8PM >}}
+
+#### Less than 1% of textile waste is really recycled
+
+Globally about **92 million tonnes of textiles waste **is created each year!
+
+**Less than 1 percent** - actually gets reused into other fabric materials.
+
+Modern clothes made with **Mixed Materials are very tricky to recycle and to repair**. Pure Cotton, denim and wool clothes cost a little bit more but they last longer and can be recycled and repaired more easily.
+
 ## How this Campaign was created
 
 This campaign was created with the help of funding from the iwill social action fund which is run in our area by CFFC.
+
+There were three main phases of the project.
+
+- Fun and active workshops with recycled waste
+- Social Action workshops to create a campaign
+- Final Stage to make the campaign happens
+
+Despite the challenges of delivering the project in COVID restricted times of spring and summer 2021 the first two stages were able to go ahead in full. The final stage had to be adapted. Read on to find out more.
