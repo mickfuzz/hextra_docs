@@ -13,33 +13,6 @@
     
     
     <item>
-      <title>campaign</title>
-      <link>https://scavengerlabs.org/tags/campaign/</link>
-      <pubDate>Wed, 21 Jul 2021 00:00:00 +0000</pubDate>
-      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/tags/campaign/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>ewaste</title>
-      <link>https://scavengerlabs.org/tags/ewaste/</link>
-      <pubDate>Wed, 21 Jul 2021 00:00:00 +0000</pubDate>
-      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/tags/ewaste/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>iwill</title>
-      <link>https://scavengerlabs.org/tags/iwill/</link>
-      <pubDate>Wed, 21 Jul 2021 00:00:00 +0000</pubDate>
-      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/tags/iwill/</guid>
-      <description></description>
-    </item>
-    
-    <item>
       <title>pics-vids</title>
       <link>https://scavengerlabs.org/tags/pics-vids/</link>
       <pubDate>Wed, 21 Jul 2021 00:00:00 +0000</pubDate>
@@ -54,15 +27,6 @@
       <pubDate>Wed, 21 Jul 2021 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
       <guid>https://scavengerlabs.org/tags/scavengerlabs/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>textiles</title>
-      <link>https://scavengerlabs.org/tags/textiles/</link>
-      <pubDate>Wed, 21 Jul 2021 00:00:00 +0000</pubDate>
-      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/tags/textiles/</guid>
       <description></description>
     </item>
     
@@ -117,6 +81,15 @@
       <pubDate>Wed, 21 Oct 2020 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
       <guid>https://scavengerlabs.org/tags/ban/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>campaign</title>
+      <link>https://scavengerlabs.org/tags/campaign/</link>
+      <pubDate>Wed, 21 Oct 2020 00:00:00 +0000</pubDate>
+      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
+      <guid>https://scavengerlabs.org/tags/campaign/</guid>
       <description></description>
     </item>
     
