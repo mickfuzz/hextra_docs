@@ -7,10 +7,20 @@
     <generator>Hugo -- gohugo.io</generator>
     <managingEditor>admin@scavengerlabs.org.uk (Scavengerlabs)</managingEditor>
     <webMaster>admin@scavengerlabs.org.uk (Scavengerlabs)</webMaster>
-    <lastBuildDate>Fri, 18 Jun 2021 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 21 Jul 2021 00:00:00 +0000</lastBuildDate>
     
 	<atom:link href="https://scavengerlabs.org/post/index.xml" rel="self" type="application/rss+xml" />
     
+    
+    <item>
+      <title>Workshops</title>
+      <link>https://scavengerlabs.org/post/sketchy-circuits/</link>
+      <pubDate>Wed, 21 Jul 2021 00:00:00 +0000</pubDate>
+      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
+      <guid>https://scavengerlabs.org/post/sketchy-circuits/</guid>
+      <description>50 Million Tonnes …of electronic waste was produced last year. More than ever before, more every year. We buy more, it breaks more quickly, and more of it piles up in the poorest parts of the world.
+In this film we learn the way of the Scavenger: all this e-waste is free stuff that we can learn to hack and use for our own inventions. We can learn how the technology works, about where the materials come from and where the waste goes to and what we can do to help the situation.</description>
+    </item>
     
     <item>
       <title>Todmorden Makery - a new maker space project</title>
@@ -398,17 +408,6 @@ Young people in rich countries like the UK are subjected to intensive marketing 
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
       <guid>https://scavengerlabs.org/post/family_fixit_campaign/</guid>
-      <description>Watch us smashing up a printer and disecting a flashing trainer to find out more about e-waste HERE on the Bradford Science and Media Museum youtube.
-50 Million Tonnes …of electronic waste was produced last year. More than ever before, more every year. We buy more, it breaks more quickly, and more of it piles up in the poorest parts of the world.
-In this film we learn the way of the Scavenger: all this e-waste is free stuff that we can learn to hack and use for our own inventions.</description>
-    </item>
-    
-    <item>
-      <title>Workshops</title>
-      <link>https://scavengerlabs.org/post/sketchy-circuits/</link>
-      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/post/sketchy-circuits/</guid>
       <description>Watch us smashing up a printer and disecting a flashing trainer to find out more about e-waste HERE on the Bradford Science and Media Museum youtube.
 50 Million Tonnes …of electronic waste was produced last year. More than ever before, more every year. We buy more, it breaks more quickly, and more of it piles up in the poorest parts of the world.
 In this film we learn the way of the Scavenger: all this e-waste is free stuff that we can learn to hack and use for our own inventions.</description>
