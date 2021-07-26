@@ -7,14 +7,16 @@ cover-img: /post/images/50-million-tonnes.jpg
 ---
 ![Show](/post/images/348s.jpg)
 
-## Hands-on Educational Workshops
+#### Hands-on Educational Workshops
 Themed around electronics, coding, Design & Technology, Making & Physics
 
 Suitable for schools and other settings, also now run from the Todmorden Makery.
 
+#### Noisy Toys Workshop
+Inside our kit boxes we find upcycled e-waste from dead computers. With this treasure and a bit of knowledge we create noisy wonders such as the Robot Chicken and the Auto-Strummer. Experiments like the Nose Test and Bass Buzz help us understand core concepts of electronics and electromagnetism. This workshop has various extension options, more info [here on the Noisy Toys site.](https:/noisytoys.org/workshops)
 
+#### Arcade console Workshop
+Making our own games console, learning basic electronics, re-useable connectors and upcycled components
 
-### 50 Million Tonnes
-…of electronic waste was produced last year. More than ever before, more every year. We buy more, it breaks more quickly, and more of it piles up in the poorest parts of the world.
-
-In this film we learn the way of the Scavenger: all this e-waste is free stuff that we can learn to hack and use for our own inventions. We can learn how the technology works, about where the materials come from and where the waste goes to and what we can do to help the situation.  Just maybe we can figure out what are we supposed to do with that drawer full of dead tech that we all have at home.
+#### Wonky Robots
+We build and code a wonky shonky dancing disco robot using Crumble controllers and scratch-based code.
