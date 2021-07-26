@@ -6,7 +6,7 @@ tags: ["scavengerlabs", "pics-vids"]
 cover-img: /post/images/week2/image060.jpg
 ---
 
-#### Hands-on Educational Workshops
+## Hands-on Educational Workshops
 Themed around electronics, coding, Design & Technology, Making & Physics
 
 Suitable for schools and other settings, also now run from the Todmorden Makery.
