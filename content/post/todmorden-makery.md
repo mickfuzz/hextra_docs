@@ -14,12 +14,12 @@ cover-img: /post/images/bike-repair.png
 _We have been awarded Town Council grant funding to establish_ _a community workshop located in Todmorden Community College._
 
 
-**Image of a Repair Cafe at the new Todmorden Makery workshop**
-
-Following the success of the pre-covid monthly Repair Café held in Todmorden Masonic Hall, Mick Chesterman decided more could be done to create a long-term space for people to make, create and repair, as well as provide a home for like-minded community focused projects.
+Following the success of the pre-covid monthly Repair Café , Mick Chesterman decided more could be done to create a long-term space for people to make, create and repair, as well as provide a home for like-minded community focused projects.
 
 Mick said
 >“Todmorden Makery is a community workshop for repairing and making all manner of things located in Todmorden Community College. One of the leading contributions to climate gas emissions are the textile and electronics industries. This project encourages repairing objects, sharing tools and spreading knowledge of repairing.
+
+<!--more-->
 
 >This is a project that is good for the environment as well as being great for people. One of the key elements is as a home to a monthly repair cafe and additional workshops to help people repair their own clothes, electronics, bikes and household items.”
 
