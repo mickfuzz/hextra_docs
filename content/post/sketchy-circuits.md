@@ -5,8 +5,12 @@ date: 2021-07-21
 tags: ["scavengerlabs", "pics-vids"]
 cover-img: /post/images/50-million-tonnes.jpg
 ---
-![Show](/post/images/50-million-tonnes.jpg)
+![Show](/post/images/348s.jpg)
 
+## Hands-on Educational Workshops
+Themed around electronics, coding, Design & Technology, Making & Physics
+
+Suitable for schools and other settings, also now run from the Todmorden Makery.
 
 
 
