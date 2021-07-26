@@ -3,7 +3,7 @@ title: Family Fixit Campaign
 subtitle: A campaign by Ferney Lee schoolchildren to encourage fixing to reduce textile and electronic waste
 date: 2021-07-21
 tags: ["scavengerlabs", "iwill", "campaign", "ewaste", "textiles"  ]
-bigimg: [{src: "post/images/campaign/campaign_slide_11.jpg", desc: "Triangle"}]
+bigimg: [{src: "post/images/campaign/campaign_slide_11.jpg", desc: "Eleven"},{src: "post/images/campaign/campaign_slide_12.jpg", desc: "Eleven"},{src: "post/images/campaign/campaign_slide_13.jpg", desc: "Eleven"},{src: "post/images/campaign/campaign_slide_14.jpg", desc: "Eleven"}]
 thumbnail-img: /post/images/campaign/campaign_11.jpg
 draft: false
 ---
