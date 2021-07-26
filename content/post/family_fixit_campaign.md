@@ -81,11 +81,11 @@ After finding this out we decided that we wanted to do something.
 
 Here are some of our key campaign messages that we want to communicate.
 
- “Reuse don’t Replace”
+> Reuse don’t Replace”
 
- “Say no to polluting and poisoning innocent people”
+> “Say no to polluting and poisoning innocent people”
 
- “Every gadget we repair is something that won’t become hazardous waste.”
+> “Every gadget we repair is something that won’t become hazardous waste.”
 
 
 ## How this Campaign was created
