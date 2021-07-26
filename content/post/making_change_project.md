@@ -12,7 +12,6 @@ cover-img: /post/images/makingchange1.jpg
 <span>Scavenger Labs are a new social enterprise concerned with environmental and science education. We are running a social action project in partnership with Todmorden High School and Todmorden Learning Centre to raise environmental awareness and promote positive behavioural change as part of the #iwill programme.</span><span>[ ](https://www.google.com/url?q=https://www.iwill.org.uk/&sa=D&ust=1594393509882000&usg=AOvVaw3imKi-qnM3GL7uz3vjkO5d)</span><span class="c15">[https://www.iwill.org.uk/](https://www.google.com/url?q=https://www.iwill.org.uk/&sa=D&ust=1594393509883000&usg=AOvVaw2OjW7nk_aTiO3rdi2EA3eX)</span>
 
 <span class="c0">Thanks to a grant from the Community Foundation for Calderdale we will work with young people and families from Todmorden High to create a campaign around waste and creative approaches to behaviour change.</span>
-
 <!--more-->
 
 ### <span class="c6 c10">Key Info on  #iwill Project</span>
