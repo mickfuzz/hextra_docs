@@ -3,7 +3,8 @@ title: Family Fixit Campaign
 subtitle: A campaign by Ferney Lee schoolchildren to encourage fixing to reduce textile and electronic waste
 date: 2021-07-21
 tags: ["scavengerlabs", "iwill", "campaign", "ewaste", "textiles"  ]
-cover-img: /post/images/campaign/campaign_slide_test.jpg
+bigimg: [{src: "/content/post/images/campaign/campaign_slide_11.jpg", desc: "Triangle"}]
+thumbnail-img: /post/images/campaign/campaign_11.jpg
 draft: false
 ---
 ![campaign summary slide](/post/images/campaign/campaign_slide_test.jpg)
@@ -55,6 +56,37 @@ Globally about **92 million tonnes of textiles waste** is created each year!
 **Less than 1 percent** - actually gets reused into other fabric materials.
 
 Modern clothes made with **Mixed Materials are very tricky to recycle and to repair**. Pure Cotton, denim and wool clothes cost a little bit more but they last longer and can be recycled and repaired more easily.
+
+
+#### Video Report - E-Waste in Accra, Ghana
+
+{{< youtube JXDrIvShZKU >}}
+
+#### There’s 50 million tonnes of E-waste a year!
+
+E-waste are products with a plug or battery like computers and mobile phones. Globally there are over 50 million tonnes of e-waste created per year.  
+
+Some of the causes are:
+- people buying more electronics
+- the products not lasting as long         
+- products are getting harder to repair.   
+
+![campaign slide](/post/images/campaign/campaign_slide_11.jpg)
+
+### Our Response to this information
+
+After finding this out we decided that we wanted to do something.
+
+**We created this campaign!**
+
+Here are some of our key campaign messages that we want to communicate.
+
+ “Reuse don’t Replace”
+
+ “Say no to polluting and poisoning innocent people”
+
+ “Every gadget we repair is something that won’t become hazardous waste.”
+
 
 ## How this Campaign was created
 
