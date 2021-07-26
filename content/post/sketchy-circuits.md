@@ -12,6 +12,8 @@ Themed around electronics, coding, Design & Technology, Making & Physics
 
 Suitable for schools and other settings, also now run from the Todmorden Makery.
 
+<!--more-->
+
 #### Noisy Toys Workshop
 Inside our kit boxes we find upcycled e-waste from dead computers. With this treasure and a bit of knowledge we create noisy wonders such as the Robot Chicken and the Auto-Strummer. Experiments like the Nose Test and Bass Buzz help us understand core concepts of electronics and electromagnetism. This workshop has various extension options, more info [here on the Noisy Toys site.](https:/noisytoys.org/workshops)
 
