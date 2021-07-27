@@ -35,9 +35,9 @@ Find out more about how to join us on Tuesdays after school on the [Fixit Club p
 ![campaign summary slide](/post/images/campaign/campaign_slide_test.jpg)
 
 {{< gallery caption-effect="fade" >}}
-  {{< figure thumb="post/images/campaign/campaign_slide_11-thumb" link="/post/images/campaign/campaign_slide_11.jpg" >}}
-  {{< figure thumb="post/images/campaign/campaign_slide_12-thumb" link="/post/images/campaign/campaign_slide_12.jpg" caption="Sphere" >}}
-  {{< figure thumb="post/images/campaign/campaign_slide_13-thumb" link="/post/images/campaign/campaign_slide_13.jpg" caption="Triangle" alt="This is a long comment about a triangle" >}}
+  {{< figure thumb="" link="/post/images/campaign/campaign_slide_11.jpg" >}}
+  {{< figure thumb="" link="/post/images/campaign/campaign_slide_12.jpg" caption="Sphere" >}}
+  {{< figure thumb="" link="/post/images/campaign/campaign_slide_13.jpg" caption="Triangle" alt="This is a long comment about a triangle" >}}
 {{< /gallery >}}
 
 ### Why our campaign matters.
