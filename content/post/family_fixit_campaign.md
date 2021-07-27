@@ -34,6 +34,8 @@ Find out more about how to join us on Tuesdays after school on the [Fixit Club p
 
 ![campaign summary slide](/post/images/campaign/campaign_slide_test.jpg)
 
+### Our campaign as a slideshow
+
 {{< gallery caption-effect="fade" >}}
   {{< figure thumb="" link="/post/images/campaign/campaign_slide_11.jpg" >}}
   {{< figure thumb="" link="/post/images/campaign/campaign_slide_12.jpg" caption="Sphere" >}}
