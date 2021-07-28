@@ -34,6 +34,17 @@ Find out more about how to join us on Tuesdays after school on the [Fixit Club p
 
 ![campaign summary slide](/post/images/campaign/campaign_slide_test.jpg)
 
+### Our campaign as a slideshow
+
+{{< gallery caption-effect="fade" >}}
+  {{< figure thumb="" link="/post/images/campaign/campaign_slide_11.jpg" >}}
+  {{< figure thumb="" link="/post/images/campaign/campaign_slide_12.jpg" caption="Sphere" >}}
+  {{< figure thumb="" link="/post/images/campaign/campaign_slide_13.jpg" caption="Triangle" alt="This is a long comment about a triangle" >}}
+  {{< figure thumb="" link="/post/images/campaign/campaign_slide_14.jpg" >}}
+  {{< figure thumb="" link="/post/images/campaign/campaign_slide_15.jpg" caption="Sphere" >}}
+  {{< figure thumb="" link="/post/images/campaign/campaign_slide_16.jpg" caption="Triangle" alt="This is a long comment about a triangle" >}}
+{{< /gallery >}}
+
 ### Why our campaign matters.
 
 This project has been a lot of fun but it’s important too!
@@ -64,7 +75,7 @@ Modern clothes made with **Mixed Materials are very tricky to recycle and to rep
 
 #### There’s 50 million tonnes of E-waste a year!
 
-E-waste are products with a plug or battery like computers and mobile phones. Globally there are over 50 million tonnes of e-waste created per year.  
+E-waste is made up of products with a plug or battery like computers and mobile phones. Globally there are over 50 million tonnes of e-waste created per year.
 
 Some of the causes are:
 - people buying more electronics
@@ -87,15 +98,72 @@ Here are some of our key campaign messages that we want to communicate.
 
 > “Every gadget we repair is something that won’t become hazardous waste.”
 
-
 ## How this Campaign was created
 
 This campaign was created with the help of funding from the iwill social action fund which is run in our area by CFFC.
 
 There were three main phases of the project.
 
-- Fun and active workshops with recycled waste
-- Social Action workshops to create a campaign
-- Final Stage to make the campaign happens
+- Phase One - Fun and active workshops with recycled waste
+- Phase Two-  Social Action workshops to create a campaign
+- Phase Three - Communicating the Campaign
 
 Despite the challenges of delivering the project in COVID restricted times of spring and summer 2021 the first two stages were able to go ahead in full. The final stage had to be adapted. Read on to find out more.
+
+Whereas the first part of this report was written by or from the point of view of the young people. This part is written by the project team. Mick Chesterman, Govi Asano, Katrina Heath and Steve Summers. There is a section our team at the end of this report.
+
+{{< gallery caption-effect="fade" >}}
+  {{< figure thumb="" link="/post/images/week2/image074.jpg" caption="Mick Chesterman" alt="Mick Chesterman">}}
+  {{< figure thumb="" link="/post/images/week2/image028.jpg" caption="Govi Asano" >}}
+  {{< figure thumb="" link="/post/images/week4_5/image031.jpg" caption="Katrina Heath" alt="This is Katrina Heath" >}}
+  {{< figure thumb="" link="/post/images/week2/image020.jpg" caption="Steve Summers" alt="This is Steve Summers" >}}
+{{< /gallery >}}
+
+### Phase One - Fun and active workshops with recycled waste
+
+This phase was all about engagement. Engaging the young people in activities that were fun and relatable. And engaging the school by providing activities run by expert facilitators that are more tricky to run in day to day classroom life.
+
+We ran three sessions during this stage of the project. While they didn't necessarily need to, we linked the workshops to the overall them of waste reduction. This was done by working with materials that would mostly have otherwise gone into land fill.
+
+### Phase Two -  Social Action workshops to create a campaign
+
+This phase was perhaps the most challenging of the whole project. After the very dynamic and physical making workshops, we were careful to make sure the shift to the more serious work of creating a campaign didn't feel like the end of the fun. To do this we adopted a drama based approach to be able to do serious things in a fun role play setting. This is was one of the tactics described below.
+
+#### Building Understanding what makes a Campaign
+
+Of course this is the real heart of the matter when it comes to campaigns. We were able to increase the young people's awareness of these factors with a structured support when they were coming up with their ideas.
+
+{{< gallery caption-effect="fade" >}}
+  {{< figure thumb="" link="/post/images/campaign/campaign_slide_5.jpg" caption="Campaign Check List" >}}
+  {{< figure thumb="" link="/post/images/social_action_resources/sar_1.jpg" caption="Evaluating Other #iwill Campaigns" >}}
+  {{< figure thumb="" link="/post/images/social_action_resources/sar_2.jpg" caption="Evaluating Other #iwill Campaigns" >}}
+{{< /gallery >}}
+
+One of the first things we did was to
+
+#### Building Ownership of the Campaign
+
+Working with a primary school age and with a limited amount of time we decided for this project to limit the choice of the campaign to be something around reducing waste. There was a balance that we struck in planning between making sure that young people had a sense of ownership over the campaign and not spreading out too wide to encompass areas that were either covered already by larger charities or services, or on the otherhand unrealistic with out time span and resources.
+
+#### Campaigning in Role - and using other drama techniques
+
+As previously mentioned we drew on drama techniques as a way of maintaining the momentum of the starting engagement phase. Local drama practitioner Katrina Heath took a lead on this working closely with project leader Mick Chesterman. Together they hatched up
+
+**Drama Games to Mobilise Energy** : To start each session we used drama games. Drama games are X - and have the following advantages Y
+
+**Process Drama - campaigning in role** : Inspired by the work of Dorathy Heathcote (Mantle of the Expert) we planned an entire _process drama_ which the young people entered as they created their campaign. The summary of this scenario follows.
+
+![campaign slide](/post/images/campaign/campaign_slide_1.jpg)
+
+### Phase Three - Communicating the Campaign
+
+This phase of the project took place as the start of the third wave of COVID in 2021. As such it had to be adapted heavily. We took a practical and pragmatic approach to this, but there were some events and sessions which could not run which are very dissappointing. As such this section is written partly to reflect our planned activity and how we had to adapt to circumstances.
+
+#### Writing up the Campaign to the rest of the school
+
+Responding to the material created by students and shaping into powerpoint to share back to students
+Link to powerpoint online. 
+
+#### Perfomance of the Campaign to the rest of the school
+
+Include photos - written in respose to the shape of the campaign.
