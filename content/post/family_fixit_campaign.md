@@ -105,8 +105,36 @@ This campaign was created with the help of funding from the iwill social action 
 
 There were three main phases of the project.
 
-- Fun and active workshops with recycled waste
-- Social Action workshops to create a campaign
-- Final Stage to make the campaign happens
+- Phase One - Fun and active workshops with recycled waste
+- Phase Two-  Social Action workshops to create a campaign
+- Phase Three - Communicating the Campaign
 
 Despite the challenges of delivering the project in COVID restricted times of spring and summer 2021 the first two stages were able to go ahead in full. The final stage had to be adapted. Read on to find out more.
+
+Whereas the first part of this report was written by or from the point of view of the young people. This part is written by the project team. Mick Chesterman, Govi Asano, Katrina Heath and Steve Summers. There is a section our team at the end of this report.
+
+{{< gallery caption-effect="fade" >}}
+  {{< figure thumb="" link="/post/images/week2/image074.jpg" caption="Mick Chesterman" alt="Mick Chesterman">}}
+  {{< figure thumb="" link="/post/images/week2/image028.jpg" caption="Govi Asano" >}}
+  {{< figure thumb="" link="/post/images/week4_5/image031.jpg" caption="Katrina Heath" alt="This is Katrina Heath" >}}
+  {{< figure thumb="" link="/post/images/week2/image020.jpg" caption="Steve Summers" alt="This is Steve Summers" >}}
+{{< /gallery >}}
+
+### Phase One - Fun and active workshops with recycled waste
+
+This phase was all about engagement. Engaging the young people in activities that were fun and relatable. And engaging the school by providing activities run by expert facilitators that are more tricky to run in day to day classroom life.
+
+We ran three sessions during this stage of the project. While they didn't necessarily need to, we linked the workshops to the overall them of waste reduction. This was done by working with materials that would mostly have otherwise gone into land fill.
+
+### Phase Two-  Social Action workshops to create a campaign
+
+This phase was perhaps the most challenging. Working with a primary school age and with a limited amount of time we decided for this project to limit the choice of the campaign to be something around reducing waste. There was a balance that we struck in planning between making sure that young people had a sense of ownership over the campaign and not spreading out too wide to encompass areas that were either covered already by larger charities or services, or on the otherhand unrealistic with out time span and resources.
+
+Of course this is the real heart of the matter when it comes to campaigns. We were able to increase the young people's awareness of these factors with a structured support when they were coming up with their ideas.
+
+{{< gallery caption-effect="fade" >}}
+  {{< figure thumb="" link="/post/images/campaign/campaign_slide_5.jpg" caption="Campaign Check List" >}}
+  {{< figure thumb="" link="/post/images/social_action_resources/sar_1.jpg" caption="Evaluating Other #iwill Campaigns" >}}
+  {{< figure thumb="" link="/post/images/social_action_resources/sar_2.jpg" caption="Evaluating Other #iwill Campaigns" >}}
+
+{{< /gallery >}}
