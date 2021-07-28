@@ -125,9 +125,11 @@ This phase was all about engagement. Engaging the young people in activities tha
 
 We ran three sessions during this stage of the project. While they didn't necessarily need to, we linked the workshops to the overall them of waste reduction. This was done by working with materials that would mostly have otherwise gone into land fill.
 
-### Phase Two-  Social Action workshops to create a campaign
+### Phase Two -  Social Action workshops to create a campaign
 
-This phase was perhaps the most challenging. Working with a primary school age and with a limited amount of time we decided for this project to limit the choice of the campaign to be something around reducing waste. There was a balance that we struck in planning between making sure that young people had a sense of ownership over the campaign and not spreading out too wide to encompass areas that were either covered already by larger charities or services, or on the otherhand unrealistic with out time span and resources.
+This phase was perhaps the most challenging of the whole project. After the very dynamic and physical making workshops, we were careful to make sure the shift to the more serious work of creating a campaign didn't feel like the end of the fun. To do this we adopted a drama based approach to be able to do serious things in a fun role play setting. This is was one of the tactics described below.
+
+#### Building Understanding what makes a Campaign
 
 Of course this is the real heart of the matter when it comes to campaigns. We were able to increase the young people's awareness of these factors with a structured support when they were coming up with their ideas.
 
@@ -135,5 +137,33 @@ Of course this is the real heart of the matter when it comes to campaigns. We we
   {{< figure thumb="" link="/post/images/campaign/campaign_slide_5.jpg" caption="Campaign Check List" >}}
   {{< figure thumb="" link="/post/images/social_action_resources/sar_1.jpg" caption="Evaluating Other #iwill Campaigns" >}}
   {{< figure thumb="" link="/post/images/social_action_resources/sar_2.jpg" caption="Evaluating Other #iwill Campaigns" >}}
-
 {{< /gallery >}}
+
+One of the first things we did was to
+
+#### Building Ownership of the Campaign
+
+Working with a primary school age and with a limited amount of time we decided for this project to limit the choice of the campaign to be something around reducing waste. There was a balance that we struck in planning between making sure that young people had a sense of ownership over the campaign and not spreading out too wide to encompass areas that were either covered already by larger charities or services, or on the otherhand unrealistic with out time span and resources.
+
+#### Campaigning in Role - and using other drama techniques
+
+As previously mentioned we drew on drama techniques as a way of maintaining the momentum of the starting engagement phase. Local drama practitioner Katrina Heath took a lead on this working closely with project leader Mick Chesterman. Together they hatched up
+
+**Drama Games to Mobilise Energy** : To start each session we used drama games. Drama games are X - and have the following advantages Y
+
+**Process Drama - campaigning in role** : Inspired by the work of Dorathy Heathcote (Mantle of the Expert) we planned an entire _process drama_ which the young people entered as they created their campaign. The summary of this scenario follows.
+
+![campaign slide](/post/images/campaign/campaign_slide_1.jpg)
+
+### Phase Three - Communicating the Campaign
+
+This phase of the project took place as the start of the third wave of COVID in 2021. As such it had to be adapted heavily. We took a practical and pragmatic approach to this, but there were some events and sessions which could not run which are very dissappointing. As such this section is written partly to reflect our planned activity and how we had to adapt to circumstances.
+
+#### Writing up the Campaign to the rest of the school
+
+Responding to the material created by students and shaping into powerpoint to share back to students
+Link to powerpoint online. 
+
+#### Perfomance of the Campaign to the rest of the school
+
+Include photos - written in respose to the shape of the campaign.
