@@ -73,7 +73,7 @@ Modern clothes made with **Mixed Materials are very tricky to recycle and to rep
 
 {{< youtube JXDrIvShZKU >}}
 
-#### There’s 50 million tonnes of E-waste a year! 
+#### There’s 50 million tonnes of E-waste a year!
 
 E-waste is made up of products with a plug or battery like computers and mobile phones. Globally there are over 50 million tonnes of e-waste created per year.
 
@@ -97,7 +97,6 @@ Here are some of our key campaign messages that we want to communicate.
 > “Say no to polluting and poisoning innocent people”
 
 > “Every gadget we repair is something that won’t become hazardous waste.”
-
 
 ## How this Campaign was created
 
