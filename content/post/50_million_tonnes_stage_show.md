@@ -7,7 +7,6 @@ cover-img: /post/images/50-million-tonnes.jpg
 ---
 ![Show](/post/images/50-million-tonnes.jpg)
 
-
 ### Date: 26, 27, 28 October - 11am, 1pm, 2.30pm
 ### Free, but booking essential
 ### Family bubbles can sit together.
