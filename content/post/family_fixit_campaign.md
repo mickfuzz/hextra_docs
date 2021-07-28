@@ -7,7 +7,7 @@ bigimg: [{src: "/post/images/week2/image013.jpg", desc: "Eleven"},{src: "/post/i
 thumbnail-img: /post/images/campaign/campaign_11.jpg
 draft: false
 ---
-![campaign summary slide](/post/images/campaign/campaign_slide_test.jpg)
+![campaign summary ](/post/images/campaign/campaign_slide_test.jpg)
 
 ## About this Campaign
 
@@ -38,11 +38,11 @@ Find out more about how to join us on Tuesdays after school on the [Fixit Club p
 
 {{< gallery caption-effect="fade" >}}
   {{< figure thumb="" link="/post/images/campaign/campaign_slide_11.jpg" >}}
-  {{< figure thumb="" link="/post/images/campaign/campaign_slide_12.jpg" caption="Sphere" >}}
+  {{< figure thumb="" link="/post/images/campaign/campaign_slide_12.jpg" >}}
   {{< figure thumb="" link="/post/images/campaign/campaign_slide_13.jpg" caption="Triangle" alt="This is a long comment about a triangle" >}}
   {{< figure thumb="" link="/post/images/campaign/campaign_slide_14.jpg" >}}
   {{< figure thumb="" link="/post/images/campaign/campaign_slide_15.jpg" caption="Sphere" >}}
-  {{< figure thumb="" link="/post/images/campaign/campaign_slide_16.jpg" caption="Triangle" alt="This is a long comment about a triangle" >}}
+  {{< figure thumb="" link="/post/images/campaign/campaign_slide_16.jpg" >}}
 {{< /gallery >}}
 
 ### Why our campaign matters.
@@ -123,7 +123,21 @@ Whereas the first part of this report was written by or from the point of view o
 
 This phase was all about engagement. Engaging the young people in activities that were fun and relatable. And engaging the school by providing activities run by expert facilitators that are more tricky to run in day to day classroom life.
 
-We ran three sessions during this stage of the project. While they didn't necessarily need to, we linked the workshops to the overall them of waste reduction. This was done by working with materials that would mostly have otherwise gone into land fill.
+We ran three sessions during this stage of the project. While they didn't need to, we linked the workshops to the overall them of waste reduction. This was done by working with materials that would mostly have otherwise gone into land fill.
+
+#### Circuit Boxes, Sketchy Circuits and Wonky Robots
+
+The starting two sessions were run by Steve Summers with the support of Mick Chesterman. The first session was an extended and adapted version of an interactive Science Show called 5that Steve first performed at Bradford University.
+
+
+#### Making Carnival Masks with Recycled materials
+
+Govi Asano is a community artist who has been involved in the well renowned Hand Made Parade group who organise a local festival in Todmorden called Lamplighter.
+
+She was able to bring elements of artistic and studio practice into this making session. There was a inspiring show of existing art using found and recycled materials from around tworking with emotions of wastehe world as well as local projects.
+
+![working with emotions of waste](/post/images/week3/image030.jpg)
+_Caption - working with emotions of waste_
 
 ### Phase Two -  Social Action workshops to create a campaign
 
@@ -131,19 +145,25 @@ This phase was perhaps the most challenging of the whole project. After the very
 
 #### Building Understanding what makes a Campaign
 
-Of course this is the real heart of the matter when it comes to campaigns. We were able to increase the young people's awareness of these factors with a structured support when they were coming up with their ideas.
+Winnable campaigns are built on solid foundations.
+We were able to increase the young people's awareness of these success factors with a structured support when they were coming up with their ideas.
 
-{{< gallery caption-effect="fade" >}}
-  {{< figure thumb="" link="/post/images/campaign/campaign_slide_5.jpg" caption="Campaign Check List" >}}
-  {{< figure thumb="" link="/post/images/social_action_resources/sar_1.jpg" caption="Evaluating Other #iwill Campaigns" >}}
-  {{< figure thumb="" link="/post/images/social_action_resources/sar_2.jpg" caption="Evaluating Other #iwill Campaigns" >}}
-{{< /gallery >}}
+We needed to compress quite complex issues into a shorter steps and a templated approach. We created the following documents and resources as a way to do this. Firstly a campaign check list which communicated the essentials.
 
-One of the first things we did was to
+![campaign check list](/post/images/campaign/campaign_slide_5.jpg)
+_Caption - campaign check list_
+
+Following this we asked students to evaluate other campaigns that had been funded by the same #iwill project funding.
+
+![campaign check list](/post/images/social_action_resources/sar_1.jpg)
+_Caption - Simple framework to evaluate Other #iwill Campaigns_
+
+![campaign check list](/post/images/social_action_resources/sar_2.jpg)
+_Caption - Example of an #iwill campaigns video_
 
 #### Building Ownership of the Campaign
 
-Working with a primary school age and with a limited amount of time we decided for this project to limit the choice of the campaign to be something around reducing waste. There was a balance that we struck in planning between making sure that young people had a sense of ownership over the campaign and not spreading out too wide to encompass areas that were either covered already by larger charities or services, or on the otherhand unrealistic with out time span and resources.
+Working with a primary school age and with a limited amount of time we decided for this project to limit the choice of the campaign to be something around reducing waste. There was a balance that we struck in planning between making sure that young people had a sense of ownership over the campaign and not spreading out too wide to encompass areas that were either covered already by larger charities or services, or on the other hand unrealistic with out time span and resources.
 
 #### Campaigning in Role - and using other drama techniques
 
@@ -154,6 +174,20 @@ As previously mentioned we drew on drama techniques as a way of maintaining the 
 **Process Drama - campaigning in role** : Inspired by the work of Dorathy Heathcote (Mantle of the Expert) we planned an entire _process drama_ which the young people entered as they created their campaign. The summary of this scenario follows.
 
 ![campaign slide](/post/images/campaign/campaign_slide_1.jpg)
+_Caption - Establishing a process drama scenario_
+
+**Drama technique "Hot Seat" - used to connect to emotions and explore perspectives** : We used a technique called hot seating to explore the emotions behind over consumption.
+
+![hot seat](/post/images/week4_5/image025.jpg)
+_Caption - Using a Hot Seat discussion to explore emotions of consumption_
+
+While Katrina kept in role as an avid consumer, Mick supported the process by recording some of the emotional responses and justifications that arose in the interaction.
+
+![emotions of consumption ](/post/images/social_action_resources/sar_emotions.jpg)
+_Caption - Documenting emotions of consumption_
+
+**Drama technique "Freeze Frame" - used to connect to emotions and explore perspectives** : Freeze Framing is a drama technique where participants have to recreate a still life scene. It is as if someone has taken a photo of people. However the facilitator can ask each member of the scene to explain what they are doing and their motivations. 
+
 
 ### Phase Three - Communicating the Campaign
 
