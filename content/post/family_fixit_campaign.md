@@ -167,7 +167,7 @@ Working with a primary school age and with a limited amount of time we decided f
 
 #### Campaigning in Role - and using other drama techniques
 
-As previously mentioned we drew on drama techniques as a way of maintaining the momentum of the starting engagement phase. Local drama practitioner Katrina Heath took a lead on this working closely with project leader Mick Chesterman. Together they hatched up
+As previously mentioned we drew on drama techniques as a way of maintaining the momentum of the starting engagement phase. Local drama practitioner Katrina Heath took a lead on this working closely with project leader Mick Chesterman. Together they hatched up a drama scenario that would wrap the whole social action / create a campaign process. Students played the role of newly employed advertising executives at a advertising agency devoted to social change.
 
 **Drama Games to Mobilise Energy** : To start each session we used drama games. Drama games are X - and have the following advantages Y
 
@@ -176,7 +176,9 @@ As previously mentioned we drew on drama techniques as a way of maintaining the 
 ![campaign slide](/post/images/campaign/campaign_slide_1.jpg)
 _Caption - Establishing a process drama scenario_
 
-**Drama technique "Hot Seat" - used to connect to emotions and explore perspectives** : We used a technique called hot seating to explore the emotions behind over consumption.
+The essence of this kind of drama process is that while student do not have all of the expertise and information needed to fully do the job, they must pretend that they do and do as good a job as they can. In this way it frees students to stretch themselves and do things which are out of their comfort zone, as it is not them doing it, it is their character, it's a part of the role they are playing.
+
+**Drama technique "Hot Seat" - used to connect to emotions and explore perspectives** : We used a technique called hot seating to explore the emotions behind over consumption. Katrina played the role of a consumer taking part in a focus group. Students had the role of advertisers who were asking questions to try to uncover her motivations for over consumption and the underlying emotions driving her behaviour.
 
 ![hot seat](/post/images/week4_5/image025.jpg)
 _Caption - Using a Hot Seat discussion to explore emotions of consumption_
@@ -186,7 +188,13 @@ While Katrina kept in role as an avid consumer, Mick supported the process by re
 ![emotions of consumption ](/post/images/social_action_resources/sar_emotions.jpg)
 _Caption - Documenting emotions of consumption_
 
-**Drama technique "Freeze Frame" - used to connect to emotions and explore perspectives** : Freeze Framing is a drama technique where participants have to recreate a still life scene. It is as if someone has taken a photo of people. However the facilitator can ask each member of the scene to explain what they are doing and their motivations. 
+**Drama technique "Freeze Frame" - used to explore solutions** :
+
+Freeze Framing is a drama technique where participants have to recreate a still life scene. It is as if someone has taken a photo of people. However the facilitator can ask each member of the scene to explain what they are doing and their motivations. We used this technique to ask students to quickly generate ideas about what solutions to issues of increasing consumer waste would be.
+
+![Freeze Frame](/post/images/week4_5/image029.jpg)
+_Caption - Using Freeze Frame technique to come up with small and large scale solutions_
+
 
 
 ### Phase Three - Communicating the Campaign
