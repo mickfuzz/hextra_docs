@@ -114,7 +114,7 @@ Whereas the first part of this report was written by or from the point of view o
 
 {{< gallery caption-effect="fade" >}}
   {{< figure thumb="" link="/post/images/week2/image074.jpg" caption="Mick Chesterman" alt="Mick Chesterman">}}
-  {{< figure thumb="" link="/post/images/week2/image028.jpg" caption="Govi Asano" >}}
+  {{< figure thumb="" link="/post/images/week3/image028.jpg" caption="Govi Asano" >}}
   {{< figure thumb="" link="/post/images/week4_5/image031.jpg" caption="Katrina Heath" alt="This is Katrina Heath" >}}
   {{< figure thumb="" link="/post/images/week2/image020.jpg" caption="Steve Summers" alt="This is Steve Summers" >}}
 {{< /gallery >}}
@@ -162,7 +162,7 @@ This phase of the project took place as the start of the third wave of COVID in 
 #### Writing up the Campaign to the rest of the school
 
 Responding to the material created by students and shaping into powerpoint to share back to students
-Link to powerpoint online. 
+Link to powerpoint online.
 
 #### Perfomance of the Campaign to the rest of the school
 
