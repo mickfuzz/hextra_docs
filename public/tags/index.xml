@@ -7,10 +7,64 @@
     <generator>Hugo -- gohugo.io</generator>
     <managingEditor>admin@scavengerlabs.org.uk (Scavengerlabs)</managingEditor>
     <webMaster>admin@scavengerlabs.org.uk (Scavengerlabs)</webMaster>
-    <lastBuildDate>Wed, 21 Jul 2021 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 04 Aug 2021 00:00:00 +0000</lastBuildDate>
     
 	<atom:link href="https://scavengerlabs.org/tags/index.xml" rel="self" type="application/rss+xml" />
     
+    
+    <item>
+      <title>course</title>
+      <link>https://scavengerlabs.org/tags/course/</link>
+      <pubDate>Wed, 04 Aug 2021 00:00:00 +0000</pubDate>
+      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
+      <guid>https://scavengerlabs.org/tags/course/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>home-ed</title>
+      <link>https://scavengerlabs.org/tags/home-ed/</link>
+      <pubDate>Wed, 04 Aug 2021 00:00:00 +0000</pubDate>
+      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
+      <guid>https://scavengerlabs.org/tags/home-ed/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>homeedsci</title>
+      <link>https://scavengerlabs.org/tags/homeedsci/</link>
+      <pubDate>Wed, 04 Aug 2021 00:00:00 +0000</pubDate>
+      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
+      <guid>https://scavengerlabs.org/tags/homeedsci/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>jodie</title>
+      <link>https://scavengerlabs.org/tags/jodie/</link>
+      <pubDate>Wed, 04 Aug 2021 00:00:00 +0000</pubDate>
+      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
+      <guid>https://scavengerlabs.org/tags/jodie/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>scavengerlabs</title>
+      <link>https://scavengerlabs.org/tags/scavengerlabs/</link>
+      <pubDate>Wed, 04 Aug 2021 00:00:00 +0000</pubDate>
+      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
+      <guid>https://scavengerlabs.org/tags/scavengerlabs/</guid>
+      <description></description>
+    </item>
+    
+    <item>
+      <title>science</title>
+      <link>https://scavengerlabs.org/tags/science/</link>
+      <pubDate>Wed, 04 Aug 2021 00:00:00 +0000</pubDate>
+      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
+      <guid>https://scavengerlabs.org/tags/science/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>campaign</title>
@@ -45,15 +99,6 @@
       <pubDate>Wed, 21 Jul 2021 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
       <guid>https://scavengerlabs.org/tags/pics-vids/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>scavengerlabs</title>
-      <link>https://scavengerlabs.org/tags/scavengerlabs/</link>
-      <pubDate>Wed, 21 Jul 2021 00:00:00 +0000</pubDate>
-      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/tags/scavengerlabs/</guid>
       <description></description>
     </item>
     
