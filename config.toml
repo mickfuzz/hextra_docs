@@ -127,6 +127,11 @@ homeTitle = "Scavenger Labs" # Set a different text for the header on the home p
         weight = 3
 
   [[menu.main]]
+              parent = "workshops"
+              name = "Home Ed Science Workshops"
+              url = "tags/homeedsci"
+              weight = 1
+  [[menu.main]]
         parent = "workshops"
         name = "Summary of Workshops"
         url = "page/about"
