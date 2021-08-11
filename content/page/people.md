@@ -37,6 +37,8 @@ The #iwill campaign team included -  Mick Chesterman, Govi Asano, Katrina Heath 
 
 ### Mick Chesterman
 
+![photo of mick](/page/images/mick-crop.jpg)
+
 My current passion is teaching various kinds of digital and physical making in interesting and inclusive ways. This involves digital game making and building arcade machines, physical computing using Microbits and Crumbles and anything to do with the web and media making. Whenever possible I'll bring in elements of play, social justice and thinking in systems (technology doesn't have to be techy).
 
 I am also a scavenger joining Steve Summers and many others in enjoying the pleasure and educational value of taking apart broken domestic electronics and other machines and re-using the parts in simple electronics projects.  
