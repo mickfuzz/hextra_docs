@@ -47,18 +47,19 @@ Find out more about how to join us on Tuesdays after school on the [Fixit Club p
 
 ### Why our campaign matters.
 
-This project has been a lot of fun but it’s important too!
+> This project has been a lot of fun but it’s important too!
 
 We love our clothes and electronics when we have them. But they become dangerous when they leave us and become waste.
 
 In our repair club we  will reduce our waste and find out the, hidden story of Textile and e-Waste (electronic waste). It doesn’t just disappear into thin air.
 
-At Ferney Lee we found out about some important facts as we started this #iwill campaign project.
+At Ferney Lee we found out about some important facts as we started this #iwill campaign project. We want to sharing these facts with you below.
 
 #### Video Report - High cost of Fast fashion
 
 {{< youtube elU32XNj8PM >}}
 
+We watched this video about the high costs of fast fashion. It shows a family and a journalist going on a journey to find out where the clothes that they throw away go. It uncovered some worrying facts. 
 
 #### Less than 1% of textile waste is really recycled
 
