@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Drafts on Scavenger Labs</title>
+    <link>https://scavengerlabs.org/drafts/</link>
+    <description>Recent content in Drafts on Scavenger Labs</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <managingEditor>admin@scavengerlabs.org.uk (Scavengerlabs)</managingEditor>
+    <webMaster>admin@scavengerlabs.org.uk (Scavengerlabs)</webMaster>
+    
+	<atom:link href="https://scavengerlabs.org/drafts/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    <item>
+      <title></title>
+      <link>https://scavengerlabs.org/drafts/draft_mick_bio/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
+      <guid>https://scavengerlabs.org/drafts/draft_mick_bio/</guid>
+      <description>Mick Chesterman My current passion is teaching and researching diverse forms of digital and physical making. This involves digital game making and building arcade machines, physical computing and anything to do with the web and media making. Whenever possible I&amp;rsquo;ll bring in elements of play, social justice and thinking in systems.
+My PhD in Education (ESRI) at Manchester Met is focused on game making with families. Game Design Patterns have jumped out of my research as an area of interest.</description>
+    </item>
+    
+  </channel>
+</rss>
