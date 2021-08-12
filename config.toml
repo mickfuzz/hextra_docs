@@ -96,9 +96,16 @@ homeTitle = "Scavenger Labs" # Set a different text for the header on the home p
     url = "tags/events"
     weight = 1
 [[menu.main]]
+            identifier = "people"
+            name = "People"
+            weight = 2
+            url = "page/people/"
+
+[[menu.main]]
         identifier = "projects"
         name = "Projects"
-        weight = 2
+        weight = 3
+
 
     [[menu.main]]
         parent = "projects"
