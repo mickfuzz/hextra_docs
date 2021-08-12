@@ -37,12 +37,12 @@ The #iwill campaign team included -  Mick Chesterman, Govi Asano, Katrina Heath 
 
 ### Mick Chesterman
 
-![photo of mick](/page/images/mick-crop.jpg)
+![photo of mick](/page/images/mick_cropped.png)
 
 My current passion is teaching various kinds of digital and physical making in interesting and inclusive ways. This involves digital game making and building arcade machines, physical computing using Microbits and Crumbles and anything to do with the web and media making. Whenever possible I'll bring in elements of play, social justice and thinking in systems (technology doesn't have to be techy).
 
 I am also a scavenger of technology, joining Steve Summers and many others in enjoying the pleasure and educational value of taking apart broken domestic electronics and other machines and re-using the parts in simple electronics projects.  
 
-My background in teaching is wide involving over 25 years of community based education involving teaching languages, community communications and technology. Since the very beginning of the Web, I have been an advocate of using technology in an appropriate way to help the aims of community and campaign groups. Much of my work has been about creating accessible learning resources for tech tools culminating in the coordination the FLOSS Manuals project, promoting Free Manuals for Free Software. I have a Computing MSc and PGCE in Computing with ICT from Manchester Met. I currently work part time at Manchester Met as a tutor in the Childhood, Youth and Education Studies school.
+My background in teaching is wide involving over 25 years of community based education involving teaching languages, community communications and technology. Since the very beginning of the Web, I have been an advocate of using technology in an appropriate way to help the aims of community and campaign groups. I have a Computing MSc and PGCE in Computing with ICT from Manchester Met. I currently work part time at Manchester Met as a tutor in the Childhood, Youth and Education Studies school.
 
 I am doing a PhD in Education at Manchester Met Uni. The subject matter is game making with families. My research also involves creating new educational approaches. One of the things that has jumped out of my research is the value if finding and using design patterns when learning coding. There are many game design patterns that are widely recognised and that familiarity is a good fund to tap.
