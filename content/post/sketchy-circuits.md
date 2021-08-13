@@ -4,6 +4,7 @@ subtitle: Educational activities for 2021
 date: 2021-07-21
 tags: ["scavengerlabs", "pics-vids"]
 cover-img: /post/images/week2/image060.jpg
+draft: treasure
 ---
 ![Show](/post/images/week2/image060.jpg)
 

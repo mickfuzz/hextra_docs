@@ -2,7 +2,7 @@
 title: Todmorden Makery - a new maker space project
 subtitle: Scavenger Labs start a new space for making, repairing and inventing
 date: 2021-06-18
-tags: ["makery", "todmorden", "maker space", "repair cafe"]
+tags: ["makery", "todmorden", "maker space", "repair cafe", "tod-makery"]
 cover-img: /post/images/bike-repair.png
 ---
 ![Image of the first Repair Cafe at the new Todmorden Makery workshop](/post/images/bike_repair.png)

@@ -2,7 +2,7 @@
 title: Making the Family Fixit Campaign
 subtitle: MA campaign by Ferney Lee schoolchildren to encourage fixing to reduce textile and electronic waste
 date: 2021-08-10
-tags: ["scavengerlabs", "iwill", "campaign", "ewaste", "textiles"  ]
+tags: ["scavengerlabs", "iwill", "campaign", "ewaste", "textiles", "makery"  ]
 bigimg: [{src: "/post/images/week2/image013.jpg", desc: "Eleven"},{src: "/post/images/week2/image020.jpg", desc: "Eleven"},{src: "/post/images/week2/image044.jpg", desc: "Eleven"},{src: "/post/images/week3/image044.jpg", desc: "Eleven"}]
 thumbnail-img: /post/images/campaign/campaign_slide_5.jpg
 draft: false

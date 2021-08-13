@@ -9,8 +9,83 @@
   
   <url>
     <loc>https://scavengerlabs.org/</loc>
-    <lastmod>2021-08-10T00:00:00+00:00</lastmod>
+    <lastmod>2021-08-13T00:00:00+00:00</lastmod>
     <priority>0</priority>
+  </url>
+  
+  <url>
+    <loc>https://scavengerlabs.org/tags/arcade/</loc>
+    <lastmod>2021-08-13T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://scavengerlabs.org/tags/course/</loc>
+    <lastmod>2021-08-13T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://scavengerlabs.org/tags/game-making/</loc>
+    <lastmod>2021-08-13T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://scavengerlabs.org/tags/games/</loc>
+    <lastmod>2021-08-13T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://scavengerlabs.org/tags/home-ed/</loc>
+    <lastmod>2021-08-13T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://scavengerlabs.org/tags/homeedsci/</loc>
+    <lastmod>2021-08-13T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://scavengerlabs.org/tags/jodie/</loc>
+    <lastmod>2021-08-13T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://scavengerlabs.org/post/game_making_arcade_home_ed/</loc>
+    <lastmod>2021-08-13T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://scavengerlabs.org/tags/makery/</loc>
+    <lastmod>2021-08-13T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://scavengerlabs.org/tags/mick/</loc>
+    <lastmod>2021-08-13T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://scavengerlabs.org/post/</loc>
+    <lastmod>2021-08-13T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://scavengerlabs.org/tags/scavengerlabs/</loc>
+    <lastmod>2021-08-13T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://scavengerlabs.org/tags/science/</loc>
+    <lastmod>2021-08-13T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://scavengerlabs.org/tags/</loc>
+    <lastmod>2021-08-13T00:00:00+00:00</lastmod>
+  </url>
+  
+  <url>
+    <loc>https://scavengerlabs.org/post/the_sciencelab_home-ed/</loc>
+    <lastmod>2021-08-13T00:00:00+00:00</lastmod>
   </url>
   
   <url>
@@ -34,53 +109,8 @@
   </url>
   
   <url>
-    <loc>https://scavengerlabs.org/post/</loc>
-    <lastmod>2021-08-10T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>https://scavengerlabs.org/tags/scavengerlabs/</loc>
-    <lastmod>2021-08-10T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>https://scavengerlabs.org/tags/</loc>
-    <lastmod>2021-08-10T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
     <loc>https://scavengerlabs.org/tags/textiles/</loc>
     <lastmod>2021-08-10T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>https://scavengerlabs.org/tags/course/</loc>
-    <lastmod>2021-08-04T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>https://scavengerlabs.org/tags/home-ed/</loc>
-    <lastmod>2021-08-04T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>https://scavengerlabs.org/tags/homeedsci/</loc>
-    <lastmod>2021-08-04T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>https://scavengerlabs.org/tags/jodie/</loc>
-    <lastmod>2021-08-04T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>https://scavengerlabs.org/tags/science/</loc>
-    <lastmod>2021-08-04T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
-    <loc>https://scavengerlabs.org/post/home_ed_science/</loc>
-    <lastmod>2021-08-04T00:00:00+00:00</lastmod>
   </url>
   
   <url>
@@ -99,12 +129,12 @@
   </url>
   
   <url>
-    <loc>https://scavengerlabs.org/tags/maker-space/</loc>
-    <lastmod>2021-06-18T00:00:00+00:00</lastmod>
+    <loc>https://scavengerlabs.org/tags/tod-makery/</loc>
+    <lastmod>2021-07-21T00:00:00+00:00</lastmod>
   </url>
   
   <url>
-    <loc>https://scavengerlabs.org/tags/makery/</loc>
+    <loc>https://scavengerlabs.org/tags/maker-space/</loc>
     <lastmod>2021-06-18T00:00:00+00:00</lastmod>
   </url>
   
@@ -357,6 +387,10 @@
   
   <url>
     <loc>https://scavengerlabs.org/unmaking/</loc>
+  </url>
+  
+  <url>
+    <loc>https://scavengerlabs.org/page/workshops/</loc>
   </url>
   
 </urlset>

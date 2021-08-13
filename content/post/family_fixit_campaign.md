@@ -2,7 +2,7 @@
 title: Family Fixit Campaign
 subtitle: A campaign by Ferney Lee schoolchildren to encourage fixing to reduce textile and electronic waste
 date: 2021-07-21
-tags: ["scavengerlabs", "iwill", "campaign", "ewaste", "textiles"  ]
+tags: ["scavengerlabs", "iwill", "campaign", "ewaste", "textiles", "tod-makery", "makery" ]
 bigimg: [{src: "/post/images/week2/image013.jpg", desc: "Eleven"},{src: "/post/images/week2/image020.jpg", desc: "Eleven"},{src: "/post/images/week2/image044.jpg", desc: "Eleven"},{src: "/post/images/week3/image044.jpg", desc: "Eleven"}]
 thumbnail-img: /post/images/campaign/campaign_11.jpg
 draft: false
@@ -59,7 +59,7 @@ At Ferney Lee we found out about some important facts as we started this #iwill 
 
 {{< youtube elU32XNj8PM >}}
 
-We watched this video about the high costs of fast fashion. It shows a family and a journalist going on a journey to find out where the clothes that they throw away go. It uncovered some worrying facts. 
+We watched this video about the high costs of fast fashion. It shows a family and a journalist going on a journey to find out where the clothes that they throw away go. It uncovered some worrying facts.
 
 #### Less than 1% of textile waste is really recycled
 

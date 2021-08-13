@@ -16,6 +16,7 @@ Steve Summers, Jodie Unau and Mick Chesterman are our Home Ed team based in the 
 
 ### Stephen Summers
 
+![photo of steve](/page/images/S-Summers_330.jpg)  
 ![photo of steve](/page/images/steve_1.jpg)  
 
 Stephen Summers is a qualified teacher with over fifteen years’ experience as a workshop leader and science communicator. In 2007 he started Noisy Toys as an educational service to combine aspects of science with music and creativity; learning through ‘hands-on’ activities.  [http://noisytoys.org](http://noisytoys.org)
