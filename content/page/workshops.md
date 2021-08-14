@@ -17,7 +17,7 @@ We are running some workshops for home educating families starting in October 20
 - Mondays 12.00 - 13.45 - Making and Coding (Game Making) - Making games together as a fantastic and fun way to learn real computer coding practices and hands-on making skills
 - Mondays 14.30 - 15.45 - The Science Lab -A series of introductory science workshops exploring key concepts in biology, chemistry and physics in a safe, fun and inclusive environment
 
-<button type="button" onclick="location.href='/post/home_ed_2021#how-to-book-on'" id="meeting">More information and booking on Home Ed Workshops</button>
+<button type="button" onclick="location.href='/post/home_ed_2021'" id="meeting">More information and booking on Home Ed Workshops</button>
 
 ## Structured Workshops for Schools and Home Ed Groups
 
