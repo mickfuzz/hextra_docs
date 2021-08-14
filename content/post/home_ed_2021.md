@@ -20,7 +20,7 @@ Scavenger Labs are offering a two partner workshops in our new education centre 
 - Mondays 12.00 - 13.45 - Making and Coding (Game Making) - Making games together as a fantastic and fun way to learn real computer coding practices and hands-on making skills
 - Mondays 14.30 - 15.45 - The Science Lab -A series of introductory science workshops exploring key concepts in biology, chemistry and physics in a safe, fun and inclusive environment
 
-<button type="button" onclick="location.href='/post/home_ed_2021#how-to-book-on'" id="meeting">Book On to the Science Lab</button>
+<button type="button" onclick="location.href='/post/home_ed_2021#how-to-book-on'" id="meeting">Book a Home Ed Workshop</button>
 
 <!--more-->
 
@@ -52,7 +52,7 @@ Making games together as a family as a fantastic and fun way to learn real compu
 - Dates: Starting November 1st till 13th December
 - Location: [Todmorden Makery Workshop](http://todmordenmakery.org.uk) in Todmorden College
 
-<button type="button" onclick="location.href='/post/home_ed_2021#how-to-book-on'" id="meeting">Book On to the Making and Coding</button>
+<button type="button" onclick="location.href='/post/home_ed_2021#how-to-book-on'" id="meeting">Book On to the Making an </button>
 
 
 ## Frequently Asked Questions
@@ -66,11 +66,11 @@ A: This may be possible depending on ages, etc. Contact us and we can work this 
 Q: What are class sizes?
 A: Up to 12 young people
 
-Q: Who will be leading the sessions
-A: All facilitators are professional DBS checked - see our Bios here -
+Q: Who will be leading the sessions?
+A: All facilitators are professional DBS checked - [read all about us here](/page/people/)
 
 Q. How can I find out more information on the sessions
-A: Email Jodie about the Science Lab and Mick about Game Making
+A: Email Jodie (jodie.unau @ hotmail.co.uk) about the Science Lab and Mick (mick @ flossmanuals.net) about Game Making
 
 
 ## How to Book On

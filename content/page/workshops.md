@@ -8,12 +8,16 @@ This page gives an overview of our current workshops and activities. It starts w
 
 ## Upcoming Public Workshops
 
-We are running some workshops for home educating families starting in October 2021. They are focused on
+We are running some workshops for home educating families starting in October 2021.
 
-- The Science Lab
-- Making and Coding (Game Making)
+- Age Range - 10-14
+- Dates: Mondays starting November 1st till 13th December
+- Cost per course - £95  for 7 sessions - (discount if you also book both £150)
+- Location: Todmorden Makery in Todmorden College
+- Mondays 12.00 - 13.45 - Making and Coding (Game Making) - Making games together as a fantastic and fun way to learn real computer coding practices and hands-on making skills
+- Mondays 14.30 - 15.45 - The Science Lab -A series of introductory science workshops exploring key concepts in biology, chemistry and physics in a safe, fun and inclusive environment
 
-For full information including how to book see this page. 
+<button type="button" onclick="location.href='/post/home_ed_2021#how-to-book-on'" id="meeting">More information and booking on Home Ed Workshops</button>
 
 ## Structured Workshops for Schools and Home Ed Groups
 
