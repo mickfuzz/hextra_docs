@@ -32,18 +32,19 @@ Fixing is magic. You can breathe new life into the things you love. You can buil
 
 Find out more about how to join us on Tuesdays after school on the [Fixit Club page of the Todmorden Makery Website](https://todmordenmakery.org.uk/2021/07/06/workshop-young-people-family-fixit-club/)
 
-![campaign summary slide](/post/images/campaign/campaign_slide_test.jpg)
 
-### Our campaign as a slideshow
+### Our workshops as a slideshow
 
 {{< gallery caption-effect="fade" >}}
-  {{< figure thumb="" link="/post/images/campaign/campaign_slide_11.jpg" >}}
-  {{< figure thumb="" link="/post/images/campaign/campaign_slide_12.jpg" >}}
-  {{< figure thumb="" link="/post/images/campaign/campaign_slide_13.jpg" caption="Triangle" alt="This is a long comment about a triangle" >}}
-  {{< figure thumb="" link="/post/images/campaign/campaign_slide_14.jpg" >}}
-  {{< figure thumb="" link="/post/images/campaign/campaign_slide_15.jpg" caption="Sphere" >}}
-  {{< figure thumb="" link="/post/images/campaign/campaign_slide_16.jpg" >}}
+  {{< figure thumb="" link="/post/images/week2/image020.jpg" caption="Robot Building" alt="Robot Building">}}
+  {{< figure thumb="" link="/post/images/week2/image027.jpg" caption="Robot Building" alt="Robot Building">}}
+  {{< figure thumb="" link="/post/images/week2/image056.jpg" caption="Robot Building" alt="Robot Building">}}
+  {{< figure thumb="" link="/post/images/week3/image082.jpg" caption="Mask Making with Waste" alt="Mask Making with Waste">}}
+  {{< figure thumb="" link="/post/images/week3/image087.jpg" caption="Mask Making with Waste" alt="Mask Making with Waste">}}
+  {{< figure thumb="" link="/post/images/week3/image011.jpg" caption="Mask Making with Waste" alt="Mask Making with Waste">}}
+
 {{< /gallery >}}
+
 
 ### Why our campaign matters.
 
@@ -54,6 +55,9 @@ We love our clothes and electronics when we have them. But they become dangerous
 In our repair club we  will reduce our waste and find out the, hidden story of Textile and e-Waste (electronic waste). It doesn’t just disappear into thin air.
 
 At Ferney Lee we found out about some important facts as we started this #iwill campaign project. We want to sharing these facts with you below.
+
+![campaign summary slide](/post/images/campaign/campaign_slide_test.jpg)
+
 
 #### Video Report - High cost of Fast fashion
 
@@ -68,6 +72,8 @@ Globally about **92 million tonnes of textiles waste** is created each year!
 **Less than 1 percent** - actually gets reused into other fabric materials.
 
 Modern clothes made with **Mixed Materials are very tricky to recycle and to repair**. Pure Cotton, denim and wool clothes cost a little bit more but they last longer and can be recycled and repaired more easily.
+
+![campaign summary slide](/post/images/campaign/campaign_slide_9.jpg)
 
 
 #### Video Report - E-Waste in Accra, Ghana
@@ -98,3 +104,21 @@ Here are some of our key campaign messages that we want to communicate.
 > “Say no to polluting and poisoning innocent people”
 
 > “Every gadget we repair is something that won’t become hazardous waste.”
+
+
+### What we want to you to do!
+
+#### Learn repair skills at Todmorden makery
+
+You can learn repairing and making skills with fun and family friendly activities.
+
+![campaign slide](/post/images/campaign/campaign_slide_18.jpg)
+
+Help Fixit the Phoenix breathe new life into your old stuff
+
+We can reuse some waste textiles and electronics or find out what happens to what we can’t.
+Fixing is magic. You can breathe new life into the things you love. You can build your skills up from simple fixes to highly skilled ones.
+
+[Join our FREE family fixing club](https://todmordenmakery.org.uk/2021/07/06/workshop-young-people-family-fixit-club/) to learn repair skills and to find out more about what happens to our waste.
+
+![campaign slide](/post/images/campaign/campaign_slide_19.jpg)
