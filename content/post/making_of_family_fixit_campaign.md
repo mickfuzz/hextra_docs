@@ -87,7 +87,8 @@ Students built and coded a wonky-shonky dancing disco robot using Crumble contro
 
 We started to really introduce the idea of making a campaign in this session and pitched the robot making as making an interactive robot to get the attention of an audience.
 
-https://www.youtube.com/watch?v=7Z9oCgtYuu0&t=39s
+{{< youtube 7Z9oCgtYuu0 >}}
+
 
 The movement and lights that students created on the robot would draw attention to the their key messages about e-waste.
 
