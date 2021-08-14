@@ -6,6 +6,15 @@ comments: false
 
 This page gives an overview of our current workshops and activities. It starts with our more structured workshops and the second part of the page describes some of our drop-in activities and installations.
 
+## Upcoming Public Workshops
+
+We are running some workshops for home educating families starting in October 2021. They are focused on
+
+- The Science Lab
+- Making and Coding (Game Making)
+
+For full information including how to book see this page. 
+
 ## Structured Workshops for Schools and Home Ed Groups
 
 ### Buggy Battles

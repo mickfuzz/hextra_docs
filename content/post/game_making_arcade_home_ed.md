@@ -3,12 +3,12 @@ title: Make and Coding (Games)
 subtitle: Making games together as a fantastic and fun way to learn real computer coding practices and hands-on making skills
 date: 2021-08-13
 tags: ["scavengerlabs", "science", "home-ed", "mick", "course", "games", makery, game making, arcade,   ]
-draft: false
+draft: true
 bigimg: [{src: "/post/images/workshop_promo/game_making_2.jpg", desc: "Game Making Workshop"}]
 ---
 ![ Game Making](/post/images/workshop_promo/game_making_2.jpg)
 
-### Make and Coding : Make your own Arcade Console Game
+### Making and Coding : Make your own Arcade Console Game
 
 Making games together as a family as a fantastic and fun way to learn real computer coding practices. The way you’ll learn is to make your own game based on a starting template of a platform game. The kinds of skills you will develop are in coding, planning, designing digital products and team communication.
 
