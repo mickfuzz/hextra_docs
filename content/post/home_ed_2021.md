@@ -57,19 +57,19 @@ Making games together as a family as a fantastic and fun way to learn real compu
 
 ## Frequently Asked Questions
 
-Q: Is this a drop off session or do parents have to stay?
+Q: Is this a drop off session or do parents have to stay?\
 A: The Game Making session is designed for families to attend but it can be a drop off it that’s more convenient. For Science Lab sessions they are usually run as drop offs but you are welcome to attend if this suits your family.
 
-Q: Can siblings outside the age range attend?
+Q: Can siblings outside the age range attend?\
 A: This may be possible depending on ages, etc. Contact us and we can work this out with you.
 
-Q: What are class sizes?
+Q: What are class sizes?\
 A: Up to 12 young people
 
-Q: Who will be leading the sessions?
-A: All facilitators are professional DBS checked - [read all about us here](/page/people/)
+Q: Who will be leading the sessions?\
+A: All facilitators are professionally trained with relevant PGCE qualifications and DBS checked. Most importantly we are passionate about informal teaching and inclusive and engaging approaches - [read all about us here](/page/people/)
 
-Q. How can I find out more information on the sessions
+Q. How can I find out more information on the sessions?\  
 A: Email Jodie (jodie.unau @ hotmail.co.uk) about the Science Lab and Mick (mick @ flossmanuals.net) about Game Making
 
 
