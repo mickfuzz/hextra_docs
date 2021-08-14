@@ -1,8 +1,11 @@
 ---
 title: Workshops, Installations and Activities
 subtitle: A Summary of our Workshops, Installations and Activities
+bigimg: [{src: "/post/images/week2/image060.jpg"}]
 comments: false
 ---
+
+![ Wonky Robots ](/images/wonkyrobots.jpg)
 
 This page gives an overview of our current workshops and activities. It starts with our more structured workshops and the second part of the page describes some of our drop-in activities and installations.
 
@@ -45,9 +48,10 @@ Inside our kit boxes we find upcycled e-waste from dead computers. With this tre
 
 
 ### Wonky Robots
-We build and code a wonky shonky dancing disco robot using Crumble controllers and block coding. This workshop is a quick fun way to expore coding and electronics and engineering. It can be run as a one off or as a more involved project to develop design and project working skills. There is no limit to what these robots can do!
+We build and code a wonky shonky dancing disco robot using Crumble controllers and block coding. This workshop is a quick fun way to explore coding and electronics and engineering. It can be run as a one off or as a more involved project to develop design and project working skills. There is no limit to what these robots can do!
 
-![ Wonky Robots ](/images/wonkyrobots.jpg)
+![Robots](/post/images/week2/image060.jpg)
+
 <!--
 ### The Scavengers Tinkering workshops
 Make the Robot Chicken and the Entropic Agitator. Old fans from broken computers, re-purposed into motors which we power from our 9 volt batteries (rechargeable, of course) to make strange and wonderful things happen. Working in groups we open our boxes and find… just a load of junk! With this we can easily construct some simple noise machines, dipping our toes into the mysteries of electromagnetism and acoustics on the way.

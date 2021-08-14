@@ -1,20 +1,24 @@
 ---
 title: Making the Family Fixit Campaign
-subtitle: MA campaign by Ferney Lee schoolchildren to encourage fixing to reduce textile and electronic waste
+subtitle: A campaign by Ferney Lee schoolchildren to encourage fixing to reduce textile and electronic waste
 date: 2021-08-10
 tags: ["scavengerlabs", "iwill", "campaign", "ewaste", "textiles", "makery"  ]
-bigimg: [{src: "/post/images/week2/image013.jpg", desc: "Eleven"},{src: "/post/images/week2/image020.jpg", desc: "Eleven"},{src: "/post/images/week2/image044.jpg", desc: "Eleven"},{src: "/post/images/week3/image044.jpg", desc: "Eleven"}]
+bigimg: [{src: "/post/images/week2/image013.jpg", desc: "Ferney Lee campaign"},{src: "/post/images/week2/image020.jpg", desc: "Ferney Lee campaign"},{src: "/post/images/week2/image044.jpg", desc: "Ferney Lee campaign"},{src: "/post/images/week3/image044.jpg", desc: "Ferney Lee campaign"}]
 thumbnail-img: /post/images/campaign/campaign_slide_5.jpg
 draft: false
 ---
 Making the Family Fixit Campaign with Ferney Lee School. A group of campaigners, artists and educators came together with the schoolchildren and staff at the school to create an environmental campaign to reduce waste.
 
-This report describes what we did and what was valuable about the processes we used. It is aimed at other educators who may want to take inspiration from our activities and perhaps reuse them in their own way.
+This report describes what we did and what was valuable about the processes we used. It is aimed at other educators who may want to take inspiration from our activities and perhaps reuse them in their own way. The report covers the three main phases of the project
+
+- Phase One - Fun and active workshops with recycled waste
+- Phase Two-  Social Action workshops to create a campaign
+- Phase Three - Communicating the Campaign
 
 ![campaign check list](/post/images/campaign/campaign_slide_5.jpg)
 _Caption - campaign check list_
+
 <!--more-->
-![campaign summary ](/post/images/campaign/campaign_slide_test.jpg)
 
 ## About this Campaign
 
@@ -22,7 +26,10 @@ This campaign was created by Year 6 students at Ferney Lee Primary School in the
 
 The full [campaign is on a separate page here.]({{< ref "/post/family_fixit_campaign" >}}) but the headlines follow here.
 
-## Fix it Don’t Ditch It Campaign
+![campaign summary ](/post/images/campaign/campaign_slide_test.jpg)
+_Caption - why this campaign matters_
+
+### Fix it Don’t Ditch It Campaign
 
 **Help Fixit the Phoenix breathe new life into your old stuff**
 
@@ -65,18 +72,30 @@ This phase was all about engagement. Engaging the young people in activities tha
 
 We ran three sessions during this stage of the project. While they didn't need to, we linked the workshops to the overall them of waste reduction. This was done by working with materials that would mostly have otherwise gone into land fill.
 
-#### Circuit Boxes, Sketchy Circuits and Wonky Robots
 
-The starting two sessions were run by Steve Summers with the support of Mick Chesterman. The first session was an extended and adapted version of an interactive Science Show called 5that Steve first performed at Bradford University.
+#### Week 1 - 50 million Tonnes Show and Circuit Boxes
 
+The starting two sessions were run by Steve Summers with the support of Mick Chesterman. The first session started with an extended and adapted version of an interactive Science Show called that Steve first performed at Bradford University called 50 million tonnes.
 
-{{< gallery caption-effect="fade" >}}
-  {{< figure thumb="" link="/post/images/week2/image074.jpg" caption="Mick Chesterman" alt="Mick Chesterman">}}
-  {{< figure thumb="" link="/post/images/week3/image028.jpg" caption="Govi Asano" >}}
-  {{< figure thumb="" link="/post/images/week4_5/image031.jpg" caption="Katrina Heath" alt="This is Katrina Heath" >}}
-  {{< figure thumb="" link="/post/images/week2/image020.jpg" caption="Steve Summers" alt="This is Steve Summers" >}}
-{{< /gallery >}}
-Gallery of Creative Electronic Waste Workshops
+![50 million tonnes](/post/images/50-million-tonnes.jpg)
+
+The students were then asked to take part in a workshop called Sonic Circuit Boxes. This workshop covers the science of sound and basic circuitry - applied to everyday technology such as motors, fans and speakers- whilst addressing environmental issues around waste, recycling and disposable electronics.
+
+#### Week 2 - Sketchy Circuits and Wonky Robots
+
+Students built and coded a wonky-shonky dancing disco robot using Crumble controllers and its block coding. This workshop was a quick fun way to explore coding and electronics and engineering.
+
+We started to really introduce the idea of making a campaign in this session and pitched the robot making as making an interactive robot to get the attention of an audience.
+
+https://www.youtube.com/watch?v=7Z9oCgtYuu0&t=39s
+
+The movement and lights that students created on the robot would draw attention to the their key messages about e-waste.
+
+![Robots](/post/images/week2/image060.jpg)
+
+The end results were real pleasure to see and the young people had a high degree of focus in the final stages to get their interactive robots with their quick messages around e-waste ready.
+
+![ Wonky Robots ](/images/wonkyrobots.jpg)
 
 #### Making Carnival Masks with Recycled materials
 
@@ -93,8 +112,7 @@ This phase was perhaps the most challenging of the whole project. After the very
 
 #### Building Understanding what makes a Campaign
 
-Winnable campaigns are built on solid foundations.
-We were able to increase the young people's awareness of these success factors with a structured support when they were coming up with their ideas.
+Winnable campaigns are built on solid foundations. We were able to increase the young people's awareness of these success factors with a structured support when they were coming up with their ideas.
 
 We needed to compress quite complex issues into a shorter steps and a templated approach. We created the following documents and resources as a way to do this. Firstly a campaign check list which communicated the essentials.
 
@@ -117,9 +135,9 @@ Working with a primary school age and with a limited amount of time we decided f
 
 As previously mentioned we drew on drama techniques as a way of maintaining the momentum of the starting engagement phase. Local drama practitioner Katrina Heath took a lead on this working closely with project leader Mick Chesterman. Together they hatched up a drama scenario that would wrap the whole social action / create a campaign process. Students played the role of newly employed advertising executives at a advertising agency devoted to social change.
 
-**Drama Games to Mobilise Energy** : To start each session we used drama games. Drama games are X - and have the following advantages Y
+**Drama Games to Mobilise Energy** : To start each session we used drama games. Drama games are often physical or vocal activities often designed to get drama participants warmed up. They are also used by educators when shifting the energy of young people and adults to get them ready to do something new. Drama games have the following advantage of changing the outlook of young people to get them out of their comfort zone in a fun way before moving on to more challenging activites.
 
-**Process Drama - campaigning in role** : Inspired by the work of Dorathy Heathcote (Mantle of the Expert) we planned an entire _process drama_ which the young people entered as they created their campaign. The summary of this scenario follows.
+**Process Drama - campaigning in role** : Inspired by the work of Dorothy Heathcote (Mantle of the Expert) we planned an entire _process drama_ which the young people entered as they created their campaign. The summary of this scenario follows.
 
 ![campaign slide](/post/images/campaign/campaign_slide_1.jpg)
 _Caption - Establishing a process drama scenario_
@@ -144,7 +162,6 @@ Freeze Framing is a drama technique where participants have to recreate a still 
 _Caption - Using Freeze Frame technique to come up with small and large scale solutions_
 
 
-
 ### Phase Three - Communicating the Campaign
 
 This phase of the project took place as the start of the third wave of COVID in 2021. As such it had to be adapted heavily. We took a practical and pragmatic approach to this, but there were some events and sessions which could not run which are very dissappointing. As such this section is written partly to reflect our planned activity and how we had to adapt to circumstances.
@@ -167,11 +184,16 @@ We included key photos of the activities we had undertaken in the campaign. This
 
 #### Sharing the Campaign more widely
 
-An online powerpoint was a flexible way to create a campaign that included images and some of the source material. It is also then easy to export some of the slides as images suitable to put on websites.
+The goal was to create a webpage on the school website and a self-contained web-page on our own website. [The web page campaign on our own site is here](/post/family_fixit_campaign) - and we are still working with the school to put on their school site.
 
-The goal was to create a webpage on the school website and a self-contained web-page on our own website. The web page campaign on our own site is HERE - and we are still working with the school to put on their school site.
+As a base for this campaign we used an online powerpoint was a flexible way to create a campaign that included images and some of the source material. It was also then easy to export some of the slides as images suitable to put on websites.
 
+#### Performance of the Campaign to the rest of the school
 
-#### Perfomance of the Campaign to the rest of the school
+We worked with the young people to write and perform a performance which communicated the message of the campaign. We have photos of the rehearsal to follow.
 
-Include photos - written in respose to the shape of the campaign.
+Unfortunately as we completed the rehearsal of the show, we were informed that the school would be entering a restricted period where external adults would not be allowed into the school and classes could not mix.
+
+## Summary of future work
+
+As the last stage of the project was interrupted due to COVID restrictions. We propose to run another run of Family Fixit workshops at the Makery workshop and to return to the school to run a shorter campaign project to work on the performance for the whole school and undertake a one off workshop with a new year group.
