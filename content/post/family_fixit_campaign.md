@@ -122,3 +122,16 @@ Fixing is magic. You can breathe new life into the things you love. You can buil
 [Join our FREE family fixing club](https://todmordenmakery.org.uk/2021/07/06/workshop-young-people-family-fixit-club/) to learn repair skills and to find out more about what happens to our waste.
 
 ![campaign slide](/post/images/campaign/campaign_slide_19.jpg)
+
+#### Gallery of Family Fixit Club July 2021
+
+We are hoping there will be another run in September 2021. [sign up here](https://todmordenmakery.org.uk/2021/07/06/workshop-young-people-family-fixit-club/) 
+
+{{< gallery caption-effect="fade" >}}
+  {{< figure thumb="" link="/post/images/fixit_web2/IMG_1623.JPG" caption="Family Fixit Club" alt="Family Fixit Club">}}
+  {{< figure thumb="" link="/post/images/fixit_web2/IMG_1627.JPG" caption="Family Fixit Club" alt="Family Fixit Club">}}
+  {{< figure thumb="" link="/post/images/fixit_web2/IMG_1629.JPG" caption="Family Fixit Club" alt="Family Fixit Club">}}
+  {{< figure thumb="" link="/post/images/fixit_web2/IMG_1631.JPG" caption="Family Fixit Club" alt="Family Fixit Club">}}
+  {{< figure thumb="" link="/post/images/fixit_web2/IMG_1632.JPG" caption="Family Fixit Club" alt="Family Fixit Club">}}
+  {{< figure thumb="" link="/post/images/fixit_web2/IMG_1663.JPG" caption="Family Fixit Club" alt="Family Fixit Club">}}
+{{< /gallery >}}
