@@ -52,7 +52,7 @@ Making games together as a family as a fantastic and fun way to learn real compu
 - Dates: Starting November 1st till 13th December
 - Location: [Todmorden Makery Workshop](http://todmordenmakery.org.uk) in Todmorden College
 
-<button type="button" onclick="location.href='/post/home_ed_2021#how-to-book-on'" id="meeting">Book On to the Making an </button>
+<button type="button" onclick="location.href='/post/home_ed_2021#how-to-book-on'" id="meeting">Book On to the Making and Coding (Game Making) </button>
 
 
 ## Frequently Asked Questions
