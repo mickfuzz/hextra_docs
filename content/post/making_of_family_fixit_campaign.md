@@ -194,10 +194,10 @@ As a base for this campaign we used an online powerpoint was a flexible way to c
 We worked with the young people to write and perform a performance which communicated the message of the campaign.
 
 {{< gallery caption-effect="fade" >}}
-  {{< figure thumb="" link="/post/images/fl_rehersal/IMG_6375.jpg" caption="Fixit Campaign Performance Rehersal 1" alt="Fixit Campaign Performance Rehersal 1">}}
-  {{< figure thumb="" link="/post/images/fl_rehersal/IMG_6376.jpg" caption="Fixit Campaign Performance Rehersal 2" >}}
-  {{< figure thumb="" link="/post/images/fl_rehersal/IMG_6378.jpg" caption="Fixit Campaign Performance Rehersal 3" alt="Fixit Campaign Performance Rehersal 3" >}}
-  {{< figure thumb="" link="/post/images/fl_rehersal/IMG_6379.jpg" caption="Fixit Campaign Performance Rehersal 4" alt="Fixit Campaign Performance Rehersal 4" >}}
+  {{< figure thumb="" link="/post/images/fl_rehersal/IMG_6375.JPG" caption="Fixit Campaign Performance Rehersal 1" alt="Fixit Campaign Performance Rehersal 1">}}
+  {{< figure thumb="" link="/post/images/fl_rehersal/IMG_6376.JPG" caption="Fixit Campaign Performance Rehersal 2" >}}
+  {{< figure thumb="" link="/post/images/fl_rehersal/IMG_6378.JPG" caption="Fixit Campaign Performance Rehersal 3" alt="Fixit Campaign Performance Rehersal 3" >}}
+  {{< figure thumb="" link="/post/images/fl_rehersal/IMG_6379.JPG" caption="Fixit Campaign Performance Rehersal 4" alt="Fixit Campaign Performance Rehersal 4" >}}
 {{< /gallery >}}
 
 
