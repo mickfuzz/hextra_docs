@@ -200,8 +200,7 @@ We worked with the young people to write and perform a performance which communi
   {{< figure thumb="" link="/post/images/fl_rehersal/IMG_6379.JPG" caption="Fixit Campaign Performance Rehersal 4" alt="Fixit Campaign Performance Rehersal 4" >}}
   {{< figure thumb="" link="/post/images/fl_rehersal/IMG_6389.JPG" caption="Fixit Campaign Performance Rehersal 5" alt="Fixit Campaign Performance Rehersal 4" >}}
     {{< figure thumb="" link="/post/images/fl_rehersal/IMG_6390.JPG" caption="Fixit Campaign Performance Rehersal 6" alt="Fixit Campaign Performance Rehersal 4" >}}
-      {{< figure thumb="" link="/post/images/fl_rehersal/IMG_6395.JPG" caption="Fixit Campaign Performance Rehersal 7" alt="Fixit Campaign Performance Rehersal 4" >}}
-{{< /gallery >}}
+  {{< /gallery >}}
 
 
 Unfortunately as we completed the rehearsal of the show, we were informed that the school would be entering a restricted period where external adults would not be allowed into the school and classes could not mix.
