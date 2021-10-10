@@ -198,7 +198,7 @@ We worked with the young people to write and perform a performance which communi
   {{< figure thumb="" link="/post/images/fl_rehersal/IMG_6376.JPG" caption="Fixit Campaign Performance Rehersal 2" >}}
   {{< figure thumb="" link="/post/images/fl_rehersal/IMG_6378.JPG" caption="Fixit Campaign Performance Rehersal 3" alt="Fixit Campaign Performance Rehersal 3" >}}
   {{< figure thumb="" link="/post/images/fl_rehersal/IMG_6379.JPG" caption="Fixit Campaign Performance Rehersal 4" alt="Fixit Campaign Performance Rehersal 4" >}}
-  {{< figure thumb="" link="/post/images/fl_rehersal/IMG_689.JPG" caption="Fixit Campaign Performance Rehersal 5" alt="Fixit Campaign Performance Rehersal 4" >}}
+  {{< figure thumb="" link="/post/images/fl_rehersal/IMG_6389.JPG" caption="Fixit Campaign Performance Rehersal 5" alt="Fixit Campaign Performance Rehersal 4" >}}
     {{< figure thumb="" link="/post/images/fl_rehersal/IMG_6390.JPG" caption="Fixit Campaign Performance Rehersal 6" alt="Fixit Campaign Performance Rehersal 4" >}}
       {{< figure thumb="" link="/post/images/fl_rehersal/IMG_6395.JPG" caption="Fixit Campaign Performance Rehersal 7" alt="Fixit Campaign Performance Rehersal 4" >}}
 {{< /gallery >}}
