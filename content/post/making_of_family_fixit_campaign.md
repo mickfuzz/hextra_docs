@@ -191,7 +191,15 @@ As a base for this campaign we used an online powerpoint was a flexible way to c
 
 #### Performance of the Campaign to the rest of the school
 
-We worked with the young people to write and perform a performance which communicated the message of the campaign. We have photos of the rehearsal to follow.
+We worked with the young people to write and perform a performance which communicated the message of the campaign.
+
+{{< gallery caption-effect="fade" >}}
+  {{< figure thumb="" link="/post/images/fl_rehersal/IMG_6375.jpg" caption="Fixit Campaign Performance Rehersal 1" alt="Fixit Campaign Performance Rehersal 1">}}
+  {{< figure thumb="" link="/post/images/fl_rehersal/IMG_6376.jpg" caption="Fixit Campaign Performance Rehersal 2" >}}
+  {{< figure thumb="" link="/post/images/fl_rehersal/IMG_6378.jpg" caption="Fixit Campaign Performance Rehersal 3" alt="Fixit Campaign Performance Rehersal 3" >}}
+  {{< figure thumb="" link="/post/images/fl_rehersal/IMG_6379.jpg" caption="Fixit Campaign Performance Rehersal 4" alt="Fixit Campaign Performance Rehersal 4" >}}
+{{< /gallery >}}
+
 
 Unfortunately as we completed the rehearsal of the show, we were informed that the school would be entering a restricted period where external adults would not be allowed into the school and classes could not mix.
 
