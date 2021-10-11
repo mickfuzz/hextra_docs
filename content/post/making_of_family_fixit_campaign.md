@@ -165,7 +165,7 @@ _Caption - Using Freeze Frame technique to come up with small and large scale so
 
 ### Phase Three - Communicating the Campaign
 
-This phase of the project took place as the start of the third wave of COVID in 2021. As such it had to be adapted heavily. We took a practical and pragmatic approach to this, but there were some events and sessions which could not run which are very dissappointing. As such this section is written partly to reflect our planned activity and how we had to adapt to circumstances.
+This phase of the project took place as the start of the third wave of COVID in 2021. As such it had to be adapted heavily. We took a practical and pragmatic approach to this, but there were some events and sessions which could not run which are very disappointing. As such this section is written partly to reflect our planned activity and how we had to adapt to circumstances.
 
 #### Writing up the Campaign to share back to students
 
@@ -184,6 +184,21 @@ We shaped the messages and materials firstly into a Word Document template and t
 [The word document of the narrative campaign is here ](https://docs.google.com/document/d/1PUfOzZA_L2N6y57tBvhZJIA56_WX0kBuxponmuCyd_M/edit#heading=h.jrw5bal6yd89)- it was created from the [scanned documents that were created by the young people in this second phase. ]( https://drive.google.com/drive/u/3/folders/1KiRrS9ekE8R347MbeSPgSNum4Oyd3D5d)
 
 We included key photos of the activities we had undertaken in the campaign. This shared back some of the excitement of the sessions to help celebrate our progress and to bring some of their energy and enthusiasm into the message of the campaign itself.
+
+#### Strong Visual Element to the Campaign - Fixit the Phoenix
+
+As campaigners and artists one of the things we wanted to communicate to young people as part of this project was the importance and value of strong visual and emotional elements to social change campaigns. To do this one of the activities in Phase 2 was to ask pupils to think about what the key visual imagery should be for the campaign. The output of this would be an "artist's brief" - as organisers we would then commission one or more artists to complete it. We created a short template for students to work on.
+
+The following slide was the end result of the artist's brief exercise.
+
+![campaign slide](/post/images/campaign/campaign_slide_2.jpg)
+_Caption - Student's reponse to an artist's brief exercise_
+
+We then commissioned Govi Asano and Steve Summers to take this brief and create something usuable for the campaign. The end result was Fixit the Phoenix. We used photos of this for this Phase 3 of the campaign and as a focal activity for the Fixit Clubs. 
+
+![campaign slide](/post/images/campaign/campaign_slide_2.jpg)
+_Caption - Fixit the Phoenix_
+
 
 #### Sharing the Campaign more widely
 
@@ -209,7 +224,7 @@ The creation of this performance was led by drama practitioner Katrina Heath who
 
 Unfortunately as we completed the rehearsal of the show, we were informed that the school would be entering a restricted period where external adults would not be allowed into the school and classes could not mix.
 
-At this stage we turned out focus to the Family Fixit Club
+At this stage we turned out focus to the Family Fixit Club as a way to be able to connect children from Ferney Lee school to community activities of fixing and making.
 
 ### Family Fixit Club at Makery Workshop
 
@@ -232,6 +247,9 @@ The delayed timing of the school project was fortunate in one way as it meant th
   {{< figure thumb="" link="/post/images/fixit_web2/IMG_1669.JPG" caption="Fixit Club at Makery  6" alt="Fixit Club at Makery  4" >}}
 
   {{< /gallery >}}
+
+The session were an interesting mix of informal and guided learning.
+
 
 ## Summary of future work
 
