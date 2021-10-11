@@ -209,6 +209,28 @@ The creation of this performance was led by drama practitioner Katrina Heath who
 
 Unfortunately as we completed the rehearsal of the show, we were informed that the school would be entering a restricted period where external adults would not be allowed into the school and classes could not mix.
 
+At this stage we turned out focus to the Family Fixit Club
+
+### Family Fixit Club at Makery Workshop
+
+One of the motivations for us at Scavenger Labs to undertake this social action campaign was to support our work setting up a community fixing and making workshop.
+
+The delayed timing of the school project was fortunate in one way as it meant the end of our school work co-incided with opening out workshop. The following photographs show some of the sessions run at the Makery with young people and parents from Ferney Lee school.   
+
+{{< gallery caption-effect="fade" >}}
+  {{< figure thumb="" link="/post/images/fixit_web2/IMG_1623.JPG" caption="Fixit Club at Makery  1" alt="Fixit Club at Makery  1">}}
+  {{< figure thumb="" link="/post/images/fixit_web2/IMG_1625.JPG" caption="Fixit Club at Makery  2" >}}
+  {{< figure thumb="" link="/post/images/fixit_web2/IMG_1626.JPG" caption="Fixit Club at Makery  3" alt="Fixit Club at Makery  3" >}}
+  {{< figure thumb="" link="/post/images/fixit_web2/IMG_1627.JPG" caption="Fixit Club at Makery  4" alt="Fixit Club at Makery  4" >}}
+  {{< figure thumb="" link="/post/images/fixit_web2/IMG_1629.JPG" caption="Fixit Club at Makery  5" alt="Fixit Club at Makery  4" >}}
+  {{< figure thumb="" link="/post/images/fixit_web2/IMG_1631.JPG" caption="Fixit Club at Makery  6" alt="Fixit Club at Makery  4" >}}
+  {{< figure thumb="" link="/post/images/fixit_web2/IMG_1632.JPG" caption="Fixit Club at Makery  6" alt="Fixit Club at Makery  4" >}}    
+  {{< figure thumb="" link="/post/images/fixit_web2/IMG_1635.JPG" caption="Fixit Club at Makery  6" alt="Fixit Club at Makery  4" >}}
+  {{< figure thumb="" link="/post/images/fixit_web2/IMG_1637.JPG" caption="Fixit Club at Makery  6" alt="Fixit Club at Makery  4" >}}
+  {{< figure thumb="" link="/post/images/fixit_web2/IMG_1669.JPG" caption="Fixit Club at Makery  6" alt="Fixit Club at Makery  4" >}}
+
+  {{< /gallery >}}
+
 ## Summary of future work
 
 As the last stage of the project was interrupted due to COVID restrictions. We propose to run another run of Family Fixit workshops at the Makery workshop and to return to the school to run a shorter campaign project to work on the performance for the whole school and undertake a one off workshop with a new year group.
