@@ -196,7 +196,7 @@ _Caption - Student's reponse to an artist's brief exercise_
 
 We then commissioned Govi Asano and Steve Summers to take this brief and create something usuable for the campaign. The end result was Fixit the Phoenix. We used photos of this for this Phase 3 of the campaign and as a focal activity for the Fixit Clubs.
 
-![campaign slide](/post/images/campaign/campaign_slide_2.jpg)
+![campaign slide](/post/images/campaign/campaign_slide_3.jpg)
 _Caption - Fixit the Phoenix_
 
 
@@ -224,7 +224,7 @@ The creation of this performance was led by drama practitioner Katrina Heath who
 
 Unfortunately as we completed the rehearsal of the show, we were informed that the school would be entering a restricted period where external adults would not be allowed into the school and classes could not mix.
 
-[There is a script of the performance that here](https://docs.google.com/document/d/1ygtS2JeVHAbewHTKXhN0dpOg1rKuRxURIgYDhCTxE7g/edit?usp=sharing) - that we hope may be adapted to a future use. 
+[There is a script of the performance that here](https://docs.google.com/document/d/1ygtS2JeVHAbewHTKXhN0dpOg1rKuRxURIgYDhCTxE7g/edit?usp=sharing) - that we hope may be adapted to a future use.
 
 At this stage we turned out focus to the Family Fixit Club as a way to be able to connect children from Ferney Lee school to community activities of fixing and making.
 
