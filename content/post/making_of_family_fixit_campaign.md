@@ -218,6 +218,8 @@ One of the motivations for us at Scavenger Labs to undertake this social action 
 The delayed timing of the school project was fortunate in one way as it meant the end of our school work co-incided with opening out workshop. The following photographs show some of the sessions run at the Makery with young people and parents from Ferney Lee school.   
 
 {{< gallery caption-effect="fade" >}}
+{{< figure thumb="" link="/post/images/fixit_web2/family_fixit_club_invite_.jpg" caption="Fixit Club at Makery" alt="Fixit Club at Makery">}}
+
   {{< figure thumb="" link="/post/images/fixit_web2/IMG_1623.JPG" caption="Fixit Club at Makery  1" alt="Fixit Club at Makery  1">}}
   {{< figure thumb="" link="/post/images/fixit_web2/IMG_1625.JPG" caption="Fixit Club at Makery  2" >}}
   {{< figure thumb="" link="/post/images/fixit_web2/IMG_1626.JPG" caption="Fixit Club at Makery  3" alt="Fixit Club at Makery  3" >}}
