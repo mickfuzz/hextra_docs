@@ -169,7 +169,7 @@ This phase of the project took place as the start of the third wave of COVID in 
 
 #### Writing up the Campaign to share back to students
 
-The way we left the social action phase 2 of the project was to let the students know that we would take in the materials that they had created in the generative drama-based workshop and form them into a campaign. This process mostly involved shaping the different messages into an overall shape which included the following elements
+The way we ended the social action phase 2 of the project was to let the students know that we would take in the materials that they had created in the generative drama-based workshop and form them into a campaign. This process mostly involved shaping the different messages into an overall shape which included the following elements
 
 - **Headlines**: The key message of the campaign including the action required - in this case come to a Family Fixit Club to learn repair skills and have fun.
 - **Why the Campaign Matters**: it is important to increase awareness of the full lifecycle of domestic products and limits to recycling program AND to therefore choose repairable products and learn repair skills.
@@ -177,29 +177,33 @@ The way we left the social action phase 2 of the project was to let the students
 - **Our Response**: including elements of how the students responded to that information shows their commitment and their emotional connection to the facts (which is important to mobilise action).
 - **What can the audience do about it**: The key action/s that the young people suggested as an outcome to this campaign.
 
-We shape the messages and materials firstly into a Word Document template and then into a powerpoint that we shared back to students.
+We shaped the messages and materials firstly into a Word Document template and then into a powerpoint that we shared back to students.
 
 [The powerpoint is online here - feel free to use it as a template for your own campaign](https://docs.google.com/presentation/d/1g_x8PB2ibj1X9gnghsTF6dliuqGY_UKFMkiUwfbPq-I/edit#slide=id.gd3fa785e6e_0_53).
 
-We included key photos of the activities we had undertaken in the campaign. This shared back some of the excitement of the sessions to help celebrate our progress and to bring some of their engergy and enthusiasm into the message of the campaign itself.
+[The word document of the narrative campaign is here ](https://docs.google.com/document/d/1PUfOzZA_L2N6y57tBvhZJIA56_WX0kBuxponmuCyd_M/edit#heading=h.jrw5bal6yd89)- it was created from the [scanned documents that were created by the young people in this second phase. ]( https://drive.google.com/drive/u/3/folders/1KiRrS9ekE8R347MbeSPgSNum4Oyd3D5d)
+
+We included key photos of the activities we had undertaken in the campaign. This shared back some of the excitement of the sessions to help celebrate our progress and to bring some of their energy and enthusiasm into the message of the campaign itself.
 
 #### Sharing the Campaign more widely
 
-The goal was to create a webpage on the school website and a self-contained web-page on our own website. [The web page campaign on our own site is here](/post/family_fixit_campaign) - and we are still working with the school to put on their school site.
+The goal was to create a webpage on the school website and a self-contained web-page on our own website. [The web page campaign on our own site is here](/post/family_fixit_campaign) - and we are  working with the school to put on their school site.
 
-As a base for this campaign we used an online powerpoint was a flexible way to create a campaign that included images and some of the source material. It was also then easy to export some of the slides as images suitable to put on websites.
+As a base for this campaign we took the more simple  an online powerpoint was a flexible way to create a campaign that included images and some of the source material. It was also then easy to export some of the slides as images suitable to put on websites.
 
 #### Performance of the Campaign to the rest of the school
 
-We worked with the young people to write and perform a performance which communicated the message of the campaign.
+As the first stage of sharing the campaign, we worked with the young people to write and perform a performance which communicated the message of the campaign.
+
+The creation of this performance was led by drama practitioner Katrina Heath who had worked with the young people in the previous part of the project. Mick Chesterman supported the process by taking the work and documents created by the students in phase 2 and bringing them together [as a narrative campaign here](/post/family_fixit_campaign). Katrina took the feeling of this text and images and devised a performance that would work in the school setting with a limited time to rehearse and perform.
 
 {{< gallery caption-effect="fade" >}}
-  {{< figure thumb="" link="/post/images/fl_rehersal/IMG_6375.JPG" caption="Fixit Campaign Performance Rehersal 1" alt="Fixit Campaign Performance Rehersal 1">}}
-  {{< figure thumb="" link="/post/images/fl_rehersal/IMG_6376.JPG" caption="Fixit Campaign Performance Rehersal 2" >}}
-  {{< figure thumb="" link="/post/images/fl_rehersal/IMG_6378.JPG" caption="Fixit Campaign Performance Rehersal 3" alt="Fixit Campaign Performance Rehersal 3" >}}
-  {{< figure thumb="" link="/post/images/fl_rehersal/IMG_6379.JPG" caption="Fixit Campaign Performance Rehersal 4" alt="Fixit Campaign Performance Rehersal 4" >}}
-  {{< figure thumb="" link="/post/images/fl_rehersal/IMG_6389.JPG" caption="Fixit Campaign Performance Rehersal 5" alt="Fixit Campaign Performance Rehersal 4" >}}
-    {{< figure thumb="" link="/post/images/fl_rehersal/IMG_6390.JPG" caption="Fixit Campaign Performance Rehersal 6" alt="Fixit Campaign Performance Rehersal 4" >}}
+  {{< figure thumb="" link="/post/images/fl_rehersal/IMG_6375.JPG" caption="Fixit Campaign Performance Rehearsal 1" alt="Fixit Campaign Performance Rehearsal 1">}}
+  {{< figure thumb="" link="/post/images/fl_rehersal/IMG_6376.JPG" caption="Fixit Campaign Performance Rehearsal 2" >}}
+  {{< figure thumb="" link="/post/images/fl_rehersal/IMG_6378.JPG" caption="Fixit Campaign Performance Rehearsal 3" alt="Fixit Campaign Performance Rehearsal 3" >}}
+  {{< figure thumb="" link="/post/images/fl_rehersal/IMG_6379.JPG" caption="Fixit Campaign Performance Rehearsal 4" alt="Fixit Campaign Performance Rehearsal 4" >}}
+  {{< figure thumb="" link="/post/images/fl_rehersal/IMG_6389.JPG" caption="Fixit Campaign Performance Rehearsal 5" alt="Fixit Campaign Performance Rehearsal 4" >}}
+    {{< figure thumb="" link="/post/images/fl_rehersal/IMG_6390.JPG" caption="Fixit Campaign Performance Rehearsal 6" alt="Fixit Campaign Performance Rehearsal 4" >}}
   {{< /gallery >}}
 
 
