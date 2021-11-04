@@ -123,11 +123,11 @@ The level of engagement for this session was extremely high. The ability for you
   {{< figure thumb="" link="/post/images/week3/image006.jpg"  alt="Mask Making with Govi Asano">}}
   {{< figure thumb="" link="/post/images/week3/image014.jpg" alt="Mask Making with Govi Asano" >}}
   {{< figure thumb="" link="/post/images/week3/image032.jpg" alt="Mask Making with Govi Asano" >}}
-  {{< figure thumb="" link="/post/images/week2/image048.jpg" alt="Mask Making with Govi Asano" >}}
+  {{< figure thumb="" link="/post/images/week3/image048.jpg" alt="Mask Making with Govi Asano" >}}
   {{< figure thumb="" link="/post/images/week3/image052.jpg"  alt="Mask Making with Govi Asano">}}
   {{< figure thumb="" link="/post/images/week3/image014.jpg" alt="Mask Making with Govi Asano" >}}
   {{< figure thumb="" link="/post/images/week3/image057.jpg" alt="Mask Making with Govi Asano" >}}
-  {{< figure thumb="" link="/post/images/week2/image082.jpg" alt="Mask Making with Govi Asano" >}}
+  {{< figure thumb="" link="/post/images/week3/image082.jpg" alt="Mask Making with Govi Asano" >}}
 {{< /gallery >}}
 
 
