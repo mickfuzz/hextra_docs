@@ -20,6 +20,16 @@ _Caption - campaign check list_
 
 <!--more-->
 
+## Project Funders
+
+This project was made possible by a grant from the iwill fund. The #iwill Fund is an England wide joint investment. The original funding involved bringing together funding from the Department for Digital, Culture, Media and Sport and The National Lottery Community Fund to create a central investment pot.
+
+Our grant was approved by the Community Foundation for Calderdale (CFFC) - a not-for-profit organisation devoted to supporting the hundreds of charities and voluntary groups across the borough.
+
+![campaign check list](/post/images/iwill_funders.png)
+_Caption - Project Funders_
+
+
 ## About this Campaign
 
 This campaign was created by Year 6 students at Ferney Lee Primary School in the Summer of 2021. The aim was to reduce waste. In this report you can find our more about how it came to life. This report covers the three main phases of creating the campaign.
