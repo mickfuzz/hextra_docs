@@ -108,14 +108,28 @@ The end results were real pleasure to see and the young people had a high degree
 
 ![ Wonky Robots ](/images/wonkyrobots.jpg)
 
-#### Making Carnival Masks with Recycled materials
+#### Week 3 - Making Carnival Masks with Recycled materials
 
 Govi Asano is a community artist who has been involved in the well renowned Hand Made Parade group who organise a local festival in Todmorden called Lamplighter.
 
-She was able to bring elements of artistic and studio practice into this making session. There was a inspiring show of existing art using found and recycled materials from around tworking with emotions of wastehe world as well as local projects.
-
 ![working with emotions of waste](/post/images/week3/image030.jpg)
 _Caption - working with emotions of waste_
+
+She was able to bring elements of artistic and studio practice into this making session. There was a inspiring show of existing art using found and recycled materials from around working with emotions of waste around the world as well as local projects.
+
+The level of engagement for this session was extremely high. The ability for young people to work with a wide range of making materials allowed a wide range of skills to be put into action. Design and planning skills, time management and very concrete engineering processes were all being put into action.
+
+{{< gallery caption-effect="fade" >}}
+  {{< figure thumb="" link="/post/images/week3/image006.jpg"  alt="Mask Making with Govi Asano">}}
+  {{< figure thumb="" link="/post/images/week3/image014.jpg" alt="Mask Making with Govi Asano" >}}
+  {{< figure thumb="" link="/post/images/week3/image032.jpg" alt="Mask Making with Govi Asano" >}}
+  {{< figure thumb="" link="/post/images/week2/image048.jpg" alt="Mask Making with Govi Asano" >}}
+  {{< figure thumb="" link="/post/images/week3/image052.jpg"  alt="Mask Making with Govi Asano">}}
+  {{< figure thumb="" link="/post/images/week3/image014.jpg" alt="Mask Making with Govi Asano" >}}
+  {{< figure thumb="" link="/post/images/week3/image057.jpg" alt="Mask Making with Govi Asano" >}}
+  {{< figure thumb="" link="/post/images/week2/image082.jpg" alt="Mask Making with Govi Asano" >}}
+{{< /gallery >}}
+
 
 ### Phase Two -  Social Action workshops to create a campaign
 
