@@ -67,7 +67,7 @@ There were three main phases of the project.
 
 Despite the challenges of delivering the project in COVID restricted times of spring and summer 2021 the first two stages were able to go ahead in full. The final stage had to be adapted. Read on to find out more.
 
-Whereas the first part of this report was written by or from the point of view of the young people. This part is written by the project team. Mick Chesterman, Govi Asano, Katrina Heath and Steve Summers. There is a section our team at the end of this report.
+This report is written by the project team. Mick Chesterman, Govi Asano, Katrina Heath and Steve Summers. 
 
 {{< gallery caption-effect="fade" >}}
   {{< figure thumb="" link="/post/images/week2/image074.jpg" caption="Mick Chesterman" alt="Mick Chesterman">}}
