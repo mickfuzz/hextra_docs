@@ -67,7 +67,7 @@ There were three main phases of the project.
 
 Despite the challenges of delivering the project in COVID restricted times of spring and summer 2021 the first two stages were able to go ahead in full. The final stage had to be adapted. Read on to find out more.
 
-This report is written by the project team. Mick Chesterman, Govi Asano, Katrina Heath and Steve Summers. 
+This report is written by the project team. Mick Chesterman, Govi Asano, Katrina Heath and Steve Summers.
 
 {{< gallery caption-effect="fade" >}}
   {{< figure thumb="" link="/post/images/week2/image074.jpg" caption="Mick Chesterman" alt="Mick Chesterman">}}
@@ -279,4 +279,4 @@ The session were an interesting mix of informal and guided learning.
 
 ## Summary of future work
 
-As the last stage of the project was interrupted due to COVID restrictions. We propose to run another run of Family Fixit workshops at the Makery workshop and to return to the school to run a shorter campaign project to work on the performance for the whole school and undertake a one off workshop with a new year group.
+The Family Fixit Club is being run as a volunteer project by parents of Ferney Lee school. It is being held on Wednesday after school sessions.  This is a fantastic legacy for this Social Action Campaign. 
