@@ -1,6 +1,6 @@
 ---
 title: Scavenger Labs Update 2025
-subtitle: Scavenger Labs Update 2025 - Information for Home Educators and our Partners
+subtitle: Scavenger Labs Update 2025 - With draft information on DJAM labs.
 date: 2021-08-13
 tags: ["scavengerlabs", "science", "home-ed", "jodie", "course", "homeedsci", makery  ]
 bigimg: [{src: "/post/images/workshop_promo/game_making_2.jpg", desc: "Game Making Workshop"}]
@@ -19,13 +19,13 @@ But check out the rough notes below on more plans for late 2025 and 2026.
 
 ## dJam Labs - a scavengerlabs project.
 
-This will be a new project which builds on some of the exploratory work of Noisy Toys and the Makery workshops.
+dJam Labs (for digital jam labs) will be a new project which builds on some of the exploratory work of Noisy Toys and the Makery workshops. It is about exploratory, expressive and collaborative uses of low cost, low impact digital technology.
 
-dJamming is Digital Jamming as an educational process is based on Project Based Learning and follows principles of UDL universal design for learning.
+dJam Labs are workshops or events that are themed around a collaborative approach to playing with technology as a way of learning and as a way to express ourselves in communities. Invite us to your community or events.
 
-dJam Labs are workshops or events that are themed around a collaborative approach to playing with technology as a way of learning and as a way to express ourselves in communities.
+dJam Labs are also physical centres (currently in Todmorden and Hebden Bridge) where activities happen and volunteers can come and contribute they time and skills. Come visit us. 
 
-Our Scavengers Jam Labs are also physical centres in Todmorden and Hebden Bridge where activies happen and volunteers can come and contribute they time and skills. 
+dJamming is Digital Jamming. It's an educational process is based on Project Based Learning and follows principles of UDL universal design for learning. Have a look at our free resources or invite us to collaborate to create more.
 
 
 ### dJam Strands
