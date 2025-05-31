@@ -7,11 +7,7 @@
     <generator>Hugo -- gohugo.io</generator>
     <managingEditor>admin@scavengerlabs.org.uk (Scavengerlabs)</managingEditor>
     <webMaster>admin@scavengerlabs.org.uk (Scavengerlabs)</webMaster>
-    <lastBuildDate>Fri, 13 Aug 2021 00:00:00 +0000</lastBuildDate>
-    
-	<atom:link href="https://scavengerlabs.org/tags/scavengerlabs/index.xml" rel="self" type="application/rss+xml" />
-    
-    
+    <lastBuildDate>Fri, 13 Aug 2021 00:00:00 +0000</lastBuildDate><atom:link href="https://scavengerlabs.org/tags/scavengerlabs/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>The Science Lab &amp; Game Making</title>
       <link>https://scavengerlabs.org/post/home_ed_2021/</link>

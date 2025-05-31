@@ -1,370 +1,220 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  
   <url>
     <loc>https://scavengerlabs.org/links/</loc>
     <lastmod>2020-10-21T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/</loc>
     <lastmod>2021-08-13T00:00:00+00:00</lastmod>
     <priority>0</priority>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/tags/course/</loc>
     <lastmod>2021-08-13T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/tags/home-ed/</loc>
     <lastmod>2021-08-13T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/tags/homeedsci/</loc>
     <lastmod>2021-08-13T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/tags/jodie/</loc>
     <lastmod>2021-08-13T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/tags/makery/</loc>
     <lastmod>2021-08-13T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/post/</loc>
     <lastmod>2021-08-13T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/tags/scavengerlabs/</loc>
     <lastmod>2021-08-13T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/tags/science/</loc>
     <lastmod>2021-08-13T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/tags/</loc>
     <lastmod>2021-08-13T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/post/home_ed_2021/</loc>
     <lastmod>2021-08-13T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/tags/campaign/</loc>
     <lastmod>2021-08-10T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/tags/ewaste/</loc>
     <lastmod>2021-08-10T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/tags/iwill/</loc>
     <lastmod>2021-08-10T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/post/making_of_family_fixit_campaign/</loc>
     <lastmod>2021-08-10T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/tags/textiles/</loc>
     <lastmod>2021-08-10T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/post/family_fixit_campaign/</loc>
     <lastmod>2021-07-21T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/tags/tod-makery/</loc>
     <lastmod>2021-07-21T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/tags/maker-space/</loc>
     <lastmod>2021-06-18T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/tags/repair-cafe/</loc>
     <lastmod>2021-06-18T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/tags/todmorden/</loc>
     <lastmod>2021-06-18T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/post/todmorden-makery/</loc>
     <lastmod>2021-06-18T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/post/buggy-battles/</loc>
     <lastmod>2021-01-29T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/tags/show/</loc>
     <lastmod>2021-01-29T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/post/50_million_tonnes_video/</loc>
     <lastmod>2020-11-16T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/tags/pics-vids/</loc>
     <lastmod>2020-11-16T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/tags/ban/</loc>
     <lastmod>2020-10-21T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/links/basel/</loc>
     <lastmod>2020-10-21T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/tags/circular-economy/</loc>
     <lastmod>2020-10-21T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/tags/e-waste/</loc>
     <lastmod>2020-10-21T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/tags/health/</loc>
     <lastmod>2020-10-21T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/tags/link/</loc>
     <lastmod>2020-10-21T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/tags/who/</loc>
     <lastmod>2020-10-21T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/links/who/</loc>
     <lastmod>2020-10-21T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/post/50_million_tonnes_stage_show/</loc>
     <lastmod>2020-10-08T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/tags/making-change/</loc>
     <lastmod>2020-07-28T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/post/making_change_project_update/</loc>
     <lastmod>2020-07-28T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/tags/report/</loc>
     <lastmod>2020-07-05T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/links/circulareconomy_ga/</loc>
     <lastmod>2020-07-05T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/tags/waste/</loc>
     <lastmod>2020-07-05T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/tags/global-ewaste/</loc>
     <lastmod>2020-07-03T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/links/globalewaste/</loc>
     <lastmod>2020-07-03T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/post/waste-awareness-overview/</loc>
     <lastmod>2020-05-10T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/tags/gallery/</loc>
     <lastmod>2020-02-23T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/post/repair_cafe_feb_2020_photos/</loc>
     <lastmod>2020-02-23T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/tags/restart/</loc>
     <lastmod>2019-10-26T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/links/restart/</loc>
     <lastmod>2019-10-26T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/post/repair_cafe_nov_2019_photos/</loc>
     <lastmod>2019-10-23T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/tags/events/</loc>
     <lastmod>2019-10-06T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/post/repair_cafe-oct2020/</loc>
     <lastmod>2019-10-06T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/post/repaircafe_nov_2019/</loc>
     <lastmod>2019-10-06T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/post/making_change_project/</loc>
     <lastmod>2019-05-10T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/tags/example/</loc>
     <lastmod>2019-02-20T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/tags/markdown/</loc>
     <lastmod>2019-02-20T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/sample-templates/</loc>
     <lastmod>2019-02-20T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/sample-templates/1_template/</loc>
     <lastmod>2019-02-20T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/tags/photoswipe/</loc>
     <lastmod>2017-03-20T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/sample-templates/2017-03-20-photoswipe-gallery-sample/</loc>
     <lastmod>2017-03-20T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/sample-templates/2017-03-07-bigimg-sample/</loc>
     <lastmod>2017-03-07T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/tags/bigimg/</loc>
     <lastmod>2017-03-07T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/bundles/</loc>
     <lastmod>2015-02-20T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/bundles/my-bundle-test/</loc>
     <lastmod>2015-02-20T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/sample-templates/2015-02-20-test-markdown/</loc>
     <lastmod>2015-02-20T00:00:00+00:00</lastmod>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/drafts/draft_mick_bio/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/page/about/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/categories/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/drafts/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/page/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/page/people/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/page/strawberry-tarts/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/ewaste/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/page/unmaking/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/unmaking/</loc>
-  </url>
-  
-  <url>
+  </url><url>
     <loc>https://scavengerlabs.org/page/workshops/</loc>
   </url>
-  
 </urlset>

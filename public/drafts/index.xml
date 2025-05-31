@@ -6,11 +6,7 @@
     <description>Recent content in Drafts on Scavenger Labs</description>
     <generator>Hugo -- gohugo.io</generator>
     <managingEditor>admin@scavengerlabs.org.uk (Scavengerlabs)</managingEditor>
-    <webMaster>admin@scavengerlabs.org.uk (Scavengerlabs)</webMaster>
-    
-	<atom:link href="https://scavengerlabs.org/drafts/index.xml" rel="self" type="application/rss+xml" />
-    
-    
+    <webMaster>admin@scavengerlabs.org.uk (Scavengerlabs)</webMaster><atom:link href="https://scavengerlabs.org/drafts/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title></title>
       <link>https://scavengerlabs.org/drafts/draft_mick_bio/</link>

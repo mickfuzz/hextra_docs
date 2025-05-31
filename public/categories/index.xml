@@ -6,10 +6,6 @@
     <description>Recent content in Categories on Scavenger Labs</description>
     <generator>Hugo -- gohugo.io</generator>
     <managingEditor>admin@scavengerlabs.org.uk (Scavengerlabs)</managingEditor>
-    <webMaster>admin@scavengerlabs.org.uk (Scavengerlabs)</webMaster>
-    
-	<atom:link href="https://scavengerlabs.org/categories/index.xml" rel="self" type="application/rss+xml" />
-    
-    
+    <webMaster>admin@scavengerlabs.org.uk (Scavengerlabs)</webMaster><atom:link href="https://scavengerlabs.org/categories/index.xml" rel="self" type="application/rss+xml" />
   </channel>
 </rss>
