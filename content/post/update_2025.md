@@ -32,8 +32,8 @@ But check out the rough notes below on more plans for late 2025 and 2026.
 
 Strands include the following.
 
-- Workshops: one off workshops
-- Courses: 5-6 Courses
+- Workshops: One off workshops
+- Courses: 5-6 wee courses
 - Resource creation: Creating resources under open source licences for home based education or fellow Educators
 - Home Ed Networking: An online and occasional networking events for Home Educating Families
 - Outreach Events: Installations and interactive stalls at community and educational Events
@@ -44,7 +44,7 @@ Strands include the following.
 Our principles are inherited in part from our parent project Scavenger Labs. We try to communicate them in a straight forward way for our audience of young people, home educators and educational partners.
 
 - based on permaculture principles: including the use of waste products, or reusable technology to reduce environmental impact and to explore related issues.
-- under-pinned by wider ideas of well being and positive mental health. This can involve advocating a balanced
+- under-pinned by wider ideas of well being and positive mental health. This can involve advocating a balanced approach to screen time and the use of collaborating on digital projects as a family as a way of informing a productive basis of discussing online media and game use. 
 - informed by a participatory approach to digital resistance. Not all technology is positive. We recognise this and are willing to fight together for a better future which may involve resiting new forms of technology if they are not positively for people and planet.
 
 ### Existing dJam projects
