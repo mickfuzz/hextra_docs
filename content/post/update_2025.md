@@ -32,12 +32,12 @@ But check out the rough notes below on more plans for late 2025 and 2026.
 
 Strands include the following.
 
-Workshops: one off workshops
-Courses: 5-6 Courses
-Resource creation: Creating resources under open source licences for home based education or fellow Educators
-Home Ed Networking: An online and occasional networking events for Home Educating Families
-Outreach Events: Installations and interactive stalls at community and educational Events
-Research Partnerships: Exploratory work in research partnerships with academic and educational partners.
+- Workshops: one off workshops
+- Courses: 5-6 Courses
+- Resource creation: Creating resources under open source licences for home based education or fellow Educators
+- Home Ed Networking: An online and occasional networking events for Home Educating Families
+- Outreach Events: Installations and interactive stalls at community and educational Events
+- Research Partnerships: Exploratory work in research partnerships with academic and educational partners.
 
 ### dJam principles
 
