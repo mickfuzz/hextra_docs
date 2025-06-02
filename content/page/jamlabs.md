@@ -42,10 +42,18 @@ Our principles are inherited in part from our parent project Scavenger Labs. We 
 
 ### Existing dJam projects
 
-- Unmaking and Junk Making: This is already an active part of Noisy Toys workshops which was developed in part at the Makery workshop.
+The following have been undertaking as 4-6 week projects already.
+
 - Game making - a subject of Mick's PhD work. We have extensive resources to support game making via block coding or text coding
 - Battle buggies - a mini robot wars - perfect project based learning jam material
 - Sketchy Robots - We have good documentation of a pilot project at Ferney Lee school.
+
+Other workshops run regularly by Steve as part of Noisytoys.org  may also suit transforming into shorter projects.
+
+- Unmaking and Junk Making: This is already an active part of Noisy Toys workshops which was developed in part at the Makery workshop.
+- Noisy Toys Scavenger boxes workshop.   [Link to online information about workshop][3740e8ed]
+
+  [3740e8ed]: https://noisytoys.org/what-we-do/workshops/ "Link to online information about workshop"
 
 ### dJam projects in development
 
