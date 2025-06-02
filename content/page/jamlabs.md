@@ -62,7 +62,7 @@ The process is based on Project Based Learning with particular supports around t
 
 - A clear and attractive mission.
 - A starting process where participants can get started easily on a draft project and tinker around in a low stress way which gives them a lot of feedback
-- Choice based develoment of the project
+- Choice based development of the project
 - Regular social feedback from peers
 - A final show case event to work towards.
 - Being part of an ongoing community to share ongoing creations and ask questions after the life fo the group project.
@@ -77,4 +77,4 @@ One model of particular interest is the open source / free software model. This 
 - To promote those resources to relevant networks and organisations
 - To deliver training to support the use of resources for groups, institutions or families
 - To deliver workshops to our local groups of families and young people in alternative provision
-- To take part in relevant research partnerships with academic research projects 
+- To take part in relevant research partnerships with academic research projects
