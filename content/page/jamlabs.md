@@ -71,10 +71,22 @@ The process is based on Project Based Learning with particular supports around t
 
 We are investigating different models to try to make our work sustainable and replicable. Our goal is to create inclusive and attractive educational kits and courses that are used widely.
 
-One model of particular interest is the open source / free software model. This would involve sharing our resources online for anyone to use to maximise the impact of our work. As a team we would be paid in other ways including
+One model of particular interest is the open source / free software model. This would involve sharing our resources online for anyone to use to maximise the impact of our work. As a team we would be paid in other ways including:
 
 - To develop, test, design and publish accessible resources online
 - To promote those resources to relevant networks and organisations
 - To deliver training to support the use of resources for groups, institutions or families
 - To deliver workshops to our local groups of families and young people in alternative provision
 - To take part in relevant research partnerships with academic research projects
+
+### Jam Labs Timeline
+
+The following activities will help develop Jam labs. These will form the basis of an ongoing timeline of the project.
+
+- Create an advisory group for the project, to advise in particular about the business model aspect.
+- Develop a draft business model
+- Develop and document 2 proof of concepts using our more advanced projects following the Jam Labs Process above to share with our advisors - ideally with seed funding
+- Keep delivering these 2 projects locally and reflect on the joint delivery with the business model in mind in a pilot process
+- Identify and apply for funding to develop more projects, and a pilot community project to test the community aspect of the project
+- A larger funding bid to pay for 2 x 0.5 project workers over 2-3 year for a larger scope of community building and development
+- A sustainable business model maintaining and developing new partnership work
