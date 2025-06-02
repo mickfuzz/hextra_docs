@@ -69,8 +69,12 @@ The process is based on Project Based Learning with particular supports around t
 
 ### Jam Labs Delivery / Business model
 
-We are based on a open source / free software model. We prefer to put all of our resources online for anyone to use to maximise the impact of our work.
-To do this we get paid in other ways.
+We are investigating different models to try to make our work sustainable and replicable. Our goal is to create inclusive and attractive educational kits and courses that are used widely.
 
-- to where we are paid to create resources and 
-- to deliver training to support the use of resources for groups, institutions or families
+One model of particular interest is the open source / free software model. This would involve sharing our resources online for anyone to use to maximise the impact of our work. As a team we would be paid in other ways including
+
+- To develop, test, design and publish accessible resources online
+- To promote those resources to relevant networks and organisations
+- To deliver training to support the use of resources for groups, institutions or families
+- To deliver workshops to our local groups of families and young people in alternative provision
+- To take part in relevant research partnerships with academic research projects 
