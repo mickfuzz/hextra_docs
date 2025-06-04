@@ -10,18 +10,34 @@ Draft Planning Text Only - not for distribution
 
 ![Unmaking at Bridge Rectifier](/page/images/unmaking_pilot.jpg)
 
-### dJam Labs - a scavengerlabs project  -
+### Jam Labs - a scavengerlabs project  -
 
-- dJam Labs (for digital jam labs) will be a new project which builds on some of the exploratory work of Noisy Toys and the Makery workshops. It is about exploratory, expressive and collaborative uses of low cost, low impact digital technology.
+- Jam Labs (for digital jam labs) will be a new project which builds on some of the exploratory work of Noisy Toys and the Makery workshops. It is about exploratory, expressive and collaborative uses of low cost, low impact digital technology.
 
-- dJam Labs are workshops or events that are themed around a collaborative approach to playing with technology as a way of learning and as a way to express ourselves in communities. Invite us to your community or events.
+- Jam Labs are workshops or events that are themed around a collaborative approach to playing with technology as a way of learning and as a way to express ourselves in communities. Invite us to your community or events.
 
-- dJam Labs are also physical centres (currently in Todmorden and Hebden Bridge) where activities happen and volunteers can come and contribute they time and skills. Come visit us.
+- Jam Labs are also physical centres (currently in Todmorden and Hebden Bridge) where activities happen and volunteers can come and contribute they time and skills. Come visit us.
 
-- dJamming is Digital Jamming. It's an educational process is based on Project Based Learning and follows principles of UDL universal design for learning. Have a look at our free resources or invite us to collaborate to create more.
+- Jamming is Digital Jamming. It's an educational process is based on Project Based Learning and follows principles of UDL universal design for learning. Have a look at our free resources or invite us to collaborate to create more.
+
+### Jam Labs audience
 
 
-### dJam Strands
+**Young people**
+
+- Young people at Galleries, Libraries and Museums
+- Young people and families getting experience for young people outside of schools. e.g coding clubs
+- Home educating families and networks  
+- Young people in other forms of alternative provision of education
+
+
+**Adults**
+
+- Volunteers wanting to help our mission to provide education for young people
+- Adults wishing to develop technical skills in an accessible and creative way
+- Team building creative exercise
+
+### Jam Strands
 
 Strands include the following.
 
@@ -32,7 +48,7 @@ Strands include the following.
 - Outreach Events: Installations and interactive stalls at community and educational Events
 - Research Partnerships: Exploratory work in research partnerships with academic and educational partners.
 
-### dJam principles
+### Jam principles
 
 Our principles are inherited in part from our parent project Scavenger Labs. We try to communicate them in a straight forward way for our audience of young people, home educators and educational partners.
 
@@ -40,7 +56,7 @@ Our principles are inherited in part from our parent project Scavenger Labs. We 
 - under-pinned by wider ideas of well being and positive mental health. This can involve advocating a balanced approach to screen time and the use of collaborating on digital projects as a family as a way of informing a productive basis of discussing online media and game use.
 - informed by a participatory approach to digital resistance. Not all technology is positive. We recognise this and are willing to fight together for a better future which may involve resiting new forms of technology if they are not positively for people and planet.
 
-### Existing dJam projects
+### Existing Jam projects
 
 The following have been undertaking as 4-6 week projects already.
 
@@ -55,7 +71,7 @@ Other workshops run regularly by Steve as part of Noisytoys.org  may also suit t
 
   [3740e8ed]: https://noisytoys.org/what-we-do/workshops/ "Link to online information about workshop"
 
-### dJam projects in development
+### Jam projects in development
 
 - Sketchy Circuits - in progress, building on the process learned with Sketchy Robots.
 - Junk Marble Run - involving junk and use of additional 3d printed elements.
