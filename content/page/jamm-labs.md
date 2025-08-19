@@ -6,7 +6,7 @@ comments: false
 
 # Jam Labs Mission Statement
 
-Draft Planning Text Only - not for distribution
+Draft Planning Text Only - not for distribution. See also [draft business plan](https://scavengerlabs.org/page/jamm-labs_plan/)
 
 ![Chicken](/page/images/square_chicken.png)
 

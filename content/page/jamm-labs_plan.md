@@ -167,7 +167,7 @@ Direct payment from families for workshops and events. We will aim to keep works
 ## Marketing and Identity
 
 - Cute & Cheeky branding with media-savvy animal mascots
-- Game related imagery of pixel art / controllers 
+- Game related imagery of pixel art / controllers
 - Strong focus on participant co-creation and narrative building
 
 <!-- - “YETI” – Youth Engagement Through Invention ->
