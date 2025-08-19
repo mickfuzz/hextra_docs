@@ -235,14 +235,19 @@ Direct payment from families for workshops and events. We will aim to keep works
 
 ## Timeline
 
-- **By Sept 2025**: Launch website outlining Jam Lab vision and structure
+- **By October 2025**: Launch website outlining Jam Lab vision, draft business model, and pilot project ideas
 - **By Dec 2025**:
-  - Establish advisory group
-  - Develop & price a professional OER package (e.g. game-making)
-  - Develop & price a prototype package
-- **By Apr 2026**: Run pilot programme with Home Ed participants
-- **Apr 2026–2027**: Prepare feasibility for £200K Lottery bid
+  - Establish advisory group to advise in particular about the business model aspect.
+  - Price a prototype educational package
+  - Price a professional OER package (e.g. game-making), and seek partners that may develop / fund it. 
+- **By Feb 2026**:
+  - Apply for local funding for 2 pilot project delivery, each with 3 taster sessions and 5 weekly workshops and a showcase event.  
+- **By Apr 2026**:
+  - Run 2 pilot programmes with local participants (mix of Home Ed and KS2/3 young people)
+  - Identify partnerships and apply for funding to develop individual strand projects
+  - Prepare feasibility for larger scale funding bid (Lottery for example may pay for 2 x 0.5 project workers over 2-3 years)
 - **Ongoing**:
+  - Keep delivering  projects locally and reflect on the joint delivery with the business model in mind in a pilot process
   - Build a sustainable resource library
-  - Trial business model through local delivery
+  - Evaluate business model through local delivery
   - Reflect and iterate through advisor feedback and funding cycles

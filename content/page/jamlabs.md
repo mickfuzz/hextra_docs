@@ -26,7 +26,7 @@ The ethos of the JAMM Labs can be summed up as following:
 
 - **Wellbeing**: A balanced approach to technology use which acknowledges both its creative and collaborative potential and potential for harms to health.  
 - **Critical digital literacy**: Acknowledging tech’s limitations and promoting digital resistance where needed
-- **Environmental awareness**: Reuse and low-impact materials 
+- **Environmental awareness**: Reuse and low-impact materials
 
 
 ### JAMM Labs organising principles
@@ -97,16 +97,3 @@ Strands include the following.
 - Home Ed Networking: An online and occasional networking events for Home Educating Families
 - Outreach Events: Installations and interactive stalls at community and educational Events
 - Research Partnerships: Exploratory work in research partnerships with academic and educational partners.
-
-
-### Jam Labs Timeline
-
-The following activities will help develop Jam labs. These will form the basis of an ongoing timeline of the project.
-
-- Create an advisory group for the project, to advise in particular about the business model aspect.
-- Develop a draft business model
-- Develop and document 2 proof of concepts using our more advanced projects following the Jam Labs Process above to share with our advisors - ideally with seed funding
-- Keep delivering these 2 projects locally and reflect on the joint delivery with the business model in mind in a pilot process
-- Identify and apply for funding to develop more projects, and a pilot community project to test the community aspect of the project
-- A larger funding bid to pay for 2 x 0.5 project workers over 2-3 year for a larger scope of community building and development
-- A sustainable business model maintaining and developing new partnership work
