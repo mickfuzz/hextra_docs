@@ -20,16 +20,16 @@ Draft Planning Text Only - not for distribution
 
 - Jamming is an educational process is based on Project Based Learning and follows principles of UDL universal design for learning. Have a look at our free resources or invite us to collaborate to create more.
 
-## Values and Principles
+## Ethos and principles
 
-Jam Labs shares key principles from Scavenger Labs and the broader movement for socially engaged technology education:
+The ethos of the JAMM Labs can be summed up as following:
 
-- **Wellbeing focus**: Balanced screen use and creative family collaboration
+- **Wellbeing**: A balanced approach to technology use which acknowledges both its creative and collaborative potential and potential for harms to health.  
 - **Critical digital literacy**: Acknowledging tech’s limitations and promoting digital resistance where needed
-- **Environmental awareness**: Reuse and low-impact materials
+- **Environmental awareness**: Reuse and low-impact materials 
 
 
-### Jam principles
+### JAMM Labs organising principles
 
 Our principles are inherited in part from our parent project Scavenger Labs. We try to communicate them in a straight forward way for our audience of young people, home educators and educational partners.
 
