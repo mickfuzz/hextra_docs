@@ -10,34 +10,26 @@ comments: false
 
 ## Overview
 
-**Jam Lab** is a collaborative initiative under *Scavenger Labs* that creates open educational resources (OER) for project-based STEAM learning. It also supports funded research and development (R&D) in collaboration with community and academic partners.
+**JAMM Labs** is a collaborative initiative  creates open educational resources (OER) for project-based media and technology learning. It supports research and development processes in collaboration with community and academic partners.
 
 Jam Lab builds on the exploratory work of *Noisy Toys* and *The Makery*, and focuses on low-cost, low-impact digital technologies used in expressive, playful, and community-based ways. Activities take place both in mobile formats and at local centres (currently in Todmorden and Hebden Bridge), supported by volunteers and local educators.
 
-Led by **Steve Summers** (Noisy Toys) and **Mick Chesterman** (Manchester Met School of Education), the initiative follows a flexible financial and branding structure that enables partnership work and adaptability.
-
-- Collaborative R&D work is delivered through Scavenger Labs C.I.C.
-- Most activity is delivered freelance by Mick and Steve.
-- Steve leads *Noisy Toys*, delivering STEAM-focused workshops.
-- Mick is re-launching media production work under *Clearer Channel* or *Beyond TV*.
-
----
-
----
+**JAMM Labs** is a sub-project of the  *Scavenger Labs* company. Led by **Mick Chesterman** (Manchester Met School of Education) and **Steve Summers** (Noisy Toys), the initiative follows a flexible financial and branding structure that enables partnership work and adaptability.
 
 
-### Jamm-Labs Strands
+## Jamm-Labs Strands / Products
 
 - **Research Partnerships** – Academic and exploratory collaborations
-- **Workshops and Courses** for families and young people.  - **Resource Creation** – OER under open licences
+- **Workshops and Courses** for families and young people.  
+- **Resource Creation** – OER under open licences
 - **Home Ed Networking** – Online and in-person events
 - **Outreach Events** – Installations and interactive stalls
 
 
 
-## Delivery Models / Vehicles
+### Delivery Models / Vehicles
 
-### Packages and indicative audience
+#### Packages and indicative audience
 
 - **Workshops** – One-off creative sessions
 - **Courses** – 5–6 week learning programmes
@@ -65,27 +57,6 @@ Two formats:
 - **Professional** – polished, printable resources co-developed with participants and suitable for external partnerships
 
 
-## Related Freelance Work by Jamm Labs Directors
-
-This work is on-going and is fed by Jamm-Labs activity (and vice-versa)
-
-### Noisy Toys (Steve)
-
-- STEAM-based educational workshops
-- Formats include:
-  - One-off sessions
-  - Week-long creative residencies at museums
-  - Installations at Events and Festivals
-
-### Clearer Channel (Mick)
-
-- Media production services:
-  - News and podcasts
-  - Websites and digital publishing
-
----
-
----
 
 ## Sample Projects
 
@@ -170,7 +141,63 @@ Direct payment from families for workshops and events. We will aim to keep works
 - Game related imagery of pixel art / controllers
 - Strong focus on participant co-creation and narrative building
 
-<!-- - “YETI” – Youth Engagement Through Invention ->
+
+## Timeline
+
+- **By October 2025**: Launch website outlining Jam Lab vision, draft business model, and pilot project ideas
+- **By Dec 2025**:
+  - Establish advisory group to advise in particular about the business model aspect.
+  - Price a prototype educational package
+  - Price a professional OER package (e.g. game-making), and seek partners that may develop / fund it.
+- **By Feb 2026**:
+  - Apply for local funding for 2 pilot project delivery, each with 3 taster sessions and 5 weekly workshops and a showcase event.  
+- **By Apr 2026**:
+  - Run 2 pilot programmes with local participants (mix of Home Ed and KS2/3 young people)
+  - Identify partnerships and apply for funding to develop individual strand projects
+  - Prepare feasibility for larger scale funding bid (Lottery for example may pay for 2 x 0.5 project workers over 2-3 years)
+- **Ongoing**:
+  - Keep delivering  projects locally and reflect on the joint delivery with the business model in mind in a pilot process
+  - Build a sustainable resource library
+  - Evaluate business model through local delivery
+  - Reflect and iterate through advisor feedback and funding cycles
+
+
+## Related Freelance Work by Jamm Labs Directors
+
+Collaborative research, delivery and resource authoring work is delivered through Scavenger Labs C.I.C.
+
+- Other activity is delivered on a freelance basis by Mick and Steve and other freelance partners where appropriate
+-
+- Steve leads *Noisy Toys*, delivering STEAM-focused workshops.
+- Mick is re-launching media production work under *Clearer Channel* or *Beyond TV*.
+
+
+This work is on-going and is fed by Jamm-Labs activity (and vice-versa)
+
+
+
+### Noisy Toys (Steve)
+
+- STEAM-based educational workshops
+- Formats include:
+  - One-off sessions
+  - Week-long creative residencies at museums
+  - Installations at Events and Festivals
+
+### Clearer Channel (Mick)
+
+- Media production services:
+  - News and podcasts
+  - Websites and digital publishing
+
+---
+
+---
+
+
+<!-- - “YETI” – Youth Engagement Through Invention -->
+
+
 
 
 ## Participant Motivations
@@ -232,22 +259,3 @@ Direct payment from families for workshops and events. We will aim to keep works
   -->
 
 ---
-
-## Timeline
-
-- **By October 2025**: Launch website outlining Jam Lab vision, draft business model, and pilot project ideas
-- **By Dec 2025**:
-  - Establish advisory group to advise in particular about the business model aspect.
-  - Price a prototype educational package
-  - Price a professional OER package (e.g. game-making), and seek partners that may develop / fund it.
-- **By Feb 2026**:
-  - Apply for local funding for 2 pilot project delivery, each with 3 taster sessions and 5 weekly workshops and a showcase event.  
-- **By Apr 2026**:
-  - Run 2 pilot programmes with local participants (mix of Home Ed and KS2/3 young people)
-  - Identify partnerships and apply for funding to develop individual strand projects
-  - Prepare feasibility for larger scale funding bid (Lottery for example may pay for 2 x 0.5 project workers over 2-3 years)
-- **Ongoing**:
-  - Keep delivering  projects locally and reflect on the joint delivery with the business model in mind in a pilot process
-  - Build a sustainable resource library
-  - Evaluate business model through local delivery
-  - Reflect and iterate through advisor feedback and funding cycles

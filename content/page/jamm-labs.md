@@ -10,6 +10,8 @@ Draft Planning Text Only - not for distribution. See also [draft business plan](
 
 ![Chicken](/page/images/square_chicken.png)
 
+
+
 ## JAMM Labs Overview  
 
 - JAMM Labs is a new project of the Scavenger Labs company building on the work of Noisy Toys, the Makery workshops and Mick Chesterman's PhD research. It is about exploratory, expressive and collaborative uses of low cost, low impact digital technology.
@@ -47,19 +49,19 @@ The following have been undertaking as 4-6 week projects already.
 - Game making - a subject of Mick's PhD work. We have extensive resources to support game making via block coding or text coding
 - Battle buggies - a mini robot wars - perfect project based learning jam material
 - Sketchy Robots - See our report on a pilot project at a Todmorden school.
-
-Other workshops run regularly by Steve as part of Noisytoys.org  may also suit transforming into shorter projects.
-
 - Unmaking and Junk Making: This is already an active part of Noisy Toys workshops which was developed in part at the Makery workshop.
-- Noisy Toys Scavenger boxes workshop.   [Link to online information about workshop][3740e8ed]
+- LED puppet theatre: building LED powered puppets and mini-stage lighting to put on a show. We have undertaken a pilot project at the Makery()
 
-  [3740e8ed]: https://noisytoys.org/what-we-do/workshops/ "Link to online information about workshop"
+<!-- - Noisy Toys Scavenger boxes workshop.   [Link to online information about workshop][3740e8ed]
+
+  [3740e8ed]: https://noisytoys.org/what-we-do/workshops/ "Link to online information about workshop" -->
 
 ### Jam projects in development
 
-- Sketchy Circuits - in progress, building on the process learned with Sketchy Robots.
+We have undertaken other pilot projects in the following areas and are seeking to collaborative with partners to develop them further.
+
+- Sketchy Circuits - using recycled electronic parts to create modular electronics kits.
 - Junk Marble Run - involving junk and use of additional 3d printed elements.
-- LED theatre work - we have undertaken a pilot project at the Makery - more info on that website
 - Retro News Reporting - using older broadcast quality cameras to make short news reports and feed them back to the community a video screenings
 - Retro podcasting - Using old equipment from radio stations to record audio podcasts, or portable equipment to record radio out and about in unusual places.
 - Screen printing and logo design - Screen printing is fantastic accessible and messy technology, we also use Inkscape to design our logos which is a great graphical editing tool.
