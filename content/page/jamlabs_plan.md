@@ -163,22 +163,22 @@ Direct payment from families for workshops and events. We will aim to keep works
 - Playfulness and open-ended exploration
 - Whole-family participation
 
----
 
 ## Marketing and Identity
 
-- Playful branding with media-savvy animal mascots
-- “YETI” – Youth Engagement Through Invention
+- Cute & Cheeky branding with media-savvy animal mascots
+- Game related imagery of pixel art / controllers 
 - Strong focus on participant co-creation and narrative building
 
----
+<!-- - “YETI” – Youth Engagement Through Invention ->
+
 
 ## Participant Motivations
 
 1. Mental wellbeing
 2. Self-expression and employability
 3. Political and social literacy
-
+4. Environmental awareness and agency
 
 
 ## Motivations driving this business plan (1–3 Years)
@@ -239,7 +239,7 @@ Direct payment from families for workshops and events. We will aim to keep works
 - **By Dec 2025**:
   - Establish advisory group to advise in particular about the business model aspect.
   - Price a prototype educational package
-  - Price a professional OER package (e.g. game-making), and seek partners that may develop / fund it. 
+  - Price a professional OER package (e.g. game-making), and seek partners that may develop / fund it.
 - **By Feb 2026**:
   - Apply for local funding for 2 pilot project delivery, each with 3 taster sessions and 5 weekly workshops and a showcase event.  
 - **By Apr 2026**:

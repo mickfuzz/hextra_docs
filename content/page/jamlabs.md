@@ -8,7 +8,7 @@ comments: false
 
 Draft Planning Text Only - not for distribution
 
-![Unmaking at Bridge Rectifier](/page/images/unmaking_pilot.jpg)
+![Chicken](/page/images/square_chicken.png)
 
 ## JAMM Labs Overview  
 
