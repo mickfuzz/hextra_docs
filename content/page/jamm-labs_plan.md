@@ -164,15 +164,14 @@ Direct payment from families for workshops and events. We will aim to keep works
 
 ## Related Freelance Work by Jamm Labs Directors
 
-Collaborative research, delivery and resource authoring work is delivered through Scavenger Labs C.I.C.
+- Collaborative research, delivery and resource authoring work is delivered through Scavenger Labs C.I.C.
 
 - Other activity is delivered on a freelance basis by Mick and Steve and other freelance partners where appropriate
--
+
 - Steve leads *Noisy Toys*, delivering STEAM-focused workshops.
-- Mick is re-launching media production work under *Clearer Channel* or *Beyond TV*.
+- Mick undertakes media production work under *Clearer Channel*.
 
-
-This work is on-going and is fed by Jamm-Labs activity (and vice-versa)
+This work is on-going and is fed by JAMM-Labs activity (and vice-versa)
 
 
 

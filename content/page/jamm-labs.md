@@ -46,11 +46,11 @@ Our principles are inherited in part from our parent project Scavenger Labs. We 
 
 The following have been undertaken as 4-6 week projects. They are ready for delivery but supporting documentation is is varying states.
 
-- Game making - the subject of Mick Chesterman's PhD work. We have extensive resources to support game making via block coding or text coding
-- Battle buggies - a mini robot wars - perfect project based learning jam material.
-- Sketchy Robots - See our report on a pilot project at a Todmorden school.
-- Unmaking and Junk Making: This is already an active part of Noisy Toys workshops which was developed in part at the Makery workshop.
-- LED puppet theatre: building LED powered puppets and mini-stage lighting to put on a show. We have undertaken a pilot project at the Makery()
+- **Game making** - the subject of Mick Chesterman's PhD work. We have extensive resources to support game making via block coding or text coding
+- **Battle buggies** - a mini robot wars - perfect project based learning jam material.
+- **Sketchy Robots** - See our report on a pilot project at a Todmorden school.
+- **Unmaking and Junk Making:** This is already an active part of Noisy Toys workshops which was developed in part at the Makery workshop.
+- **LED puppet theatre:** building LED powered puppets and mini-stage lighting to put on a show. We have undertaken a pilot project at the Makery()
 
 <!-- - Noisy Toys Scavenger boxes workshop.   [Link to online information about workshop][3740e8ed]
 
