@@ -42,12 +42,12 @@ Our principles are inherited in part from our parent project Scavenger Labs. We 
 - oriented around creating real projects and sustained engagement, but also offering taster workshops to see if the project area is suitable and engaging.
 - based on permaculture principles: including the use of waste products, or reusable technology to reduce environmental impact and to explore related issues.
 
-### Existing Jam projects
+### Existing JAMM Labs projects
 
-The following have been undertaking as 4-6 week projects already.
+The following have been undertaken as 4-6 week projects. They are ready for delivery but supporting documentation is is varying states.
 
-- Game making - a subject of Mick's PhD work. We have extensive resources to support game making via block coding or text coding
-- Battle buggies - a mini robot wars - perfect project based learning jam material
+- Game making - the subject of Mick Chesterman's PhD work. We have extensive resources to support game making via block coding or text coding
+- Battle buggies - a mini robot wars - perfect project based learning jam material.
 - Sketchy Robots - See our report on a pilot project at a Todmorden school.
 - Unmaking and Junk Making: This is already an active part of Noisy Toys workshops which was developed in part at the Makery workshop.
 - LED puppet theatre: building LED powered puppets and mini-stage lighting to put on a show. We have undertaken a pilot project at the Makery()
@@ -56,15 +56,13 @@ The following have been undertaking as 4-6 week projects already.
 
   [3740e8ed]: https://noisytoys.org/what-we-do/workshops/ "Link to online information about workshop" -->
 
-### Jam projects in development
+### JAMM Labs projects in development
 
-We have undertaken other pilot projects in the following areas and are seeking to collaborative with partners to develop them further.
+We have undertaken the following as pilot projects in the following areas and are seeking to collaborative with partners to develop them further.
 
-- Sketchy Circuits - using recycled electronic parts to create modular electronics kits.
-- Junk Marble Run - involving junk and use of additional 3d printed elements.
-- Retro News Reporting - using older broadcast quality cameras to make short news reports and feed them back to the community a video screenings
-- Retro podcasting - Using old equipment from radio stations to record audio podcasts, or portable equipment to record radio out and about in unusual places.
-- Screen printing and logo design - Screen printing is fantastic accessible and messy technology, we also use Inkscape to design our logos which is a great graphical editing tool.
+Diverse projects in the areas of media and animation creation, electronics and art, practical skills.  
+
+Find out more on our [Project Status page](page/jamm_project_status/).  
 
 ### Jam Labs Process
 

@@ -12,7 +12,7 @@ This section includes bios of our team and photo galleries of the team in action
 
 One of our favourite activities are our Home Education workshops. We love finding the right kind of challenge and support to fire up home ed families. We also provide a lot of home based learning activities for free via our partner project [FLOSS Manuals](http://flossmanuals.net).
 
-Steve Summers, Jodie Unau and Mick Chesterman are our Home Ed team based in the Makery workshops in Todmorden College.
+Steve Summers,  and Mick Chesterman are our Home Ed team based in the Makery workshops in Todmorden College.
 
 ### Stephen Summers
 
@@ -25,11 +25,11 @@ Noisy Toys has now been swallowed up by Scavenger Labs, but continues to provide
 
 Steve is a musician, artist and performer who specialises in upcycled instruments. He has tested thousands of noses all over the country, butchered hundreds of computers and spawned many strange new instruments.
 
-### Jodie Unau
+<!-- ### Jodie Unau
 
 ![photo of jodie](/page/images/jodie3.jpg)
 
-Jodie Unau is a specialist science teacher and educational leader. Jodie initially trained as a secondary school science teacher. She taught GCSE biology, chemistry and physics, as well as A-level physics and psychology, for over a decade before setting up as an independent educator. Jodie is also a qualified dyslexia assessor and special needs consultant. Jodie has experience teaching young people with a range of learning differences.
+Jodie Unau is a specialist science teacher and educational leader. Jodie initially trained as a secondary school science teacher. She taught GCSE biology, chemistry and physics, as well as A-level physics and psychology, for over a decade before setting up as an independent educator. Jodie is also a qualified dyslexia assessor and special needs consultant. Jodie has experience teaching young people with a range of learning differences. -->
 
 ### Mick Chesterman
 
