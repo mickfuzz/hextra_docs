@@ -27,15 +27,22 @@ Jam Lab builds on the exploratory work of *Noisy Toys* and *The Makery*, and foc
 
 
 
-### Delivery Models / Vehicles
+## Products
 
-#### Packages and indicative audience
+### Family Workshops and Courses
 
-- **Workshops** – One-off creative sessions
-- **Courses** – 5–6 week learning programmes
+- 1) **Workshops** – One-off creative sessions
+- 2) **Courses** – 5–6 week learning programmes
 
+Participants are invited to 1) as a taster session which can progress  to a 2)
 
-### Jam Lab Training
+Our current areas of activity are shown on our project page. 
+
+### On-site Lab delivery & facilitator training
+
+We come to you and delivery workshops to your participants at train your staff to continue the delivery with our resources.
+
+**Typical Product:** Price needed.
 
 - 6-week project-based courses (1 session/week)
 - Educator support:
@@ -48,18 +55,15 @@ Jam Lab builds on the exploratory work of *Noisy Toys* and *The Makery*, and foc
 
 ### OER Packages (Partnered or Funded)
 
-Project-based learning kits such as:
-- Robot buggy builds
-- Digital game development
+We can create project-based learning kits as Open Educational Resources created for community use including participant and facilitator resources. These can be created in two formats:
 
-Two formats:
-- **Prototype** – lightweight, draft resources (Google Docs, minimal design)
-- **Professional** – polished, printable resources co-developed with participants and suitable for external partnerships
+- **Prototype:** lightweight, draft resources (Google Docs, minimal design, supporting informal videos). **Example:** Documentations for Battle Buggies created by Steve Summers for Noisy Toys.
+
+- **Professional:** polished, printable resources co-developed with participants and suitable for external partnerships. **Example:** Game Making resources created for the 3M Pedagogy as part of Mick Chesterman's PhD thesis and practice.
 
 
-
-## Sample Projects
-
+<!-- - Robot buggy builds -->
+<!-- ## Sample Projects
 ### Existing
 
 - **Game Making** – Coding with block or text-based tools; developed as part of Mick’s PhD
@@ -73,9 +77,7 @@ Two formats:
 - **LED Theatre** – Storytelling using LED kits
 - **Retro News Reporting** – Using vintage broadcast cameras for youth media
 - **Retro Podcasting** – Portable audio recording in unusual locations
-- **Screen Printing & Logo Design** – Using Inkscape + physical print workshops
-
-
+- **Screen Printing & Logo Design** – Using Inkscape + physical print workshops -->
 
 
 ## Funding Strategy

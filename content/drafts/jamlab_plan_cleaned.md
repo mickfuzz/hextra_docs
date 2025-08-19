@@ -140,11 +140,6 @@ Something to work towards, but would need a lot of development  to show the need
 - Experimental
 
 
----
-
-
-
-
 ### Key potential contacts
 
 Scavenger Labs board

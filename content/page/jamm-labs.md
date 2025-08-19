@@ -33,10 +33,9 @@ The ethos of the JAMM Labs can be summed up as following:
 
 ### JAMM Labs organising principles
 
-Our principles are inherited in part from our parent project Scavenger Labs. We try to communicate them in a straight forward way for our audience of young people, home educators and educational partners.
+Our principles are inherited in part from our parent project Scavenger Labs. We try to communicate them in a straight forward way for our audience of young people, home educators and educational partners. Our work aims to be:
 
-
-- under-pinned by wider ideas of well being and positive mental health. This can involve advocating a balanced approach to screen time and the use of collaborating on digital projects as a family as a way of informing a productive basis of discussing online media and game use.
+-  under-pinned by wider ideas of well being and positive mental health. We advocating a balanced approach to screen time, and value family collaboration on digital projects as a basis for discussing online media and game use. Our interest based approach to learning can be seen as a [person-centred approach to education](https://www.gov.wales/sites/default/files/publications/2019-01/person-centred-practice-in-education-a-guide-for-early-years-schools-and-colleges-in-wales.pdf).
 - based on principles of inclusive education, allowing diversity and choice concerning forms of expression, communication and engagement (principles of universal design for learning UDL).  
 - informed by a participatory approach to digital resistance. Not all technology is positive. We recognise this and are willing to fight together for a better future which may involve resiting new forms of technology if they are not positively for people and planet.
 - oriented around creating real projects and sustained engagement, but also offering taster workshops to see if the project area is suitable and engaging.
@@ -52,6 +51,7 @@ The following have been undertaken as 4-6 week projects. They are ready for deli
 - **Unmaking and Junk Making:** This is already an active part of Noisy Toys workshops which was developed in part at the Makery workshop.
 - **LED puppet theatre:** building LED powered puppets and mini-stage lighting to put on a show. We have undertaken a pilot project at the Makery()
 
+Find out more on our [Current projects section](page/jamm_project_status/).  
 <!-- - Noisy Toys Scavenger boxes workshop.   [Link to online information about workshop][3740e8ed]
 
   [3740e8ed]: https://noisytoys.org/what-we-do/workshops/ "Link to online information about workshop" -->
@@ -62,7 +62,7 @@ We have undertaken the following as pilot projects in the following areas and ar
 
 Diverse projects in the areas of media and animation creation, electronics and art, practical skills.  
 
-Find out more on our [Project Status page](page/jamm_project_status/).  
+Find out more on our [Projects in development section](page/jamm_project_status/).  
 
 ### Jam Labs Process
 
