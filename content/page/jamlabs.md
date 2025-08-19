@@ -35,7 +35,9 @@ Our principles are inherited in part from our parent project Scavenger Labs. We 
 
 
 - under-pinned by wider ideas of well being and positive mental health. This can involve advocating a balanced approach to screen time and the use of collaborating on digital projects as a family as a way of informing a productive basis of discussing online media and game use.
+- based on principles of inclusive education, allowing diversity and choice concerning forms of expression, communication and engagement (principles of universal design for learning UDL).  
 - informed by a participatory approach to digital resistance. Not all technology is positive. We recognise this and are willing to fight together for a better future which may involve resiting new forms of technology if they are not positively for people and planet.
+- oriented around creating real projects and sustained engagement, but also offering taster workshops to see if the project area is suitable and engaging.
 - based on permaculture principles: including the use of waste products, or reusable technology to reduce environmental impact and to explore related issues.
 
 ### Existing Jam projects
@@ -44,7 +46,7 @@ The following have been undertaking as 4-6 week projects already.
 
 - Game making - a subject of Mick's PhD work. We have extensive resources to support game making via block coding or text coding
 - Battle buggies - a mini robot wars - perfect project based learning jam material
-- Sketchy Robots - We have good documentation of a pilot project at Ferney Lee school.
+- Sketchy Robots - See our report on a pilot project at a Todmorden school.
 
 Other workshops run regularly by Steve as part of Noisytoys.org  may also suit transforming into shorter projects.
 
