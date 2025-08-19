@@ -23,50 +23,25 @@ Led by **Steve Summers** (Noisy Toys) and **Mick Chesterman** (Manchester Met Sc
 
 ---
 
-## Motivations (1–3 Years)
-
-### Steve
-
-- Engage young people in hands-on learning through:
-  - Drop-in events
-  - Themed workshops
-  - Interactive installations
-- Enable paid-for R&D and creative experimentation
-- Make delivery more manageable with team support
-- Work publicly as an artist and researcher
-- Expand the range of workshops offered
-
-### Mick
-
-- Promote mental wellbeing through creative projects
-- Reach children and families outside formal schooling
-- Lead participatory and experimental initiatives
-- Deepen practice in learning design
-- Co-create with families (e.g. Gil) and communities
-- Build an independent research partnership platform
-- Develop further as a media artist and live event facilitator
-- Mentor new practitioners with structural support
-
 ---
 
-## Delivery Models
 
-### Freelance Work
+### Jamm-Labs Strands
 
-#### Noisy Toys (Steve)
+- **Research Partnerships** – Academic and exploratory collaborations
+- **Workshops and Courses** for families and young people.  - **Resource Creation** – OER under open licences
+- **Home Ed Networking** – Online and in-person events
+- **Outreach Events** – Installations and interactive stalls
 
-- STEAM-based educational workshops
-- Formats include:
-  - One-off sessions
-  - Week-long creative residencies
 
-#### Clearer Channel (Mick)
 
-- Media production services:
-  - News and podcasts
-  - Websites and digital publishing
+## Delivery Models / Vehicles
 
----
+### Packages and indicative audience
+
+- **Workshops** – One-off creative sessions
+- **Courses** – 5–6 week learning programmes
+
 
 ### Jam Lab Training
 
@@ -89,16 +64,26 @@ Two formats:
 - **Prototype** – lightweight, draft resources (Google Docs, minimal design)
 - **Professional** – polished, printable resources co-developed with participants and suitable for external partnerships
 
+
+## Related Freelance Work by Jamm Labs Directors
+
+This work is on-going and is fed by Jamm-Labs activity (and vice-versa)
+
+### Noisy Toys (Steve)
+
+- STEAM-based educational workshops
+- Formats include:
+  - One-off sessions
+  - Week-long creative residencies at museums
+  - Installations at Events and Festivals
+
+### Clearer Channel (Mick)
+
+- Media production services:
+  - News and podcasts
+  - Websites and digital publishing
+
 ---
-
-### Jam Strands
-
-- **Workshops** – One-off creative sessions
-- **Courses** – 5–6 week learning programmes
-- **Resource Creation** – OER under open licences
-- **Home Ed Networking** – Online and in-person events
-- **Outreach Events** – Installations and interactive stalls
-- **Research Partnerships** – Academic and exploratory collaborations
 
 ---
 
@@ -119,30 +104,8 @@ Two formats:
 - **Retro Podcasting** – Portable audio recording in unusual locations
 - **Screen Printing & Logo Design** – Using Inkscape + physical print workshops
 
----
 
-## Jam Labs Process
 
-Jam Labs is rooted in Project-Based Learning and Universal Design for Learning (UDL). Our delivery approach:
-
-1. Start with a clear and exciting mission
-2. Invite low-stress, hands-on experimentation from the beginning
-3. Offer multiple routes and choices for developing each project
-4. Provide peer feedback throughout the journey
-5. End with a showcase or public sharing event
-6. Sustain the community through post-project platforms
-
----
-
-## Values and Principles
-
-Jam Labs shares key principles from Scavenger Labs and the broader movement for socially engaged technology education:
-
-- **Environmental awareness**: Reuse and low-impact materials
-- **Wellbeing focus**: Balanced screen use and creative family collaboration
-- **Critical digital literacy**: Acknowledging tech’s limitations and promoting digital resistance where needed
-
----
 
 ## Funding Strategy
 
@@ -155,9 +118,32 @@ Jam Labs shares key principles from Scavenger Labs and the broader movement for 
 - **Small-scale grants (£3–5K)**: Local youth and family engagement (e.g. Todmorden Makery model)
 - **Larger grants**: £200K bid to Reaching Communities (2026–2027) supported by strong community evidence and evaluation
 
+### Direct Payment
+
+Direct payment from families for workshops and events. We will aim to keep workshops affordable and ideally subsidise this aspect of our work through some of other funding strategies.
+
+
 ---
 
 ## Audiences and Themes
+
+### Jam Labs audience
+
+
+**Young people and Families**
+
+- Young people at Galleries, Libraries and Museums
+- Young people and families getting experience for young people outside of schools. e.g coding clubs
+- Home educating families and networks  
+- Young people in other forms of alternative provision of education
+
+
+**Adults**
+
+- Volunteers wanting to help our mission to provide education for young people
+- Adults wishing to develop technical skills in an accessible and creative way
+- Team building creative exercise (especially for researchers and educators)
+
 
 ### Main Participants
 
@@ -193,6 +179,33 @@ Jam Labs shares key principles from Scavenger Labs and the broader movement for 
 2. Self-expression and employability
 3. Political and social literacy
 
+
+
+## Motivations driving this business plan (1–3 Years)
+
+### Steve
+
+- Engage young people in hands-on learning through:
+  - Drop-in events
+  - Themed workshops
+  - Interactive installations
+- Enable paid-for R&D and creative experimentation
+- Make delivery more manageable with team support
+- Work publicly as an artist and researcher
+- Expand the range of workshops offered
+
+### Mick
+
+- Promote mental wellbeing through creative projects
+- Reach children and families outside formal schooling
+- Lead participatory and experimental initiatives
+- Deepen practice in learning design
+- Co-create with families (e.g. Gil) and communities
+- Build an independent research partnership platform
+- Develop further as a media artist and live event facilitator
+- Mentor new practitioners with structural support
+
+
 ---
 
 <!-- ## Team and Partners
@@ -212,7 +225,11 @@ Jam Labs shares key principles from Scavenger Labs and the broader movement for 
 - Jenny & Rachel (Home Ed)
 - Z-arts
 - Media Museum
-- Cath Bann -->
+- Cath Bann
+- Raj Patel
+- Michelle Odogu
+
+  -->
 
 ---
 

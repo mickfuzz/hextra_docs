@@ -4,57 +4,39 @@ subtitle: A working document on Jam Labs
 comments: false
 ---
 
-## Jam Labs
+# Jam Labs Mission Statement
 
 Draft Planning Text Only - not for distribution
 
 ![Unmaking at Bridge Rectifier](/page/images/unmaking_pilot.jpg)
 
-### Jam Labs - a scavengerlabs project  -
+## JAMM Labs Overview  
 
-- Jam Labs (for digital jam labs) will be a new project which builds on some of the exploratory work of Noisy Toys and the Makery workshops. It is about exploratory, expressive and collaborative uses of low cost, low impact digital technology.
+- JAMM Labs is a new project of the Scavenger Labs company building on the work of Noisy Toys, the Makery workshops and Mick Chesterman's PhD research. It is about exploratory, expressive and collaborative uses of low cost, low impact digital technology.
 
-- Jam Labs are workshops or events that are themed around a collaborative approach to playing with technology as a way of learning and as a way to express ourselves in communities. Invite us to your community or events.
+- JAMM Labs are workshops or events that are themed around a collaborative approach to playing with technology as a way of learning and as a way to express ourselves in communities. Invite us to your community or events.
 
-- Jam Labs are also physical centres (currently in Todmorden and Hebden Bridge) where activities happen and volunteers can come and contribute they time and skills. Come visit us.
+- JAMM Labs are also physical centres (currently in Todmorden and Hebden Bridge) where activities happen and volunteers can come and contribute they time and skills. Come visit us.
 
-- Jamming is Digital Jamming. It's an educational process is based on Project Based Learning and follows principles of UDL universal design for learning. Have a look at our free resources or invite us to collaborate to create more.
+- Jamming is an educational process is based on Project Based Learning and follows principles of UDL universal design for learning. Have a look at our free resources or invite us to collaborate to create more.
 
-### Jam Labs audience
+## Values and Principles
 
+Jam Labs shares key principles from Scavenger Labs and the broader movement for socially engaged technology education:
 
-**Young people**
+- **Wellbeing focus**: Balanced screen use and creative family collaboration
+- **Critical digital literacy**: Acknowledging tech’s limitations and promoting digital resistance where needed
+- **Environmental awareness**: Reuse and low-impact materials
 
-- Young people at Galleries, Libraries and Museums
-- Young people and families getting experience for young people outside of schools. e.g coding clubs
-- Home educating families and networks  
-- Young people in other forms of alternative provision of education
-
-
-**Adults**
-
-- Volunteers wanting to help our mission to provide education for young people
-- Adults wishing to develop technical skills in an accessible and creative way
-- Team building creative exercise
-
-### Jam Strands
-
-Strands include the following.
-
-- Workshops: One off workshops
-- Courses: 5-6 wee courses
-- Resource creation: Creating resources under open source licences for home based education or fellow Educators
-- Home Ed Networking: An online and occasional networking events for Home Educating Families
-- Outreach Events: Installations and interactive stalls at community and educational Events
-- Research Partnerships: Exploratory work in research partnerships with academic and educational partners.
 
 ### Jam principles
 
 Our principles are inherited in part from our parent project Scavenger Labs. We try to communicate them in a straight forward way for our audience of young people, home educators and educational partners.
 
-- based on permaculture principles: including the use of waste products, or reusable technology to reduce environmental impact and to explore related issues.
+
 - under-pinned by wider ideas of well being and positive mental health. This can involve advocating a balanced approach to screen time and the use of collaborating on digital projects as a family as a way of informing a productive basis of discussing online media and game use.
 - informed by a participatory approach to digital resistance. Not all technology is positive. We recognise this and are willing to fight together for a better future which may involve resiting new forms of technology if they are not positively for people and planet.
+- based on permaculture principles: including the use of waste products, or reusable technology to reduce environmental impact and to explore related issues.
 
 ### Existing Jam projects
 
@@ -102,6 +84,18 @@ One model of particular interest is the open source / free software model. This 
 - To deliver training to support the use of resources for groups, institutions or families
 - To deliver workshops to our local groups of families and young people in alternative provision
 - To take part in relevant research partnerships with academic research projects
+
+### Jam Strands
+
+Strands include the following.
+
+- Workshops: One off workshops
+- Courses: 5-6 week courses
+- Resource creation: Creating resources under open source licences for home based education or fellow Educators
+- Home Ed Networking: An online and occasional networking events for Home Educating Families
+- Outreach Events: Installations and interactive stalls at community and educational Events
+- Research Partnerships: Exploratory work in research partnerships with academic and educational partners.
+
 
 ### Jam Labs Timeline
 
