@@ -6,7 +6,7 @@ comments: false
 
 # JAMM Labs projects
 
-The projects here are divided into those [currently active](#active), and those requiring more developments. We include those needed development as a way of gauging interest and also as a way of encouraging partnerships to develop them. Please contact us if they are of interest here.
+The projects here are divided into those [currently active](#active), and those requiring [more development](#dev). We include those needed development as a way of gauging interest and also as a way of encouraging partnerships to develop them. Please contact us if they are of interest here.
 
 ## Currently Active JAMM Labs projects {#active}
 
@@ -78,7 +78,7 @@ We have undertaken [a pilot project at the Makery workshop in Todmorden](https:/
 
 **Project status:** We have internal delivery resources but more work is needed to create resources to make the project easily replicable by others.
 
-## JAMM Labs projects in development
+## JAMM Labs projects in development{#dev}
 
 We have undertaken the following as pilot projects in the following areas and are seeking to collaborative with partners to develop them further.
 
