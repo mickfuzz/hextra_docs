@@ -17,17 +17,27 @@ Diverse projects in the areas of media and animation creation, electronics and a
 
 Using recycled electronic parts to create modular electronics kits.
 
+**Tools used:** recycled E-waste, Microcontrollers (Crumble, Microbits, Arduino),
+
+**Topics explored:** Sustainability, E-waste, simple electronics, physics of electricity
+
 ### Retro News Reporting
 
 Take advantage of older broadcast quality cameras to make short news reports and feed them back to the community a video screenings.
 
 **Tools used:** Tape based Video cameras, Kdenlive, Video projectors
 
+**Topics explored:** Media literacy, non-linear video editing
+
+
 ### Podcasting and audio reports
 
 Using old equipment from radio stations to record audio podcasts, or portable equipment to record radio out and about in unusual places.
 
 **Tools used:** Audacity, Microphones, Audio mixers.
+
+**Topics explored:** Media literacy, non-linear audio editing, sound recording
+
 
 ### Screen printing and logo design
 
@@ -43,34 +53,75 @@ Using paper / pencil and then varied software packages to develop digital art an
 
 <!-- - Junk Marble Run - involving junk and use of additional 3d printed elements. **Tools used:** Blender, 3D printing slicers, Junk. -->
 
-## Currently Active JAMM Labs projects
+### Unmaking and Junk Art and Animatronics
 
-### Game making
+The process of Unmaking (dismantling) of electronics goods to see what makes them tick allows an active exploration, varied tool use and physical puzzle solving.
 
-The subject of Mick Chesterman's PhD work. We have extensive resources to support game making via block coding or text coding
-
-**Software used:** Phaser, Replit, CodePen, Pixilart
-
-### Battle buggies
-
-A mini robot wars - perfect project based learning jam material.
-
-**Tools used:** Crumble, Stepped motors, Sensors
-
-### Sketchy Robots
-
-See our report on a pilot project at a Todmorden school.
-
-**Tools used:** Crumble, LEDS, Stepped motors, Sensors,
-
-### Unmaking and Junk Making
-
-This is already an active part of Noisy Toys workshops which was developed in part at the Makery workshop.
+This project takes the process further and allows you to reassemble the parts into art in the form of wearable technology (in the form of jewellery, or techy bracelets) and even animatronics.
 
 **Tools used:** Old appliances, specialist screwdrivers, Glue guns, cardboard
 
+**Project status:** This is already an active part of Noisy Toys workshops which was developed in part at the Makery workshop. The process of creating animatronics in particular needs more development and documentation.
+
+
+## Currently Active JAMM Labs projects
+
+### Game making with text code (JavaScript)
+
+Making retro arcade games is a well explored way of learning how to code. It's engaging, especially for people that like to play games, but just about everyone has some knowledge that will help you.
+
+This project allows you to choose your own [game design features](https://jamm-labs.github.io/ggcp/ggc-examples/) and apply them to your starting platform game to make it your own.
+
+We have extensive resources to support game making via text coding using the most common web coding language JavaScript. This course was used in Mick Chesterman's PhD work.
+
+**Software used:** Phaser, Replit, CodePen, Pixilart
+
+**Project status:** This has a set of innovative resources online promoting a choice based approach to accessing documentation. More work would be welcome to polish the resources, proof read them and get them ready for physical printing as cards.
+
+
+### Game making with block code (MakeCode Arcade)
+
+Making retro games is an interesting way to explore systems thinking. MakeCode Arcade is a block based coding system similar to Scratch but especially for making retro games.
+
+[This course has additions](https://mickfuzz.github.io/makecode-platformer-101/) which let us explore some systems concepts using the games we create.
+
+**Software used:** MakeCode Arcade
+
+**Project status:** As above, more work would be welcome to polish the resources, proof read them and get them ready for physical printing as cards.
+
+### Battle buggies
+
+A mini robot wars - perfect project based learning jam material. More information available on the Noisy Toys website.
+
+**Tools used:** Crumble, Stepped motors, Sensors
+
+**Project status:** The project has been run successfully several times. Documentation and resources are at 50% of capacity (see this chart).
+
+<!-- Add a chart which outlines what is present in terms of documentation.  -->
+
+### Sketchy Robots
+
+Using a low cost robot base with limited ability and a wonky personality, we use a beginner's Microcontroller (a Crumble) and simple electronics components to bring our robot to life.
+
+We program our robot to use its helpless cuteness to spread positive messages. As a small team you'll get to decide on a message that is helpful for people or the planet.
+
+See our report on a [Social action project at a Todmorden school](https://scavengerlabs.org/post/making_of_family_fixit_campaign/), in which Sketchy Robots played an important part.
+
+**Tools used:** Crumble, LEDS, Stepped motors, Sensors,
+
+**Project status:** We have internal delivery resources but more work is needed to create resources to make the project easily replicable by others.
+
 ### LED puppet theatre
 
-Building LED powered puppets and mini-stage lighting to put on a show. We have undertaken a pilot project at the Makery()
+Building LED powered puppets and mini-stage lighting to put on a show. These sessions mix craft skills, art practices, storytelling and some elements of programming LED lights. The process can be open in scope or themed around stories concerning environmental or social issues.
 
-**Tools used:** Crumble, LEDS, Stepped motors, Arcade buttons
+
+We have undertaken [a pilot project at the Makery workshop in Todmorden](https://todmordenmakery.org.uk/2023/11/16/create-a-fantastical-terrible-creature-of-light/)
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/lGjxYHAlehU?si=Vd6MQPBBIefPTQuS" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+**Tools used:** Arts and craft materials, glue guns, stories, Microcontroller (Crumble), LEDS, Arcade buttons
+
+**Project status:** We have internal delivery resources but more work is needed to create resources to make the project easily replicable by others.
+
+**Topics explored:** Environmental or social issues, safe and appropriate tool use, electronics
