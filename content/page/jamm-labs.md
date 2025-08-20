@@ -52,7 +52,7 @@ The following have been undertaken as 4-6 week projects. They are ready for deli
 - **Sketchy Robots:** Create a wonky robot with and bring it to life to distribute a positive message if your choice.
 
 
-Find out more on our [Current projects section](,,/jamm_project_status/).  
+Find out more on our [Current projects section]({{ .Site.BaseURL }}/page/jamm_project_status/).  
 <!-- - Noisy Toys Scavenger boxes workshop.   [Link to online information about workshop][3740e8ed]
 
   [3740e8ed]: https://noisytoys.org/what-we-do/workshops/ "Link to online information about workshop" -->
@@ -63,7 +63,7 @@ We have undertaken the following as pilot projects in the following areas and ar
 
 Diverse projects in the areas of media and animation creation, electronics and art, practical skills.  
 
-Find out more on our [Projects in development section](../jamm_project_status/).  
+Find out more on our [Projects in development section]({{ .Site.BaseURL }}/page/jamm_project_status/).  
 
 ### Jam Labs Process
 
