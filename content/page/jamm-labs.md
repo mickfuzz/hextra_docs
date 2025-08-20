@@ -6,19 +6,21 @@ comments: false
 
 # Jam Labs Mission Statement
 
-Draft Planning Text Only - not for distribution. See also [draft business plan](https://scavengerlabs.org/page/jamm-labs_plan/)
+_Draft text: not for distribution._ See also:
+
+-  [Draft project plan](https://scavengerlabs.org/page/jamm-labs_plan/)
+-  [Projects Page]( {{<ref "page/jamm_project_status" >}})
 
 ![Chicken](/page/images/square_chicken.png)
 
 
-
 ## JAMM Labs Overview  
 
-- JAMM Labs is a new project of the Scavenger Labs company building on the work of Noisy Toys, the Makery workshops and Mick Chesterman's PhD research. It is about exploratory, expressive and collaborative uses of low cost, low impact digital technology.
+- JAMM Labs is a new project of the Scavenger Labs company which builds on the existing work of Noisy Toys, the Makery workshops and Mick Chesterman's PhD research. It is founded on exploratory, expressive and collaborative uses of low cost, low impact, open source digital technology.
 
-- JAMM Labs are workshops or events that are themed around a collaborative approach to playing with technology as a way of learning and as a way to express ourselves in communities. Invite us to your community or events.
+- JAMM Labs are workshops or short courses  involving a collaborative approach to playing with technology as a way of learning diverse skills, as a way to express ourselves in communities, and which build teamwork skills. We hope to see you at one.
 
-- JAMM Labs are also physical centres (currently in Todmorden and Hebden Bridge) where activities happen and volunteers can come and contribute they time and skills. Come visit us.
+- JAMM Labs are also physical centres (currently in Todmorden and Hebden Bridge) where activities happen and volunteers can come and contribute there time and skills. Come visit us.
 
 - Jamming is an educational process is based on Project Based Learning and follows principles of UDL universal design for learning. Have a look at our free resources or invite us to collaborate to create more.
 
