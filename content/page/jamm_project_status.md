@@ -6,6 +6,78 @@ comments: false
 
 # JAMM Labs projects
 
+The projects here are divided into those [currently active](#active), and those requiring more developments. We include those needed development as a way of gauging interest and also as a way of encouraging partnerships to develop them. Please contact us if they are of interest here.
+
+## Currently Active JAMM Labs projects {#active}
+
+### Game making with text code (JavaScript)
+
+Making retro arcade games is a well explored way of learning how to code. It's engaging, especially for people that like to play games, but just about everyone has some knowledge that will help you.
+
+This project allows you to choose your own [game design features](https://jamm-labs.github.io/ggcp/ggc-examples/) and apply them to your starting platform game to make it your own.
+
+We have extensive resources to support game making via text coding using the most common web coding language JavaScript. This course was used in Mick Chesterman's PhD work.
+
+**Topics explored:** Practical coding experience, design thinking concepts, screen time and gaming social norms.
+
+**Software used:** Phaser, Replit, CodePen, Pixilart
+
+**Project status:** This has a set of innovative resources online promoting a choice based approach to accessing documentation. More work would be welcome to polish the resources, proof read them and get them ready for physical printing as cards.
+
+
+### Game making with block code (MakeCode Arcade)
+
+Making retro games is an interesting way to explore systems thinking. MakeCode Arcade is a block based coding system similar to Scratch but especially for making retro games.
+
+[This course has additions](https://mickfuzz.github.io/makecode-platformer-101/) which let us explore some systems concepts using the games we create.
+
+**Topics explored:** Practical coding experience, systems concepts, screen time and gaming social norms.
+
+**Software used:** MakeCode Arcade
+
+**Project status:** As above, more work would be welcome to polish the resources, proof read them and get them ready for physical printing as cards.
+
+### Battle buggies
+
+A mini robot wars - perfect project based learning jam material. More information available on the Noisy Toys website.
+
+**Tools used:** Crumble, Stepped motors, Sensors
+
+**Project status:** The project has been run successfully several times. Documentation and resources are at 50% of capacity (see this chart).
+
+<!-- Add a chart which outlines what is present in terms of documentation.  -->
+
+### Sketchy Robots
+
+Using a low cost robot base with limited ability and a wonky personality, we use a beginner's Microcontroller (a Crumble) and simple electronics components to bring our robot to life.
+
+We program our robot to use its helpless cuteness to spread positive messages. As a small team you'll get to decide on a message that is helpful for people or the planet.
+
+See our report on a [Social action project at a Todmorden school](https://scavengerlabs.org/post/making_of_family_fixit_campaign/), in which Sketchy Robots played an important part.
+
+![Sketchy Robots](/page/images/image060.jpg)
+
+**Topics explored:** Environmental or social issues, safe and appropriate tool use, electronics
+
+**Tools used:** Crumble, LEDS, Stepped motors, Sensors,
+
+**Project status:** We have internal delivery resources but more work is needed to create resources to make the project easily replicable by others.
+
+### LED puppet theatre
+
+Building LED powered puppets and mini-stage lighting to put on a show. These sessions mix craft skills, art practices, storytelling and some elements of programming LED lights. The process can be open in scope or themed around stories concerning environmental or social issues.
+
+
+We have undertaken [a pilot project at the Makery workshop in Todmorden](https://todmordenmakery.org.uk/2023/11/16/create-a-fantastical-terrible-creature-of-light/)
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/lGjxYHAlehU?si=Vd6MQPBBIefPTQuS" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+**Topics explored:** Environmental or social issues, safe and appropriate tool use, electronics
+
+**Tools used:** Arts and craft materials, glue guns, stories, Microcontroller (Crumble), LEDS, Arcade buttons
+
+**Project status:** We have internal delivery resources but more work is needed to create resources to make the project easily replicable by others.
+
 ## JAMM Labs projects in development
 
 We have undertaken the following as pilot projects in the following areas and are seeking to collaborative with partners to develop them further.
@@ -92,74 +164,3 @@ The process of learning what would be involved in a trade is explored through ha
 **Topics explored:** Varied, but include evaluating future possible professions.
 
 **Project status:** Exploratory stages.
-
-
-## Currently Active JAMM Labs projects
-
-### Game making with text code (JavaScript)
-
-Making retro arcade games is a well explored way of learning how to code. It's engaging, especially for people that like to play games, but just about everyone has some knowledge that will help you.
-
-This project allows you to choose your own [game design features](https://jamm-labs.github.io/ggcp/ggc-examples/) and apply them to your starting platform game to make it your own.
-
-We have extensive resources to support game making via text coding using the most common web coding language JavaScript. This course was used in Mick Chesterman's PhD work.
-
-**Topics explored:** Practical coding experience, design thinking concepts, screen time and gaming social norms.
-
-**Software used:** Phaser, Replit, CodePen, Pixilart
-
-**Project status:** This has a set of innovative resources online promoting a choice based approach to accessing documentation. More work would be welcome to polish the resources, proof read them and get them ready for physical printing as cards.
-
-
-### Game making with block code (MakeCode Arcade)
-
-Making retro games is an interesting way to explore systems thinking. MakeCode Arcade is a block based coding system similar to Scratch but especially for making retro games.
-
-[This course has additions](https://mickfuzz.github.io/makecode-platformer-101/) which let us explore some systems concepts using the games we create.
-
-**Topics explored:** Practical coding experience, systems concepts, screen time and gaming social norms.
-
-**Software used:** MakeCode Arcade
-
-**Project status:** As above, more work would be welcome to polish the resources, proof read them and get them ready for physical printing as cards.
-
-### Battle buggies
-
-A mini robot wars - perfect project based learning jam material. More information available on the Noisy Toys website.
-
-**Tools used:** Crumble, Stepped motors, Sensors
-
-**Project status:** The project has been run successfully several times. Documentation and resources are at 50% of capacity (see this chart).
-
-<!-- Add a chart which outlines what is present in terms of documentation.  -->
-
-### Sketchy Robots
-
-Using a low cost robot base with limited ability and a wonky personality, we use a beginner's Microcontroller (a Crumble) and simple electronics components to bring our robot to life.
-
-We program our robot to use its helpless cuteness to spread positive messages. As a small team you'll get to decide on a message that is helpful for people or the planet.
-
-See our report on a [Social action project at a Todmorden school](https://scavengerlabs.org/post/making_of_family_fixit_campaign/), in which Sketchy Robots played an important part.
-
-![Sketchy Robots](/page/images/image060.jpg)
-
-**Topics explored:** Environmental or social issues, safe and appropriate tool use, electronics
-
-**Tools used:** Crumble, LEDS, Stepped motors, Sensors,
-
-**Project status:** We have internal delivery resources but more work is needed to create resources to make the project easily replicable by others.
-
-### LED puppet theatre
-
-Building LED powered puppets and mini-stage lighting to put on a show. These sessions mix craft skills, art practices, storytelling and some elements of programming LED lights. The process can be open in scope or themed around stories concerning environmental or social issues.
-
-
-We have undertaken [a pilot project at the Makery workshop in Todmorden](https://todmordenmakery.org.uk/2023/11/16/create-a-fantastical-terrible-creature-of-light/)
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/lGjxYHAlehU?si=Vd6MQPBBIefPTQuS" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-**Topics explored:** Environmental or social issues, safe and appropriate tool use, electronics
-
-**Tools used:** Arts and craft materials, glue guns, stories, Microcontroller (Crumble), LEDS, Arcade buttons
-
-**Project status:** We have internal delivery resources but more work is needed to create resources to make the project easily replicable by others.
