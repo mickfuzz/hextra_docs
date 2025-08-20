@@ -61,6 +61,10 @@ Using paper / pencil and then varied software packages to develop digital art an
 
 **Software used:** Krita, Gimp, Kdenlive.
 
+**Topics explored:** Media literacy (especially gender representation and violence in media), drawing techniques, Animation and layer based graphical editing.
+
+**Project status:** Exploratory stages.
+
 <!-- - Junk Marble Run - involving junk and use of additional 3d printed elements. **Tools used:** Blender, 3D printing slicers, Junk. -->
 
 ### Unmaking and Junk Art and Animatronics
@@ -72,6 +76,22 @@ This project takes the process further and allows you to reassemble the parts in
 **Tools used:** Old appliances, specialist screwdrivers, Glue guns, cardboard
 
 **Project status:** This is already an active part of Noisy Toys workshops which was developed in part at the Makery workshop. The process of creating animatronics in particular needs more development and documentation.
+
+### Test-A-Trade
+
+The process of learning what would be involved in a trade is explored through hands on experience. This work is inspired in part by the work with young people at the Makery workshop repairing objects brought in by the public, and in part by Hayley's work at Plumb learning teaching young people plumbing skills.
+
+- Web designer: creating a simple website via a github repository and a JAM stack approach.
+- Graphic Designer: Use of vector and layer based graphic design and working to a brief.
+- Electrician: Fuses, household wiring, circ
+- Electronics Engineer: Arduino based electronics.
+
+
+**Tools used:** Varied
+
+**Topics explored:** Varied, but include evaluating future possible professions.
+
+**Project status:** Exploratory stages.
 
 
 ## Currently Active JAMM Labs projects
@@ -122,8 +142,6 @@ We program our robot to use its helpless cuteness to spread positive messages. A
 See our report on a [Social action project at a Todmorden school](https://scavengerlabs.org/post/making_of_family_fixit_campaign/), in which Sketchy Robots played an important part.
 
 ![Sketchy Robots](/page/images/image060.jpg)
-
-
 
 **Topics explored:** Environmental or social issues, safe and appropriate tool use, electronics
 
