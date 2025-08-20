@@ -21,6 +21,8 @@ Using recycled electronic parts to create modular electronics kits.
 
 **Topics explored:** Sustainability, E-waste, simple electronics, physics of electricity
 
+**Project Status:** While some prototype materials are in place, resources and pedagogy need significant development.
+
 ### Retro News Reporting
 
 Take advantage of older broadcast quality cameras to make short news reports and feed them back to the community a video screenings.
@@ -29,14 +31,19 @@ Take advantage of older broadcast quality cameras to make short news reports and
 
 **Topics explored:** Media literacy, non-linear video editing
 
+**Project Status:** Resources and pedagogy needs updating. A Kdenlive manual is in place but needs updating. While Mick has extensive experience facilitating short video making ([see here](https://peoplesvoicemedia.co.uk)), a new course for young learners would be appropriate.
 
 ### Podcasting and audio reports
 
-Using old equipment from radio stations to record audio podcasts, or portable equipment to record radio out and about in unusual places.
+Using old equipment from radio stations to record audio podcasts, or portable equipment to record radio out and about on the street or at events.
 
-**Tools used:** Audacity, Microphones, Audio mixers.
+Making radio reports allows an exploration of issues of social or environmental significance. Recoding audio only can be less stressful than video recording, which can  put both interviewers and interviewees more at ease.
 
 **Topics explored:** Media literacy, non-linear audio editing, sound recording
+
+**Tools used:** Audacity audio editing software, microphones, audio mixers, portable digital audio recorders.
+
+**Project Status:** Resources and pedagogy needs updating. While Mick has good background knowledge from previous experience with adult learners, and access to existing documentation, both need updating.  
 
 
 ### Screen printing and logo design
@@ -44,6 +51,9 @@ Using old equipment from radio stations to record audio podcasts, or portable eq
 Screen printing is fantastic accessible and messy technology. Using Inkscape we design our print logos which is a great way to learn about vector graphic editing.
 
 **Tools used:** Inkscape, Screen printing kit.
+
+**Project Status:** Resources and pedagogy need significant development.   
+
 
 ### Animation & Digital Art
 
@@ -74,6 +84,8 @@ This project allows you to choose your own [game design features](https://jamm-l
 
 We have extensive resources to support game making via text coding using the most common web coding language JavaScript. This course was used in Mick Chesterman's PhD work.
 
+**Topics explored:** Practical coding experience, design thinking concepts, screen time and gaming social norms.
+
 **Software used:** Phaser, Replit, CodePen, Pixilart
 
 **Project status:** This has a set of innovative resources online promoting a choice based approach to accessing documentation. More work would be welcome to polish the resources, proof read them and get them ready for physical printing as cards.
@@ -84,6 +96,8 @@ We have extensive resources to support game making via text coding using the mos
 Making retro games is an interesting way to explore systems thinking. MakeCode Arcade is a block based coding system similar to Scratch but especially for making retro games.
 
 [This course has additions](https://mickfuzz.github.io/makecode-platformer-101/) which let us explore some systems concepts using the games we create.
+
+**Topics explored:** Practical coding experience, systems concepts, screen time and gaming social norms.
 
 **Software used:** MakeCode Arcade
 
@@ -107,6 +121,12 @@ We program our robot to use its helpless cuteness to spread positive messages. A
 
 See our report on a [Social action project at a Todmorden school](https://scavengerlabs.org/post/making_of_family_fixit_campaign/), in which Sketchy Robots played an important part.
 
+![Sketchy Robots](/page/images/image060.jpg)
+
+
+
+**Topics explored:** Environmental or social issues, safe and appropriate tool use, electronics
+
 **Tools used:** Crumble, LEDS, Stepped motors, Sensors,
 
 **Project status:** We have internal delivery resources but more work is needed to create resources to make the project easily replicable by others.
@@ -120,8 +140,8 @@ We have undertaken [a pilot project at the Makery workshop in Todmorden](https:/
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/lGjxYHAlehU?si=Vd6MQPBBIefPTQuS" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
+**Topics explored:** Environmental or social issues, safe and appropriate tool use, electronics
+
 **Tools used:** Arts and craft materials, glue guns, stories, Microcontroller (Crumble), LEDS, Arcade buttons
 
 **Project status:** We have internal delivery resources but more work is needed to create resources to make the project easily replicable by others.
-
-**Topics explored:** Environmental or social issues, safe and appropriate tool use, electronics
