@@ -107,19 +107,15 @@ homeTitle = "Scavenger Labs" # Set a different text for the header on the home p
         identifier = "projects"
         name = "Projects"
         weight = 3
-    [[menu.main]]
-        parent = "projects"
-        name = "Making Change #iwill"
-        url = "post/making_of_family_fixit_campaign"
-        weight = 1
-    [[menu.main]]
-        parent = "projects"
-        name = "Repair Cafe"
-        url = "tags/repair-cafe"
-        weight = 1
+
+    # [[menu.main]]
+    #     parent = "projects"
+    #     name = "Repair Cafe"
+    #     url = "tags/repair-cafe"
+    #     weight = 1
     [[menu.main]]
             parent = "projects"
-            name = "Tod Makery"
+            name = "JAMM Labs @ Tod Makery"
             url = "tags/makery"
             weight = 1
 
@@ -128,39 +124,68 @@ homeTitle = "Scavenger Labs" # Set a different text for the header on the home p
         name = "Unmaking"
         url = "unmaking"
         weight = 1
-    [[menu.main]]
-        parent = "projects"
-        name = "Waste Awareness"
-        url = "tags/waste"
-        weight = 1
+    # [[menu.main]]
+    #     parent = "projects"
+    #     name = "Waste Awareness"
+    #     url = "tags/waste"
+    #     weight = 1
 
     [[menu.main]]
           parent = "projects"
-          name = "JAMM Labs"
-          url = "page/jamm-labs"
+          name = "Active Projects"
+          url = "page/projects/#active"
+          weight = 1
+    [[menu.main]]
+          parent = "projects"
+          name = "Projects in Development"
+          url = "page/projects/#dev"
           weight = 1
 
-[[menu.main]]
-        identifier = "workshops"
-        name = "Workshops"
-        weight = 3
-        url = "page/workshops"
 
-  [[menu.main]]
-        parent = "workshops"
-        name = "Summary of Workshops"
-        url = "page/workshops"
+    [[menu.main]]
+                parent = "projects"
+                name = "JAMM Labs"
+                url = "page/jamm-labs"
+                weight = 1
+
+    [[menu.main]]
+        parent = "projects"
+        name = "Making Change #iwill (archived)"
+        url = "post/making_of_family_fixit_campaign"
         weight = 1
-  [[menu.main]]
-          parent = "workshops"
-          name = "Home Education Sessions"
-          url = "tags/home-ed"
-          weight = 2
+
+# [[menu.main]]
+#         identifier = "workshops"
+#         name = "Workshops"
+#         weight = 3
+#         url = "page/workshops"
+#
+#   [[menu.main]]
+#         parent = "workshops"
+#         name = "Summary of Workshops"
+#         url = "page/workshops"
+#         weight = 1
+#   [[menu.main]]
+#           parent = "workshops"
+#           name = "Home Education Sessions"
+#           url = "tags/home-ed"
+#           weight = 2
+
+# [[menu.main]]
+#             name = "Links"
+#             url = "links"
+#             weight = 4
 
 [[menu.main]]
-            name = "Links"
-            url = "links"
-            weight = 4
+    name = "Tags"
+    url = "tags"
+    weight = 5
+
+[[menu.main]]
+    parent = "themes"
+    name = "Waste Awareness"
+    url = "tags/waste"
+    weight = 1
 
 [[menu.main]]
     name = "Tags"

@@ -9,7 +9,7 @@ comments: false
 _Draft text: not for distribution._ See also:
 
 -  [Draft project plan](https://scavengerlabs.org/page/jamm-labs_plan/)
--  [Projects Page]( {{<ref "page/jamm_project_status" >}})
+-  [Projects Page](/page/projects" >}})
 
 ![Chicken](/page/images/square_chicken.png)
 
@@ -53,7 +53,7 @@ The following have been undertaken as 4-6 week projects. They are ready for deli
 - **Sketchy Robots:** Create a wonky robot with and bring it to life to distribute a positive message if your choice.
 - **Unmaking and Junk Making:** Take apart household and media devices to find out how they tick. Use the parts to create junk robots and jewellery and then bring them to life.
 
-Find out more on our [Current projects section]( {{<ref "page/jamm_project_status" >}})
+Find out more on our [Current projects section](/page/projects)
 
 <!-- - Noisy Toys Scavenger boxes workshop.   [Link to online information about workshop][3740e8ed]
 
@@ -65,7 +65,7 @@ We have undertaken the following as pilot projects in the following areas and ar
 
 Diverse projects in the areas of media and animation creation, electronics and art, practical skills.  
 
-Find out more on our [Projects in development section]( {{<ref "page/jamm_project_status" >}}).  
+Find out more on our [Projects in development section](/page/projects/#dev).  
 
 ### Jam Labs Process
 
