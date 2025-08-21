@@ -48,11 +48,10 @@ Our principles are inherited in part from our parent project Scavenger Labs. We 
 The following have been undertaken as 4-6 week projects. They are ready for delivery but supporting documentation is is varying states.
 
 - **Game making:** Make a retro arcade game with text coding or a block coding approach.
-- **Unmaking and Junk Making:** Take apart household and media devices to find out how they tick. Use the parts to create junk robots and jewellery and then bring them to life.
--  **LED puppet theatre:** building LED powered puppets and mini-stage lighting to put on a show. We have undertaken a pilot project at the Makery()
+-  **LED puppet theatre:** building LED powered puppets and mini-stage lighting to put on a show.
 - **Battle buggies:** A mini robot-wars electronics project.  
 - **Sketchy Robots:** Create a wonky robot with and bring it to life to distribute a positive message if your choice.
-
+- **Unmaking and Junk Making:** Take apart household and media devices to find out how they tick. Use the parts to create junk robots and jewellery and then bring them to life.
 
 Find out more on our [Current projects section]( {{<ref "page/jamm_project_status" >}})
 
