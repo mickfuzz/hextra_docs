@@ -152,7 +152,7 @@ homeTitle = "Scavenger Labs" # Set a different text for the header on the home p
         parent = "projects"
         name = "Making Change #iwill (archived)"
         url = "post/making_of_family_fixit_campaign"
-        weight = 2
+        weight = 2  
 
 # [[menu.main]]
 #         identifier = "workshops"
