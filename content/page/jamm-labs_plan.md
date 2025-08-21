@@ -17,14 +17,19 @@ Jam Lab builds on the exploratory work of *Noisy Toys* and *The Makery*, and foc
 **JAMM Labs** is a sub-project of the  *Scavenger Labs* company. Led by **Mick Chesterman** (Manchester Met School of Education) and **Steve Summers** (Noisy Toys), the initiative follows a flexible financial and branding structure that enables partnership work and adaptability.
 
 
-## Jamm-Labs Strands / Products
+## JAMM-Labs Strands / Products
 
-- **Research Partnerships** – Academic and exploratory collaborations
-- **Workshops and Courses** for families and young people.  
-- **Resource Creation** – OER under open licences
-- **Home Ed Networking** – Online and in-person events
-- **Outreach Events** – Installations and interactive stalls
+- **Workshops and Courses:** Focussed on families and young people - specialising in areas of  playful project-based learning, home education, and neurodiversity.   
+- **Open Educational Resource Creation:** Accessing funding to produce OER and distribute them via our networks.
+- **Research Partnerships:** Exploratory research collaborations involving education and resource creation with academic, local government and other institutional partners.  
+- **Home Ed Networking:** Online and in-person events to help home educators access our resources and disseminate our inclusive education processes.
+- **Outreach Events:** Installations and interactive stalls to promote the JAMM Labs ethos and activities.
 
+There are already activities within existing Scavenger Labs project where there is overlap with those listed above.
+
+- **Noisy Toys:** Workshop / installations  in schools and museums with performance elements.
+- **FLOSS Manuals:** OER production, and partnership resource creation.
+- **Makery Workshop:** Place based, skill sharing and inclusive focus.
 
 
 ## Products
@@ -36,7 +41,7 @@ Jam Lab builds on the exploratory work of *Noisy Toys* and *The Makery*, and foc
 
 Participants are invited to 1) as a taster session which can progress  to a 2)
 
-Our current areas of activity are shown on our project page. 
+Our current areas of activity are shown on our project page.
 
 ### On-site Lab delivery & facilitator training
 
@@ -44,14 +49,14 @@ We come to you and delivery workshops to your participants at train your staff t
 
 **Typical Product:** Price needed.
 
-- 6-week project-based courses (1 session/week)
+- 6-week project-based courses (One 2 or 3 hour session per week)
 - Educator support:
   - 1-day intensive training
-  - Peer mentoring networks
+  - Access to peer mentoring network
   - Ongoing support
   - Optional kits for delivery
 
----
+
 
 ### OER Packages (Partnered or Funded)
 
@@ -118,15 +123,16 @@ Direct payment from families for workshops and events. We will aim to keep works
 - Team building creative exercise (especially for researchers and educators)
 
 
-### Main Participants
+**Institutional Partners**
 
-- Home-educating families and alternative education networks
-- Research collaborators: universities, local authorities, foundations
-- GLAM institutions (Galleries, Libraries, Archives, Museums)
+We provide consultation and hands-on support for institutional partners.
 
-### Partners
+- Universities needing support in areas of learning design, facilitation, documentation of projects.
+-- GLAM institutions (Galleries, Libraries, Archives, Museums)
+- Local government (council education and outreach projects, town councils) needing support in project delivery.
+- NGOs and educational enterprises.  
 
-- Freelance creatives and educators
+
 
 ### Core Themes
 
@@ -134,7 +140,7 @@ Direct payment from families for workshops and events. We will aim to keep works
 - STEAM (STEM + Arts)
 - Music, media, and storytelling
 - Playfulness and open-ended exploration
-- Whole-family participation
+- Family and intergenerational participation
 
 
 ## Marketing and Identity

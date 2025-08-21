@@ -22,7 +22,7 @@ _Draft text: not for distribution._ See also:
 
 - JAMM Labs are also physical centres (currently in Todmorden and Hebden Bridge) where activities happen and volunteers can come and contribute there time and skills. Come visit us.
 
-- Jamming is an educational process is based on Project Based Learning and follows principles of UDL universal design for learning. Have a look at our free resources or invite us to collaborate to create more.
+- JAMMing is an inclusive educational process is based on Project Based Learning and follows principles of UDL universal design for learning. Have a look at our free resources or invite us to collaborate to create more.
 
 ## Ethos and principles
 
