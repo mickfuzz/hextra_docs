@@ -182,16 +182,20 @@ homeTitle = "Scavenger Labs" # Set a different text for the header on the home p
     weight = 5
 
 [[menu.main]]
+    identifier = "services"
     name = "Services"
-    url = "services"
     weight = 6
-
 
     [[menu.main]]
         parent = "services"
         name = "Research Partnership"
         url = "page/research_partnerships/"
         weight = 1
+    [[menu.main]]
+        parent = "services"
+        name = "Resource Production"
+        url = "page/oer_production/"
+        weight = 2
 
 [[menu.main]]
     parent = "themes"
