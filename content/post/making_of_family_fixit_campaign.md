@@ -2,7 +2,7 @@
 title: Making the Family Fixit Campaign
 subtitle: A campaign by Ferney Lee schoolchildren to encourage fixing to reduce textile and electronic waste
 date: 2021-08-10
-tags: ["scavengerlabs", "iwill", "campaign", "ewaste", "textiles", "makery"  ]
+tags: ["scavengerlabs", "iwill", "campaign", "ewaste", "textiles", "makery", family, waste  ]
 bigimg: [{src: "/post/images/week2/image013.jpg", desc: "Ferney Lee campaign"},{src: "/post/images/week2/image020.jpg", desc: "Ferney Lee campaign"},{src: "/post/images/week2/image044.jpg", desc: "Ferney Lee campaign"},{src: "/post/images/week3/image044.jpg", desc: "Ferney Lee campaign"}]
 thumbnail-img: /post/images/campaign/campaign_slide_5.jpg
 draft: false
@@ -279,4 +279,4 @@ The session were an interesting mix of informal and guided learning.
 
 ## Summary of future work
 
-The Family Fixit Club is being run as a volunteer project by parents of Ferney Lee school. It is being held on Wednesday after school sessions.  This is a fantastic legacy for this Social Action Campaign. 
+The Family Fixit Club is being run as a volunteer project by parents of Ferney Lee school. It is being held on Wednesday after school sessions.  This is a fantastic legacy for this Social Action Campaign.

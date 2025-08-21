@@ -2,7 +2,7 @@
 title: The Science Lab & Game Making
 subtitle: Workshops for Home Educators - Exploring science practically and making games together
 date: 2021-08-13
-tags: ["scavengerlabs", "science", "home-ed", "jodie", "course", "homeedsci", makery  ]
+tags: ["scavengerlabs", "science", "home-ed", "jodie", "course", "homeedsci", makery, family, waste  ]
 bigimg: [{src: "/post/images/workshop_promo/game_making_2.jpg", desc: "Game Making Workshop"}]
 draft: false
 
