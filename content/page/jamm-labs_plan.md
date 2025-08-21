@@ -56,7 +56,14 @@ We come to you and delivery workshops to your participants at train your staff t
   - Ongoing support
   - Optional kits for delivery
 
+### Bespoke support for partners undertaking partnership research, education and outreach projects
 
+We can help partners needing support in areas of learning design, facilitation, documentation of projects.
+
+#### Recent partnership projects
+
+**Northern Broadsides:** Campaign support, and installation at end events.  
+**Manchester Metropolitan University:** Creation of OER as part of RISE programme for systems thinking and physical computing. Also outreach activities for RISE recruitment.
 
 ### OER Packages (Partnered or Funded)
 
@@ -84,6 +91,46 @@ We can create project-based learning kits as Open Educational Resources created 
 - **Retro Podcasting** – Portable audio recording in unusual locations
 - **Screen Printing & Logo Design** – Using Inkscape + physical print workshops -->
 
+---
+
+### Core Themes
+
+- Informal education and inclusion
+- STEAM (STEM + Arts)
+- Music, media, and storytelling
+- Playfulness and open-ended exploration
+- Family and intergenerational participation
+
+
+
+## Audiences and Themes
+
+### Jam Labs audience
+
+**Young people and Families**
+
+- Young people and families getting experience for young people outside of schools. e.g coding clubs
+- Home educating families and networks  
+- Young people in other forms of alternative provision of education
+- Young people at Galleries, Libraries and Museums
+
+
+**Institutional Partners**
+
+We provide consultation and hands-on support for institutional partners.
+
+- Universities undertaking research or outreach activities.
+-- GLAM institutions (Galleries, Libraries, Archives, Museums)
+- Local government (council education and outreach projects, town councils) needing support in project delivery.
+- NGOs and educational enterprises.  
+
+**Adults in our local community**
+
+- Volunteers wanting to help our mission to provide education for young people
+- Adults wishing to develop technical skills in an accessible and creative way
+- Team building creative exercise (especially for researchers and educators)
+
+
 
 ## Funding Strategy
 
@@ -99,48 +146,6 @@ We can create project-based learning kits as Open Educational Resources created 
 ### Direct Payment
 
 Direct payment from families for workshops and events. We will aim to keep workshops affordable and ideally subsidise this aspect of our work through some of other funding strategies.
-
-
----
-
-## Audiences and Themes
-
-### Jam Labs audience
-
-
-**Young people and Families**
-
-- Young people at Galleries, Libraries and Museums
-- Young people and families getting experience for young people outside of schools. e.g coding clubs
-- Home educating families and networks  
-- Young people in other forms of alternative provision of education
-
-
-**Adults**
-
-- Volunteers wanting to help our mission to provide education for young people
-- Adults wishing to develop technical skills in an accessible and creative way
-- Team building creative exercise (especially for researchers and educators)
-
-
-**Institutional Partners**
-
-We provide consultation and hands-on support for institutional partners.
-
-- Universities needing support in areas of learning design, facilitation, documentation of projects.
--- GLAM institutions (Galleries, Libraries, Archives, Museums)
-- Local government (council education and outreach projects, town councils) needing support in project delivery.
-- NGOs and educational enterprises.  
-
-
-
-### Core Themes
-
-- Informal education and inclusion
-- STEAM (STEM + Arts)
-- Music, media, and storytelling
-- Playfulness and open-ended exploration
-- Family and intergenerational participation
 
 
 ## Marketing and Identity
