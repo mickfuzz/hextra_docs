@@ -82,10 +82,10 @@ homeTitle = "Scavenger Labs" # Set a different text for the header on the home p
 #    weight = 1
 
 
-[[menu.main]]
-    identifier = "events"
-    name = "Events"
-    weight = 1
+# [[menu.main]]
+#     identifier = "events"
+#     name = "Events"
+#     weight = 1
 
     # [[menu.main]]
     # parent = "events"
