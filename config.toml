@@ -87,21 +87,21 @@ homeTitle = "Scavenger Labs" # Set a different text for the header on the home p
     name = "Events"
     weight = 1
 
-    [[menu.main]]
-    parent = "events"
-    name = "50 Million Tons"
-    url = "post/50_million_tonnes_stage_show"
-    weight = 1
-    [[menu.main]]
-    parent = "events"
-    name = "All Events"
-    url = "tags/events"
-    weight = 1
-[[menu.main]]
-            identifier = "people"
-            name = "People"
-            weight = 2
-            url = "page/people/"
+    # [[menu.main]]
+    # parent = "events"
+    # name = "50 Million Tons"
+    # url = "post/50_million_tonnes_stage_show"
+    # weight = 1
+    # [[menu.main]]
+    # parent = "events"
+    # name = "All Events"
+    # url = "tags/events"
+    # weight = 1
+# [[menu.main]]
+#             identifier = "people"
+#             name = "People"
+#             weight = 2
+#             url = "page/people/"
 
 [[menu.main]]
         identifier = "projects"

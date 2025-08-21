@@ -6,7 +6,7 @@ comments: false
 
 ## Scavenger Activities
 
-Our most recent project is called [JAMM Labs](jamm-labs), it's a new venture to develop, document and disseminate our work. 
+Our most recent project is called [JAMM Labs](/page/jamm-labs), it's a new venture to develop, document and disseminate our work. 
 
 Some of our past projects include the setting up of [Todmorden Makery](http://todmordenmakery.org.uk) and the [#iwill social action project](post/making_of_family_fixit_campaign.md).
 
