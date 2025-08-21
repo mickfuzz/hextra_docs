@@ -212,13 +212,13 @@ homeTitle = "Scavenger Labs" # Set a different text for the header on the home p
     parent = "themes"
     name = "Media Literacy"
     url = "tags/media_literacy"
-    weight = 1
+    weight = 2
 
 [[menu.main]]
     parent = "themes"
     name = "Family Learning"
     url = "tags/family"
-    weight = 1
+    weight = 3
 
 [[menu.main]]
     parent = "themes"
@@ -227,6 +227,6 @@ homeTitle = "Scavenger Labs" # Set a different text for the header on the home p
     weight = 5
 
 [[menu.main]]
-        name = "About Us"
+        name = "About Us / Contact"
         url = "page/about/"
-        weight = 8
+        weight = 1
