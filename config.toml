@@ -192,10 +192,10 @@ homeTitle = "Scavenger Labs" # Set a different text for the header on the home p
 #             url = "links"
 #             weight = 4
 
-[[menu.main]]
-    name = "Tags"
-    url = "tags"
-    weight = 5
+# [[menu.main]]
+#     name = "Tags"
+#     url = "tags"
+#     weight = 5
 
 [[menu.main]]
     identifier = "services"
@@ -205,13 +205,24 @@ homeTitle = "Scavenger Labs" # Set a different text for the header on the home p
     [[menu.main]]
         parent = "services"
         name = "Research Partnership"
-        url = "page/research_partnerships/"
+        url = "page/services/#research_partnerships"
         weight = 1
     [[menu.main]]
         parent = "services"
         name = "Resource Production"
-        url = "page/oer_production/"
+        url = "page/services/#oer_production"
         weight = 2
+    [[menu.main]]
+        parent = "services"
+        name = "Outreach"
+        url = "page/services/#outreach"
+        weight = 2
+    [[menu.main]]
+        parent = "services"
+        name = "Faciliation"
+        url = "page/services/#facilitation"
+        weight = 2
+
 
 [[menu.main]]
     identifier = "themes"

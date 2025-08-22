@@ -4,7 +4,7 @@ subtitle: A summary of most active Scavenger Labs projects
 comments: false
 ---
 
-## Scavenger Ventures
+The following ventures exist under the umbrella company of Scavenger Labs C.I.C. They share a common ethos of a community-driven, ethical and sustainable approach to education and technology.  
 
 
 ## JAMM Labs
@@ -21,7 +21,7 @@ Noisy Toys provide interactive installations, educational activities and stage s
 
 ## Todmorden Makery{#makery}
 
-Todmorden Makery is a community workshop focused on repair and creative making activities, with areas dedicated to textiles, electronics repairs, wood working, a tool library and bike repair. The founding focus of the project was on skill sharing and a community response to issues of waste through repair and informal education.  
+[Todmorden Makery](http://todmordenmakery.org.uk) is a community workshop focused on repair and creative making activities, with areas dedicated to textiles, electronics repairs, wood working, a tool library and bike repair. The founding focus of the project was on skill sharing and a community response to issues of waste through repair and informal education.  
 
 The Makery was founded my Scavenger Labs director Mick Chesterman and Scavenger Labs was the financial vehicle for funding applications.  
 
@@ -34,4 +34,4 @@ The setting up of [Todmorden Makery](http://todmordenmakery.org.uk) stemmed from
 
 The FLOSS Manuals venture provides a [home to many manuals of free and open source software (FLOSS)](https://flossmanuals.net). These manuals have been created collectively via a large online community, and via collaborative writing events called Booksprints.  
 
-While the project is much less active than it has been, the existing manuals continue to be a valuable resources for educators using FLOSS software and collaborative processes especially in the area of low cost digital production. 
+While the project is much less active than it has been, the existing manuals continue to be a valuable resources for educators using FLOSS software and collaborative processes especially in the area of low cost digital production.
