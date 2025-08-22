@@ -267,3 +267,9 @@ homeTitle = "Scavenger Labs" # Set a different text for the header on the home p
     name = "Waste Awareness"
     url = "tags/waste"
     weight = 5
+
+[[menu.main]]
+    parent = "themes"
+    name = "Neurodiversity & Inclusion"
+    url = "tags/inclusion"
+    weight = 5

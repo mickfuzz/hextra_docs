@@ -6,7 +6,11 @@ comments: false
 
 ## Scavenger Activities
 
-Our most recent project is called [JAMM Labs](/page/jamm-labs), it's a new venture to develop, document and disseminate our work. 
+Scavenger Labs is a Community Interest Company working in the area of technology and education. It is the parent company for several ventures. As a company we now have a greater focus on documenting and disseminating our work to informal, community and home educators. We are seeking partnerships, and to provide services to other organisations to help achieve these goals.
+
+Our most recent venture is called [JAMM Labs](/page/jamm-labs), it's a new venture to develop, document and disseminate our work. At JAMM Labs we develop educational materials for innovative and inclusive project based learning in the areas of science, coding and media production. Our ethos is driven by dedication to the themes of wellbeing, agency and sustainability.
+
+[Noisy Toys](http://noisytoys.org) provides interactive installations, educational activities and stage shows for schools and events all over the country.
 
 Some of our past projects include the setting up of [Todmorden Makery](http://todmordenmakery.org.uk) and the [#iwill social action project](post/making_of_family_fixit_campaign.md).
 
@@ -15,9 +19,7 @@ Some of our past projects include the setting up of [Todmorden Makery](http://to
 We are based in Todmorden and Hebden Bridge with a public workshop and education space in Tod College called [Todmorden Makery](http://todmordenmakery.org.uk) and a making workshop in the Big Tin Shed in Hebden Bridge.
 ![Workshops](/post/images/fixit_web2/IMG_1669.JPG)
 
-The directors of Scavenger Labs are Stephen Summers and Mick Chesterman but we work with a quite a few local partners on projects and to deliver specialist workshops. See [our  Scavenger Labs people page here ](/page/people).
-
-Steve Summers,  and Mick Chesterman are our Home Ed team based in the Makery workshops in Todmorden College.
+The directors of Scavenger Labs are Stephen Summers and Mick Chesterman. We also work with a wide range of partners on projects and to deliver specialist workshops.
 
 ### Stephen Summers
 
@@ -25,8 +27,6 @@ Steve Summers,  and Mick Chesterman are our Home Ed team based in the Makery wor
 ![photo of steve](/page/images/steve_1.jpg)  
 
 Stephen Summers is a qualified teacher with over fifteen years’ experience as a workshop leader and science communicator. In 2007 he started Noisy Toys as an educational service to combine aspects of science with music and creativity; learning through ‘hands-on’ activities.  [http://noisytoys.org](http://noisytoys.org)
-
-Noisy Toys has now been swallowed up by Scavenger Labs, but continues to provide interactive installations, educational activities and stage shows for schools and events all over the country.
 
 Steve is a musician, artist and performer who specialises in upcycled instruments. He has tested thousands of noses all over the country, butchered hundreds of computers and spawned many strange new instruments.
 
@@ -44,20 +44,17 @@ My current passion is teaching various kinds of digital and physical making in i
 
 My background in teaching is broad, involving over 25 years of community based education in languages, community development, media and technology. Since the very early days of the Web, I have been an advocate of using technology to help the aims of community and campaign groups. After doing a Computing MSc and PGCE, I currently work part time at Manchester Met as a tutor in the school of Childhood, Youth and Education Studies.
 
-## Ferney Lee Project
-
-The #iwill campaign team included -  Mick Chesterman, Govi Asano, Katrina Heath and Steve Summers.
-{{< gallery caption-effect="fade" >}}
-  {{< figure thumb="" link="/post/images/week2/image074.jpg" caption="Mick Chesterman" alt="Mick Chesterman">}}
-  {{< figure thumb="" link="/post/images/week3/image028.jpg" caption="Govi Asano" >}}
-  {{< figure thumb="" link="/post/images/week4_5/image031.jpg" caption="Katrina Heath" alt="This is Katrina Heath" >}}
-  {{< figure thumb="" link="/post/images/week2/image020.jpg" caption="Steve Summers" alt="This is Steve Summers" >}}
-{{< /gallery >}}
-
-
 
 
 ## Our Ethos
+
+Our works is driven by broad concerns of what's happening in the world. We can't fix everything but our work aims to address some key related themes.
+
+- Wellbeing: As a baseline, let's try to work together to be happy and healthy despite some of the challenges to mental and physical health we may face.  
+- Media and agency: This work relates to media literacy and beyond that a process of building agency within a community of creators.
+- Family Learning: While we work with all ages, we are especially interested in working together with families.
+- Waste reduction: as a subset of sustainability, we have found this as a great way to bring people together.
+- Neurodiversity & Inclusion: For all of the areas above our educational approach which prioritises learner agency and inclusion suits varied needs related to neurodiversiy.  
 
 ### Inclusive education, Project based learning and Universal Design for Learning
 
