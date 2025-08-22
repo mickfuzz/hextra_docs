@@ -1,10 +1,10 @@
 ---
-title: Jam Labs
-subtitle: A working document on Jam Labs
+title: JAMM Labs
+subtitle: A working document on JAMM Labs
 comments: false
 ---
 
-# Jam Labs Mission Statement
+# JAMM Labs Mission Statement
 
 _Draft text: not for distribution._ See also:
 
@@ -15,7 +15,6 @@ _Draft text: not for distribution._ See also:
 
 
 ![JAMM logo 2](/page/images/logos/jamm_logo_2.jpg)
-
 
 
 ## JAMM Labs Overview  
