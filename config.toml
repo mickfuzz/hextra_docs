@@ -104,6 +104,30 @@ homeTitle = "Scavenger Labs" # Set a different text for the header on the home p
 #             url = "page/people/"
 
 [[menu.main]]
+            identifier = "ventures"
+            name = "Our Ventures"
+            weight = 2
+            url = "page/ventures/"
+
+    [[menu.main]]
+            parent = "ventures"
+            name = "Noisy Toys"
+            url = "page/ventures/#noisytoys"
+            weight = 1
+
+    [[menu.main]]
+            parent = "ventures"
+            name = "Todmorden Makery"
+            url = "page/ventures/#makery"
+            weight = 2
+
+    [[menu.main]]
+            parent = "ventures"
+            name = "JAMM Labs"
+            url = "page/jamm-labs"
+            weight = 1
+
+[[menu.main]]
         identifier = "projects"
         name = "Projects"
         weight = 3
@@ -113,11 +137,7 @@ homeTitle = "Scavenger Labs" # Set a different text for the header on the home p
     #     name = "Repair Cafe"
     #     url = "tags/repair-cafe"
     #     weight = 1
-    [[menu.main]]
-            parent = "projects"
-            name = "JAMM Labs @ Tod Makery"
-            url = "tags/makery"
-            weight = 1
+
 
     [[menu.main]]
         parent = "projects"
@@ -142,11 +162,7 @@ homeTitle = "Scavenger Labs" # Set a different text for the header on the home p
           weight = 1
 
 
-    [[menu.main]]
-                parent = "projects"
-                name = "JAMM Labs"
-                url = "page/jamm-labs"
-                weight = 1
+
 
     [[menu.main]]
         parent = "projects"
