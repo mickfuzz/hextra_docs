@@ -6,7 +6,8 @@ comments: false
 
 We are keen to work on partnership projects that align with our focus on community-driven, ethical and sustainable approaches to education and technology.  
 
-## Research Partnerships{#research_partnerships}
+<a id="research_partnerships" class="anchor"></a>
+## Research Partnerships
 
 We collaborate flexibly with academic institutions and other partners through community-focused, ethical and sustainable approaches to education and technology. Our work in this area includes:
 
@@ -21,7 +22,8 @@ We collaborate flexibly with academic institutions and other partners through co
 
 **Lead:** Mick Chesterman
 
-## Facilitation and training{#facilitation}
+<a id="facilitation" class="anchor"></a>
+## Facilitation and training
 
 Our experience in diverse forms of education and community based projects has involved exploring and integrating varied forms of facilitation and training techniques.
 
@@ -33,7 +35,8 @@ Regarding facilitation more broadly, while not part of our core offer we can lea
 
 **Lead:** Steve Summers
 
-## Outreach{#outreach}
+<a id="outreach" class="anchor"></a>
+## Outreach
 
 One of our key strengths is connecting with audiences of varied backgrounds and within diverse settings.
 
@@ -47,7 +50,7 @@ We also provide consultancy on designing collaborative outreach strategies for c
 **Lead:** Steve Summers
 
 
-
+<a id="oer_production" class="anchor"></a>
 ## Resource Production{#oer_production}  
 
 The [FLOSS Manuals](https://flossmanuals.net) documentation project has given us a solid basis for creating open educational resources in a diversity of formats and for varied audiences. One of the key challenges of supporting documentation we face is supporting a learner-led process within often linear formats. Web-based documentation and careful planning is often effective in resolving this tension.
