@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">JAMM LABS logo</title>
+  <desc id="desc">Text-based logo reading JAMM LABS with tagline Explore • Create • Connect in a warm earthy palette.</desc>
+  <defs>
+    <style>
+      .title { font-family: "Poppins", "Inter", "Helvetica Neue", Arial, sans-serif; font-weight: 800; fill: #3b2f25; }
+      .tagline { font-family: "Inter", "Helvetica Neue", Arial, sans-serif; font-weight: 600; letter-spacing: 4px; fill: #3b2f25; }
+    </style>
+  </defs>
+
+  <!-- Organic rounded border -->
+  <rect x="40" y="40" width="720" height="520" rx="60" ry="60"
+        fill="none" stroke="#9b6b3d" stroke-width="14"/>
+
+  <g text-anchor="middle">
+    <text class="title" x="400.0" y="260" font-size="120">JAMM</text>
+    <text class="title" x="400.0" y="360" font-size="120">LABS</text>
+    <text class="tagline" x="400.0" y="460" font-size="36">EXPLORE • CREATE • CONNECT</text>
+  </g>
+</svg>

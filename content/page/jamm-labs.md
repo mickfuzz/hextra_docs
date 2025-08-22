@@ -1,4 +1,4 @@
----
+jpg---
 title: Jam Labs
 subtitle: A working document on Jam Labs
 comments: false
@@ -14,7 +14,7 @@ _Draft text: not for distribution._ See also:
 ![Chicken](/page/images/square_chicken.png)
 
 
-![JAMM logo 2](/page/images/logos/jamm_logo_2.png)
+![JAMM logo 2](/page/images/logos/jamm_logo_2.jpg)
 
 
 
@@ -30,7 +30,7 @@ _Draft text: not for distribution._ See also:
 
 ## Ethos and principles
 
-![JAMM logo 1](/page/images/logos/jamm_logo_1.png)
+![JAMM logo 1](/page/images/logos/jamm_logo_1.jpg)
 
 The ethos of the JAMM Labs can be summed up as following:
 
@@ -51,7 +51,7 @@ Our principles are inherited in part from our parent project Scavenger Labs. We 
 
 ### Existing JAMM Labs projects
 
-![JAMM logo 3](/page/images/logos/jamm_logo_3.png)
+![JAMM logo 3](/page/images/logos/jamm_logo_3.jpg)
 
 The following have been undertaken as 4-6 week projects. They are ready for delivery but supporting documentation is is varying states.
 
@@ -88,7 +88,7 @@ The process is based on Project Based Learning with particular supports around t
 
 ### Jam Labs Delivery / Business model
 
-![JAMM logo text](/page/images/logos/jamm_logo_text.png)
+![JAMM logo text](/page/images/logos/jamm_logo_text.jpg)
 
 
 We are investigating different models to try to make our work sustainable and replicable. Our goal is to create inclusive and attractive educational kits and courses that are used widely.
