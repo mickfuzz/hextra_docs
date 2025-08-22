@@ -14,7 +14,7 @@ _Draft text: not for distribution._ See also:
 ![Chicken](/page/images/square_chicken.png)
 
 
-![JAMM logo 2](/images/logos/jamm_logo_2.png)
+![JAMM logo 2](/page/images/logos/jamm_logo_2.png)
 
 
 
@@ -30,7 +30,7 @@ _Draft text: not for distribution._ See also:
 
 ## Ethos and principles
 
-![JAMM logo 1](/images/logos/jamm_logo_1.png)
+![JAMM logo 1](/page/images/logos/jamm_logo_1.png)
 
 The ethos of the JAMM Labs can be summed up as following:
 
@@ -51,7 +51,7 @@ Our principles are inherited in part from our parent project Scavenger Labs. We 
 
 ### Existing JAMM Labs projects
 
-![JAMM logo 3](/images/logos/jamm_logo_3.png)
+![JAMM logo 3](/page/images/logos/jamm_logo_3.png)
 
 The following have been undertaken as 4-6 week projects. They are ready for delivery but supporting documentation is is varying states.
 
