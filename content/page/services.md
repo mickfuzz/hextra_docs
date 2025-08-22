@@ -19,19 +19,43 @@ We collaborate flexibly with academic institutions and other partners through co
   - Northern Broadsides – campaign support and installations for end-of-project events.
   - Manchester Metropolitan University (RISE programme) – co-created OER on systems thinking and physical computing and supported outreach activities.
 
+**Lead:** Mick Chesterman
+
+## Facilitation and training{#facilitation}
+
+Our experience in diverse forms of education and community based projects has involved exploring and integrating varied forms of facilitation and training techniques.
+
+In terms of providing training for other educators we are able to work with your organisation to identify your needs and provide a bespoke training programme for your educators. We can draw on our existing training materials and adapt them to your needs and leave your organisation with a carefully tailored project toolkits.
+
+Regarding facilitation more broadly, while not part of our core offer we can lead or support the facilitation of creative workshops with external participants where our subject knowledge or informal approaches are relevant.
+
+<!-- - Supporting meetings and collective approaches more generally, drawing on our expertise in STEAM education, community engagement and inclusive design. -->
+
+**Lead:** Steve Summers
+
+## Outreach{#outreach}
+
+One of our key strengths is connecting with audiences of varied backgrounds and within diverse settings.
+
+We deliver outreach events and interactive activities to engage communities.  
+
+We also provide consultancy on designing collaborative outreach strategies for contexts where direct engagement is not practical.
+
+- **Examples of recent work:**
+  - Northern Broadsides – campaign support and installations for end-of-project events.
+
+**Lead:** Steve Summers
+
+
+
 ## Resource Production{#oer_production}  
+
+The [FLOSS Manuals](https://flossmanuals.net) documentation project has given us a solid basis for creating open educational resources in a diversity of formats and for varied audiences. One of the key challenges of supporting documentation we face is supporting a learner-led process within often linear formats. Web-based documentation and careful planning is often effective in resolving this tension.
+
+Please do get in touch if you want our help in some of the following areas:
 
 - Creating Open Educational Resources in accessible digital and printed formats.
 - Facilitating collaborative resource writing.
 - Developing and training partners in the creation and use of video-based materials.
 
-## Outreach{#outreach}
-
-We deliver outreach events and interactive activities to engage communities.  
-We also provide consultancy on designing collaborative outreach strategies for contexts where direct engagement is not practical.
-
-## Facilitation{#facilitation}
-
-Facilitation includes:
-- Leading creative workshops with external participants where our subject knowledge or informal approaches are relevant.
-- Supporting meetings and collective approaches more generally, drawing on our expertise in STEAM education, community engagement and inclusive design.
+**Lead:** Mick Chesterman
