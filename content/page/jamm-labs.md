@@ -20,7 +20,7 @@ _Draft text: not for distribution._ See also:
 
 ## JAMM Labs Overview  
 
-- JAMM Labs is a new project of the Scavenger Labs company which builds on the existing work of Noisy Toys, the Makery workshops and Mick Chesterman's PhD research. It is founded on exploratory, expressive and collaborative uses of low cost, low impact, open source digital technology.
+- JAMM Labs is a new project of the Scavenger Labs company which builds on the existing work of Noisy Toys, the Makery workshops and Mick Chesterman's PhD research. It is founded on exploratory, expressive and collaborative uses of low cost, low impact, open source digital technologpngy.
 
 - JAMM Labs are workshops or short courses  involving a collaborative approach to playing with technology as a way of learning diverse skills, as a way to express ourselves in communities, and which build teamwork skills. We hope to see you at one.
 
@@ -88,7 +88,7 @@ The process is based on Project Based Learning with particular supports around t
 
 ### Jam Labs Delivery / Business model
 
-![JAMM logo text](/page/images/logos/jamm_logo_text.jpg)
+![JAMM logo text](/page/images/logos/jamm_logo_text.png)
 
 
 We are investigating different models to try to make our work sustainable and replicable. Our goal is to create inclusive and attractive educational kits and courses that are used widely.
