@@ -4,7 +4,7 @@ subtitle: Scavenger Labs Update 2025 - With draft information on DJAM labs.
 date: 2021-08-13
 tags: ["scavengerlabs", "JAMM Labs", "update"  ]
 bigimg: [{src: "/post/images/workshop_promo/game_making_2.jpg", desc: "Game Making Workshop"}]
-draft: false
+draft: true
 
 ---
 ![ Cat camera](/images/cat_camera.jpg)
