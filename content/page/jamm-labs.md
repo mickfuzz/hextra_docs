@@ -13,9 +13,7 @@ _Draft text: not for distribution._ See also:
 
 <!-- ![Chicken](/page/images/square_chicken.png) -->
 
-
 ![JAMM logo 2](/page/images/logos/jamm_logo_2.jpg)
-
 
 ## JAMM Labs Overview  
 
