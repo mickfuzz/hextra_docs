@@ -109,6 +109,10 @@ homeTitle = "Scavenger Labs" # Set a different text for the header on the home p
         url = "page/about/"
         weight = 1
 
+[[menu.main]]
+        name = "News"
+        url = "/"
+        weight = 1
 
 [[menu.main]]
             identifier = "ventures"
@@ -133,6 +137,12 @@ homeTitle = "Scavenger Labs" # Set a different text for the header on the home p
             name = "JAMM Labs"
             url = "page/jamm-labs"
             weight = 1
+
+    [[menu.main]]
+            parent = "ventures"
+            name = "FLOSS Manuals"
+            url = "page/ventures/#flossmanuals"
+            weight = 4
 
 [[menu.main]]
         identifier = "projects"
@@ -167,8 +177,6 @@ homeTitle = "Scavenger Labs" # Set a different text for the header on the home p
           name = "Projects in Development"
           url = "page/projects/#dev"
           weight = 1
-
-
 
 
     [[menu.main]]
