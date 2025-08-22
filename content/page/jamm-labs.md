@@ -14,6 +14,10 @@ _Draft text: not for distribution._ See also:
 ![Chicken](/page/images/square_chicken.png)
 
 
+![JAMM logo 2](/images/logos/jamm_logo_2.png)
+
+
+
 ## JAMM Labs Overview  
 
 - JAMM Labs is a new project of the Scavenger Labs company which builds on the existing work of Noisy Toys, the Makery workshops and Mick Chesterman's PhD research. It is founded on exploratory, expressive and collaborative uses of low cost, low impact, open source digital technology.
@@ -25,6 +29,8 @@ _Draft text: not for distribution._ See also:
 - JAMMing is an inclusive educational process is based on Project Based Learning and follows principles of UDL universal design for learning. Have a look at our free resources or invite us to collaborate to create more.
 
 ## Ethos and principles
+
+![JAMM logo 1](/images/logos/jamm_logo_1.png)
 
 The ethos of the JAMM Labs can be summed up as following:
 
@@ -44,6 +50,8 @@ Our principles are inherited in part from our parent project Scavenger Labs. We 
 - based on permaculture principles: including the use of waste products, or reusable technology to reduce environmental impact and to explore related issues.
 
 ### Existing JAMM Labs projects
+
+![JAMM logo 3](/images/logos/jamm_logo_3.png)
 
 The following have been undertaken as 4-6 week projects. They are ready for delivery but supporting documentation is is varying states.
 
