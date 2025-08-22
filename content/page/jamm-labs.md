@@ -1,4 +1,4 @@
-jpg---
+---
 title: Jam Labs
 subtitle: A working document on Jam Labs
 comments: false
