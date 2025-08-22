@@ -116,7 +116,7 @@ homeTitle = "Scavenger Labs" # Set a different text for the header on the home p
 
 [[menu.main]]
             identifier = "ventures"
-            name = "Our Ventures"
+            name = "Ventures"
             weight = 2
             url = "page/ventures/"
 
@@ -128,7 +128,7 @@ homeTitle = "Scavenger Labs" # Set a different text for the header on the home p
 
     [[menu.main]]
             parent = "ventures"
-            name = "Todmorden Makery"
+            name = "Tod Makery"
             url = "page/ventures/#makery"
             weight = 2
 
@@ -174,14 +174,14 @@ homeTitle = "Scavenger Labs" # Set a different text for the header on the home p
           weight = 1
     [[menu.main]]
           parent = "projects"
-          name = "Projects in Development"
+          name = "In Development"
           url = "page/projects/#dev"
           weight = 1
 
 
     [[menu.main]]
         parent = "projects"
-        name = "Making Change #iwill (archived)"
+        name = "Making Change"
         url = "post/making_of_family_fixit_campaign"
         weight = 2
 
@@ -219,12 +219,12 @@ homeTitle = "Scavenger Labs" # Set a different text for the header on the home p
 
     [[menu.main]]
         parent = "services"
-        name = "Research Partnerships"
+        name = "Research"
         url = "page/services/#research_partnerships"
         weight = 1
     [[menu.main]]
         parent = "services"
-        name = "Resource Production"
+        name = "OER Production"
         url = "page/services/#oer_production"
         weight = 2
     [[menu.main]]
