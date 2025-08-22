@@ -11,7 +11,7 @@ _Draft text: not for distribution._ See also:
 -  [Draft project plan](https://scavengerlabs.org/page/jamm-labs_plan/)
 -  [Projects Page](/page/projects)
 
-![Chicken](/page/images/square_chicken.png)
+<!-- ![Chicken](/page/images/square_chicken.png) -->
 
 
 ![JAMM logo 2](/page/images/logos/jamm_logo_2.jpg)
