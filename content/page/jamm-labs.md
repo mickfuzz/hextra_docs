@@ -88,6 +88,9 @@ The process is based on Project Based Learning with particular supports around t
 
 ### Jam Labs Delivery / Business model
 
+![JAMM logo text](/page/images/logos/jamm_logo_text.png)
+
+
 We are investigating different models to try to make our work sustainable and replicable. Our goal is to create inclusive and attractive educational kits and courses that are used widely.
 
 One model of particular interest is the open source / free software model. This would involve sharing our resources online for anyone to use to maximise the impact of our work. As a team we would be paid in other ways including:
