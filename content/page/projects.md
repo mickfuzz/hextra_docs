@@ -164,3 +164,26 @@ The process of learning what would be involved in a trade is explored through ha
 **Topics explored:** Varied, but include evaluating future possible professions.
 
 **Project status:** Exploratory stages.
+
+
+<!--
+### The Scavengers Tinkering workshops
+Make the Robot Chicken and the Entropic Agitator. Old fans from broken computers, re-purposed into motors which we power from our 9 volt batteries (rechargeable, of course) to make strange and wonderful things happen. Working in groups we open our boxes and find… just a load of junk! With this we can easily construct some simple noise machines, dipping our toes into the mysteries of electromagnetism and acoustics on the way.
+Available for KS2 & KS3  
+
+### Cyber Scavengers
+We have to grudgingly admit that digital technology has it’s uses. No shiny consumer items here though, we only use cheap programmable digital systems like the Redfern Crumble, Arduino and Raspberry Pi. We use these to sequence the motors and acoustic objects, so our music can have a structure. This can be a fun and accessible route into coding and more advanced electronics skills.
+Available for KS2 & KS3 from September 2021.  
+
+### Sonic Scavengers
+Available for KS2 & KS3 from September 2021.  
+Piezo contact microphones are the best invention ever made. And they can be scavenged for free from things that go beep. We use them to explore sounds from unexpected places: an egg slicer, a ruler, a rubber band, a grill tray and a slinky. This time the boxes contain upcycled items that contain hidden sounds, plus a contact mic and a mini amp. Ready for acoustic exploration? Let’s unleash those sounds…
+
+
+- **Junk Marble Run** – Combines reused junk with 3D-printed  aspects to create a 3D marble run - AMBITIOUS
+
+- not 2d
+- not 3d
+- limited 3d via wall at back and  screen at the front
+- or better 2 perspex screens - support to hang cables from. power and audio cables!
+-->

@@ -63,7 +63,16 @@ Available for KS2 & KS3 from September 2021.
 
 ### Sonic Scavengers
 Available for KS2 & KS3 from September 2021.  
-Piezo contact microphones are the best invention ever made. And they can be scavenged for free from things that go beep. We use them to explore sounds from unexpected places: an egg slicer, a ruler, a rubber band, a grill tray and a slinky. This time the boxes contain upcycled items that contain hidden sounds, plus a contact mic and a mini amp. Ready for acoustic exploration? Let’s unleash those sounds… -->
+Piezo contact microphones are the best invention ever made. And they can be scavenged for free from things that go beep. We use them to explore sounds from unexpected places: an egg slicer, a ruler, a rubber band, a grill tray and a slinky. This time the boxes contain upcycled items that contain hidden sounds, plus a contact mic and a mini amp. Ready for acoustic exploration? Let’s unleash those sounds…
+
+
+- **Junk Marble Run** – Combines reused junk with 3D-printed  aspects to create a 3D marble run - AMBITIOUS
+
+- not 2d
+- not 3d
+- limited 3d via wall at back and  screen at the front
+- or better 2 perspex screens - support to hang cables from. power and audio cables! 
+-->
 
 ## Drop-in Workshops for Events / Festivals  
 

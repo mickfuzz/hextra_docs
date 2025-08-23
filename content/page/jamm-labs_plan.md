@@ -22,28 +22,46 @@ Jam Lab builds on the exploratory work of *Noisy Toys* and *The Makery*, and foc
 - **Workshops and Courses:** Focussed on families and young people - specialising in areas of  playful project-based learning, home education, and neurodiversity.   
 - **Open Educational Resource Creation:** Accessing funding to produce OER and distribute them via our networks.
 - **Research Partnerships:** Exploratory research collaborations involving education and resource creation with academic, local government and other institutional partners.  
-- **Home Ed Networking:** Online and in-person events to help home educators access our resources and disseminate our inclusive education processes.
+- **Knowledge dissemination & Networking:** Online and in-person events to encourage and help partners and home educators access our resources and disseminate our inclusive education processes.
 - **Outreach Events:** Installations and interactive stalls to promote the JAMM Labs ethos and activities.
 
-There are already activities within existing Scavenger Labs project where there is overlap with those listed above.
+There are already activities/ventures within existing Scavenger Labs project where there is overlap with those listed above.
 
 - **Noisy Toys:** Workshop / installations  in schools and museums with performance elements.
 - **FLOSS Manuals:** OER production, and partnership resource creation.
-- **Makery Workshop:** Place based, skill sharing and inclusive focus.
+- **Makery Workshop:** Place-based, community learning; skill sharing with a focus on inclusion.
 
+
+### Trialling an Open Source business model for JAMM Labs
+
+![JAMM logo text](/page/images/logos/jamm_logo_text.png)
+
+Our goal is to:
+- design and deliver innovative educational experiences (using low-cost, low impact and accessible toolsets)
+- work with partners to translate these experiences in to attractive, inclusive educational resources in the form of kits and online courses that are disseminated and used widely.
+
+We are investigating different models to try to make our work sustainable and replicable. One model of particular interest is the open source / free software model. This would involve sharing our resources online for anyone to use to maximise the impact of our work. As a team we would be paid in other ways including:
+
+- To develop, test, design and publish accessible resources online
+- To promote those resources to relevant networks and organisations
+- To deliver training to support the use of resources for groups, institutions or families
+- To deliver workshops to our local groups of families and young people in alternative provision
+- To take part in relevant research partnerships with academic research projects
 
 ## Products
 
 ### Family Workshops and Courses
 
 - 1) **Workshops** – One-off creative sessions
-- 2) **Courses** – 5–6 week learning programmes
+- 2) **Projects** – 5–6 week learning programmes
 
-Participants are invited to 1) as a taster session which can progress  to a 2)
+Participants are invited to 1) as a taster session which can progress  to a 2) 4-6 week project sessions.
 
-Our current areas of activity are shown on our project page.
+**Audience:** Home educators, after school clubs in schools / community groups, holiday clubs. 
 
-### On-site Lab delivery & facilitator training
+Our current areas of activity are shown on [our project page](/pages/projects).
+
+### On-site Lab delivery & facilitator training for partners
 
 We come to you and delivery workshops to your participants at train your staff to continue the delivery with our resources.
 
@@ -58,49 +76,11 @@ We come to you and delivery workshops to your participants at train your staff t
 
 ### Bespoke support for partners undertaking partnership research, education and outreach projects
 
-We can help partners needing support in areas of learning design, facilitation, documentation of projects.
+We help partners needing support in areas of learning design, facilitation, documentation of projects.
 
-#### Recent partnership projects
+**OER Packages (Partnered or Funded)**
 
-**Northern Broadsides:** Campaign support, and installation at end events.  
-**Manchester Metropolitan University:** Creation of OER as part of RISE programme for systems thinking and physical computing. Also outreach activities for RISE recruitment.
-
-### OER Packages (Partnered or Funded)
-
-We can create project-based learning kits as Open Educational Resources created for community use including participant and facilitator resources. These can be created in two formats:
-
-- **Prototype:** lightweight, draft resources (Google Docs, minimal design, supporting informal videos). **Example:** Documentations for Battle Buggies created by Steve Summers for Noisy Toys.
-
-- **Professional:** polished, printable resources co-developed with participants and suitable for external partnerships. **Example:** Game Making resources created for the 3M Pedagogy as part of Mick Chesterman's PhD thesis and practice.
-
-
-<!-- - Robot buggy builds -->
-<!-- ## Sample Projects
-### Existing
-
-- **Game Making** – Coding with block or text-based tools; developed as part of Mick’s PhD
-- **Battle Buggies** – Mini robot wars combining coding and physical prototyping
-- **Sketchy Robots** – Drawing robots co-developed with Ferney Lee School
-
-### In Progress
-
-- **Sketchy Circuits** – Extending the Sketchy Robots approach
-- **Junk Marble Run** – Combines reuse with 3D-printed parts
-- **LED Theatre** – Storytelling using LED kits
-- **Retro News Reporting** – Using vintage broadcast cameras for youth media
-- **Retro Podcasting** – Portable audio recording in unusual locations
-- **Screen Printing & Logo Design** – Using Inkscape + physical print workshops -->
-
----
-
-### Core Themes
-
-- Informal education and inclusion
-- STEAM (STEM + Arts)
-- Music, media, and storytelling
-- Playfulness and open-ended exploration
-- Family and intergenerational participation
-
+We can create project-based learning kits as Open Educational Resources created for community use including participant and facilitator resources. See [our services page](/page/services) for more partner focused information.
 
 
 ## Audiences and Themes
@@ -211,16 +191,9 @@ This work is on-going and is fed by JAMM-Labs activity (and vice-versa)
 
 
 
+## Context and motivations driving this business plan (1–3 Years)
 
-## Participant Motivations
-
-1. Mental wellbeing
-2. Self-expression and employability
-3. Political and social literacy
-4. Environmental awareness and agency
-
-
-## Motivations driving this business plan (1–3 Years)
+This section is included as an addition to our business plan to outline the motivations driving this shift in activities.
 
 ### Steve
 
@@ -244,6 +217,14 @@ This work is on-going and is fed by JAMM-Labs activity (and vice-versa)
 - Develop further as a media artist and live event facilitator
 - Mentor new practitioners with structural support
 
+
+### Participant Motivations (imagined)
+
+1. Wellbeing (in particular mental health)
+2. Self-expression and agency
+3. Employability skills for a changing world of work
+4. Political and social literacy
+5. Environmental awareness and agency
 
 ---
 
@@ -271,3 +252,16 @@ This work is on-going and is fed by JAMM-Labs activity (and vice-versa)
   -->
 
 ---
+
+
+
+<!-- ### Jam Strands
+
+Strands include the following.
+
+- Workshops: One off workshops
+- Courses: 5-6 week courses
+- Resource creation: Creating resources under open source licences for home based education or fellow Educators
+- Home Ed Networking: An online and occasional networking events for Home Educating Families
+- Outreach Events: Installations and interactive stalls at community and educational Events
+- Research Partnerships: Exploratory work in research partnerships with academic and educational partners. -->
