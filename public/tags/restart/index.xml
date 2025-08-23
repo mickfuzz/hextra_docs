@@ -2,18 +2,18 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Restart on Scavenger Labs</title>
-    <link>//localhost:1313/tags/restart/</link>
+    <link>/tags/restart/</link>
     <description>Recent content in Restart on Scavenger Labs</description>
     <generator>Hugo</generator>
     <language>en</language>
     <lastBuildDate>Sat, 26 Oct 2019 00:00:00 +0000</lastBuildDate>
-    <atom:link href="//localhost:1313/tags/restart/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="/tags/restart/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Restart Campaigns for Right to Repair</title>
-      <link>//localhost:1313/links/restart/</link>
+      <link>/links/restart/</link>
       <pubDate>Sat, 26 Oct 2019 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/links/restart/</guid>
-      <description>&lt;p&gt;&lt;a href=&#34;https://therestartproject.org/right-to-repair/&#34;&gt;&lt;img src=&#34;//localhost:1313/links/images/restart.png&#34; alt=&#34;Restart&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://therestartproject.org/right-to-repair/&#34;&gt;Restart campaigns for the Right to Repair&lt;/a&gt;&lt;/p&gt;</description>
+      <guid>/links/restart/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://therestartproject.org/right-to-repair/&#34;&gt;&lt;img src=&#34;/links/images/restart.png&#34; alt=&#34;Restart&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://therestartproject.org/right-to-repair/&#34;&gt;Restart campaigns for the Right to Repair&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

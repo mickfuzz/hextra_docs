@@ -2,88 +2,88 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Pages on Scavenger Labs</title>
-    <link>//localhost:1313/page/</link>
+    <link>/page/</link>
     <description>Recent content in Pages on Scavenger Labs</description>
     <generator>Hugo</generator>
     <language>en</language>
     <lastBuildDate>Wed, 25 Jun 2025 00:00:00 +0000</lastBuildDate>
-    <atom:link href="//localhost:1313/page/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="/page/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Jam Lab Business Plan</title>
-      <link>//localhost:1313/page/jamm-labs_plan/</link>
+      <link>/page/jamm-labs_plan/</link>
       <pubDate>Wed, 25 Jun 2025 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/page/jamm-labs_plan/</guid>
+      <guid>/page/jamm-labs_plan/</guid>
       <description>&lt;h1 id=&#34;jam-lab-business-plan-integrated-draft-v4&#34;&gt;Jam Lab Business Plan (Integrated Draft v4)&lt;/h1&gt;&#xA;&lt;h2 id=&#34;overview&#34;&gt;Overview&lt;/h2&gt;&#xA;&lt;p&gt;&lt;strong&gt;JAMM Labs&lt;/strong&gt; is a collaborative initiative  creates open educational resources (OER) for project-based media and technology learning. It supports research and development processes in collaboration with community and academic partners.&lt;/p&gt;&#xA;&lt;p&gt;Jam Lab builds on the exploratory work of &lt;em&gt;Noisy Toys&lt;/em&gt; and &lt;em&gt;The Makery&lt;/em&gt;, and focuses on low-cost, low-impact digital technologies used in expressive, playful, and community-based ways. Activities take place both in mobile formats and at local centres (currently in Todmorden and Hebden Bridge), supported by volunteers and local educators.&lt;/p&gt;</description>
     </item>
     <item>
       <title>About Scavenger Labs</title>
-      <link>//localhost:1313/page/about/</link>
+      <link>/page/about/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/page/about/</guid>
-      <description>&lt;h2 id=&#34;scavenger-activities&#34;&gt;Scavenger Activities&lt;/h2&gt;&#xA;&lt;p&gt;Scavenger Labs is a Community Interest Company working in the area of technology and education. It is the parent company for several ventures. As a company we now have a greater focus on documenting and disseminating our work to informal, community and home educators. We are seeking partnerships, and to provide services to other organisations to help achieve these goals.&lt;/p&gt;&#xA;&lt;p&gt;Our most recent venture is called &lt;a href=&#34;//localhost:1313/page/jamm-labs&#34;&gt;JAMM Labs&lt;/a&gt;, it&amp;rsquo;s a new venture to develop, document and disseminate our work. At JAMM Labs we develop educational materials for innovative and inclusive project based learning in the areas of science, coding and media production. Our ethos is driven by dedication to the themes of wellbeing, agency and sustainability.&lt;/p&gt;</description>
+      <guid>/page/about/</guid>
+      <description>&lt;h2 id=&#34;scavenger-activities&#34;&gt;Scavenger Activities&lt;/h2&gt;&#xA;&lt;p&gt;Scavenger Labs is a Community Interest Company working in the area of technology and education. It is the parent company for several ventures. As a company we now have a greater focus on documenting and disseminating our work to informal, community and home educators. We are seeking partnerships, and to provide services to other organisations to help achieve these goals.&lt;/p&gt;&#xA;&lt;p&gt;Our most recent venture is called &lt;a href=&#34;/page/jamm-labs&#34;&gt;JAMM Labs&lt;/a&gt;, it&amp;rsquo;s a new venture to develop, document and disseminate our work. At JAMM Labs we develop educational materials for innovative and inclusive project based learning in the areas of science, coding and media production. Our ethos is driven by dedication to the themes of wellbeing, agency and sustainability.&lt;/p&gt;</description>
     </item>
     <item>
       <title>JAMM Labs</title>
-      <link>//localhost:1313/page/jamm-labs/</link>
+      <link>/page/jamm-labs/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/page/jamm-labs/</guid>
-      <description>&lt;h1 id=&#34;jamm-labs-mission-statement&#34;&gt;JAMM Labs Mission Statement&lt;/h1&gt;&#xA;&lt;p&gt;&lt;em&gt;Draft text: not for distribution.&lt;/em&gt; See also:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://scavengerlabs.org/page/jamm-labs_plan/&#34;&gt;Draft project plan&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;//localhost:1313/page/projects&#34;&gt;Projects Page&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;!-- ![Chicken](/page/images/square_chicken.png) --&gt;&#xA;&lt;p&gt;&lt;img src=&#34;//localhost:1313/page/images/logos/jamm_logo_2.jpg&#34; alt=&#34;JAMM logo 2&#34;&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;jamm-labs-overview&#34;&gt;JAMM Labs Overview&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;JAMM Labs is a new project of the Scavenger Labs company which  is founded on exploratory, expressive and collaborative uses of low cost, low impact, open source digital technology.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;JAMM Labs builds on the existing work of Steve Summers with Noisy Toys, the Todmorden Makery workshop, and Mick Chesterman&amp;rsquo;s PhD research on collaborative game making.&lt;/p&gt;</description>
+      <guid>/page/jamm-labs/</guid>
+      <description>&lt;h1 id=&#34;jamm-labs-mission-statement&#34;&gt;JAMM Labs Mission Statement&lt;/h1&gt;&#xA;&lt;p&gt;&lt;em&gt;Draft text: not for distribution.&lt;/em&gt; See also:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://scavengerlabs.org/page/jamm-labs_plan/&#34;&gt;Draft project plan&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;/page/projects&#34;&gt;Projects Page&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;!-- ![Chicken](/page/images/square_chicken.png) --&gt;&#xA;&lt;p&gt;&lt;img src=&#34;/page/images/logos/jamm_logo_2.jpg&#34; alt=&#34;JAMM logo 2&#34;&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;jamm-labs-overview&#34;&gt;JAMM Labs Overview&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;JAMM Labs is a new project of the Scavenger Labs company which  is founded on exploratory, expressive and collaborative uses of low cost, low impact, open source digital technology.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;JAMM Labs builds on the existing work of Steve Summers with Noisy Toys, the Todmorden Makery workshop, and Mick Chesterman&amp;rsquo;s PhD research on collaborative game making.&lt;/p&gt;</description>
     </item>
     <item>
       <title>JAMM Labs - Family Workshops</title>
-      <link>//localhost:1313/page/jamlabs_families/</link>
+      <link>/page/jamlabs_families/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/page/jamlabs_families/</guid>
+      <guid>/page/jamlabs_families/</guid>
       <description>&lt;h2 id=&#34;jamm-labs---family-workshops&#34;&gt;JAMM Labs - Family Workshops&lt;/h2&gt;&#xA;&lt;p&gt;We are running two pilot workshops in Spring 2025.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Game making and pixel art animation - a subject of Mick&amp;rsquo;s PhD work. We have extensive resources to support game making via  text coding&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Sketchy Robots - We have good documentation of a pilot project at Ferney Lee school.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Cost will be based on ability to pay. Some fully funded places will be available.&lt;/p&gt;&#xA;&lt;p&gt;To find out more please join out mailing list.&lt;/p&gt;</description>
     </item>
     <item>
       <title>JAMM Labs Projects</title>
-      <link>//localhost:1313/page/projects/</link>
+      <link>/page/projects/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/page/projects/</guid>
+      <guid>/page/projects/</guid>
       <description>&lt;h1 id=&#34;jamm-labs-projects&#34;&gt;JAMM Labs projects&lt;/h1&gt;&#xA;&lt;p&gt;The projects here are divided into those &lt;a href=&#34;#active&#34;&gt;currently active&lt;/a&gt;, and those requiring &lt;a href=&#34;#dev&#34;&gt;more development&lt;/a&gt;. We include those needed development as a way of gauging interest and also as a way of encouraging partnerships to develop them. Please contact us if they are of interest here.&lt;/p&gt;&#xA;&lt;h2 id=&#34;active&#34;&gt;Currently Active JAMM Labs projects&lt;/h2&gt;&#xA;&lt;h3 id=&#34;game-making-with-text-code-javascript&#34;&gt;Game making with text code (JavaScript)&lt;/h3&gt;&#xA;&lt;p&gt;Making retro arcade games is a well explored way of learning how to code. It&amp;rsquo;s engaging, especially for people that like to play games, but just about everyone has some knowledge that will help you.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Our Services</title>
-      <link>//localhost:1313/page/services/</link>
+      <link>/page/services/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/page/services/</guid>
+      <guid>/page/services/</guid>
       <description>&lt;p&gt;We are keen to work on partnership projects that align with our focus on community-driven, ethical and sustainable approaches to education and technology.&lt;/p&gt;&#xA;&lt;p&gt;&lt;a id=&#34;research_partnerships&#34; class=&#34;anchor&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;research-partnerships&#34;&gt;Research Partnerships&lt;/h2&gt;&#xA;&lt;p&gt;We collaborate flexibly with academic institutions and other partners through community-focused, ethical and sustainable approaches to education and technology. Our work in this area includes:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Academic and exploratory collaborations:&lt;/strong&gt; Open-ended research and creative development with universities, local government and other institutions, including learning design, pilot project facilitation and documentation.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Learning design and facilitation:&lt;/strong&gt; Support for designing and delivering educational experiences, workshops and courses, with a focus on informal education, inclusion, neurodiversity and playful approaches.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Open Educational Resource (OER) creation:&lt;/strong&gt; Project-based learning kits developed for community and educational use. See more details below.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h3 id=&#34;partnership-case-studies&#34;&gt;Partnership case studies&lt;/h3&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Manchester Metropolitan University (RISE programme) – co-created OER on systems thinking and physical computing and supported outreach activities.&lt;/li&gt;&#xA;&lt;li&gt;Northern Broadsides – campaign support and installations for end-of-project events.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;strong&gt;Lead:&lt;/strong&gt; Mick Chesterman&lt;/p&gt;</description>
     </item>
     <item>
       <title>Our Ventures</title>
-      <link>//localhost:1313/page/ventures/</link>
+      <link>/page/ventures/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/page/ventures/</guid>
-      <description>&lt;p&gt;The following ventures exist under the umbrella company of Scavenger Labs C.I.C. They share a common ethos of a community-driven, ethical and sustainable approach to education and technology.&lt;/p&gt;&#xA;&lt;h2 id=&#34;jamm-labs&#34;&gt;JAMM Labs&lt;/h2&gt;&#xA;&lt;p&gt;Our most recent project is called &lt;a href=&#34;//localhost:1313/page/jamm-labs&#34;&gt;JAMM Labs&lt;/a&gt;, it&amp;rsquo;s a new venture to develop, document and disseminate our work. This new venture has its own page here. &lt;a href=&#34;//localhost:1313/page/jamm-labs&#34;&gt;JAMM Labs&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;noisytoys&#34;&gt;Noisy Toys&lt;/h2&gt;&#xA;&lt;p&gt;Noisy Toys was founded by Steve Summers in 2007 as an educational service to combine aspects of science with music and creativity; learning through ‘hands-on’ activities. &lt;a href=&#34;http://noisytoys.org&#34;&gt;http://noisytoys.org&lt;/a&gt;&lt;/p&gt;</description>
+      <guid>/page/ventures/</guid>
+      <description>&lt;p&gt;The following ventures exist under the umbrella company of Scavenger Labs C.I.C. They share a common ethos of a community-driven, ethical and sustainable approach to education and technology.&lt;/p&gt;&#xA;&lt;h2 id=&#34;jamm-labs&#34;&gt;JAMM Labs&lt;/h2&gt;&#xA;&lt;p&gt;Our most recent project is called &lt;a href=&#34;/page/jamm-labs&#34;&gt;JAMM Labs&lt;/a&gt;, it&amp;rsquo;s a new venture to develop, document and disseminate our work. This new venture has its own page here. &lt;a href=&#34;/page/jamm-labs&#34;&gt;JAMM Labs&lt;/a&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;noisytoys&#34;&gt;Noisy Toys&lt;/h2&gt;&#xA;&lt;p&gt;Noisy Toys was founded by Steve Summers in 2007 as an educational service to combine aspects of science with music and creativity; learning through ‘hands-on’ activities. &lt;a href=&#34;http://noisytoys.org&#34;&gt;http://noisytoys.org&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Scavenger Labs People</title>
-      <link>//localhost:1313/page/people/</link>
+      <link>/page/people/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/page/people/</guid>
+      <guid>/page/people/</guid>
       <description>&lt;h2 id=&#34;scavenger-labs-people&#34;&gt;Scavenger Labs People&lt;/h2&gt;&#xA;&lt;p&gt;This section includes bios of our team and photo galleries of the team in action on different projects.&lt;/p&gt;&#xA;&lt;h2 id=&#34;home-education-workshops&#34;&gt;Home Education workshops&lt;/h2&gt;&#xA;&lt;p&gt;One of our favourite activities are our Home Education workshops. We love finding the right kind of challenge and support to fire up home ed families. We also provide a lot of home based learning activities for free via our partner project &lt;a href=&#34;http://flossmanuals.net&#34;&gt;FLOSS Manuals&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;p&gt;Steve Summers,  and Mick Chesterman are our Home Ed team based in the Makery workshops in Todmorden College.&lt;/p&gt;</description>
     </item>
     <item>
       <title>Strawberry Tarts Recycled Laptops</title>
-      <link>//localhost:1313/page/strawberry-tarts/</link>
+      <link>/page/strawberry-tarts/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/page/strawberry-tarts/</guid>
-      <description>&lt;h2 id=&#34;strawberry-tarts&#34;&gt;Strawberry Tarts&lt;/h2&gt;&#xA;&lt;p&gt;&lt;img src=&#34;//localhost:1313/post/images/starts/IMG_4011.jpg&#34; alt=&#34;Teaching with Strawberry Tarts at Manchester Met&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Strawberry TARTS are recycled laptops which have been installed with a Linux operating system. TARTS stands for The Adaptable Recycled Teaching System.&lt;/p&gt;&#xA;&lt;p&gt;The Strawberry TARTS Federation invites you to share your resources on using Linux and Free Software applications.&lt;/p&gt;&#xA;&lt;p&gt;Learning about computers has never been so important. Digital communication is becoming vital for many people. As technology and surrounding issues become more complex we need to learn more about it to be able to make informed decisions.&lt;/p&gt;</description>
+      <guid>/page/strawberry-tarts/</guid>
+      <description>&lt;h2 id=&#34;strawberry-tarts&#34;&gt;Strawberry Tarts&lt;/h2&gt;&#xA;&lt;p&gt;&lt;img src=&#34;/post/images/starts/IMG_4011.jpg&#34; alt=&#34;Teaching with Strawberry Tarts at Manchester Met&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Strawberry TARTS are recycled laptops which have been installed with a Linux operating system. TARTS stands for The Adaptable Recycled Teaching System.&lt;/p&gt;&#xA;&lt;p&gt;The Strawberry TARTS Federation invites you to share your resources on using Linux and Free Software applications.&lt;/p&gt;&#xA;&lt;p&gt;Learning about computers has never been so important. Digital communication is becoming vital for many people. As technology and surrounding issues become more complex we need to learn more about it to be able to make informed decisions.&lt;/p&gt;</description>
     </item>
     <item>
       <title>UnMaking with Scavenger Labs</title>
-      <link>//localhost:1313/page/unmaking/</link>
+      <link>/page/unmaking/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/page/unmaking/</guid>
-      <description>&lt;h2 id=&#34;unmaking&#34;&gt;Unmaking&lt;/h2&gt;&#xA;&lt;p&gt;&lt;img src=&#34;//localhost:1313/page/images/unmaking_pilot.jpg&#34; alt=&#34;Unmaking at Bridge Rectifier&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Screwdrivers in hand we will take apart old computers and other electrical cadavers and find the treasure inside, and then we learn how to easily and safely turn it into mechanical, acoustic and electromagnetic instruments that we use to make glorious noise machines.&lt;/p&gt;&#xA;&lt;h3 id=&#34;unmaking-is-great-because&#34;&gt;Unmaking is great because:&lt;/h3&gt;&#xA;&lt;p&gt;1- It’s fun to break things.&#xA;There is no better way to re-establish the natural relationship between human and technology than by taking a hammer to it (although we tend to use screwdrivers in a workshop setting).&lt;/p&gt;</description>
+      <guid>/page/unmaking/</guid>
+      <description>&lt;h2 id=&#34;unmaking&#34;&gt;Unmaking&lt;/h2&gt;&#xA;&lt;p&gt;&lt;img src=&#34;/page/images/unmaking_pilot.jpg&#34; alt=&#34;Unmaking at Bridge Rectifier&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Screwdrivers in hand we will take apart old computers and other electrical cadavers and find the treasure inside, and then we learn how to easily and safely turn it into mechanical, acoustic and electromagnetic instruments that we use to make glorious noise machines.&lt;/p&gt;&#xA;&lt;h3 id=&#34;unmaking-is-great-because&#34;&gt;Unmaking is great because:&lt;/h3&gt;&#xA;&lt;p&gt;1- It’s fun to break things.&#xA;There is no better way to re-establish the natural relationship between human and technology than by taking a hammer to it (although we tend to use screwdrivers in a workshop setting).&lt;/p&gt;</description>
     </item>
     <item>
       <title>Workshops, Installations and Activities</title>
-      <link>//localhost:1313/page/workshops/</link>
+      <link>/page/workshops/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/page/workshops/</guid>
-      <description>&lt;p&gt;&lt;img src=&#34;//localhost:1313/images/wonkyrobots.jpg&#34; alt=&#34; Wonky Robots &#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;This page gives an overview of our current workshops and activities. It starts with our more structured workshops and the second part of the page describes some of our drop-in activities and installations.&lt;/p&gt;&#xA;&lt;h2 id=&#34;upcoming-public-workshops&#34;&gt;Upcoming Public Workshops&lt;/h2&gt;&#xA;&lt;p&gt;We are running some workshops for home educating families starting in October 2021.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Age Range - 10-14&lt;/li&gt;&#xA;&lt;li&gt;Dates: Mondays starting November 1st till 13th December&lt;/li&gt;&#xA;&lt;li&gt;Cost per course - £95  for 7 sessions - (discount if you also book both £150)&lt;/li&gt;&#xA;&lt;li&gt;Location: Todmorden Makery in Todmorden College&lt;/li&gt;&#xA;&lt;li&gt;Mondays 12.00 - 13.45 - Making and Coding (Game Making) - Making games together as a fantastic and fun way to learn real computer coding practices and hands-on making skills&lt;/li&gt;&#xA;&lt;li&gt;Mondays 14.30 - 15.45 - The Science Lab -A series of introductory science workshops exploring key concepts in biology, chemistry and physics in a safe, fun and inclusive environment&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;button type=&#34;button&#34; onclick=&#34;location.href=&#39;//localhost:1313/post/home_ed_2021&#39;&#34; id=&#34;meeting&#34;&gt;More information and booking on Home Ed Workshops&lt;/button&gt;&lt;/p&gt;</description>
+      <guid>/page/workshops/</guid>
+      <description>&lt;p&gt;&lt;img src=&#34;/images/wonkyrobots.jpg&#34; alt=&#34; Wonky Robots &#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;This page gives an overview of our current workshops and activities. It starts with our more structured workshops and the second part of the page describes some of our drop-in activities and installations.&lt;/p&gt;&#xA;&lt;h2 id=&#34;upcoming-public-workshops&#34;&gt;Upcoming Public Workshops&lt;/h2&gt;&#xA;&lt;p&gt;We are running some workshops for home educating families starting in October 2021.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Age Range - 10-14&lt;/li&gt;&#xA;&lt;li&gt;Dates: Mondays starting November 1st till 13th December&lt;/li&gt;&#xA;&lt;li&gt;Cost per course - £95  for 7 sessions - (discount if you also book both £150)&lt;/li&gt;&#xA;&lt;li&gt;Location: Todmorden Makery in Todmorden College&lt;/li&gt;&#xA;&lt;li&gt;Mondays 12.00 - 13.45 - Making and Coding (Game Making) - Making games together as a fantastic and fun way to learn real computer coding practices and hands-on making skills&lt;/li&gt;&#xA;&lt;li&gt;Mondays 14.30 - 15.45 - The Science Lab -A series of introductory science workshops exploring key concepts in biology, chemistry and physics in a safe, fun and inclusive environment&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;button type=&#34;button&#34; onclick=&#34;location.href=&#39;/post/home_ed_2021&#39;&#34; id=&#34;meeting&#34;&gt;More information and booking on Home Ed Workshops&lt;/button&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

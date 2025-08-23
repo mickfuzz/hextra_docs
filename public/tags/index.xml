@@ -2,255 +2,255 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Tags on Scavenger Labs</title>
-    <link>//localhost:1313/tags/</link>
+    <link>/tags/</link>
     <description>Recent content in Tags on Scavenger Labs</description>
     <generator>Hugo</generator>
     <language>en</language>
     <lastBuildDate>Fri, 13 Aug 2021 00:00:00 +0000</lastBuildDate>
-    <atom:link href="//localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Course</title>
-      <link>//localhost:1313/tags/course/</link>
+      <link>/tags/course/</link>
       <pubDate>Fri, 13 Aug 2021 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/tags/course/</guid>
+      <guid>/tags/course/</guid>
       <description></description>
     </item>
     <item>
       <title>Family</title>
-      <link>//localhost:1313/tags/family/</link>
+      <link>/tags/family/</link>
       <pubDate>Fri, 13 Aug 2021 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/tags/family/</guid>
+      <guid>/tags/family/</guid>
       <description></description>
     </item>
     <item>
       <title>Home-Ed</title>
-      <link>//localhost:1313/tags/home-ed/</link>
+      <link>/tags/home-ed/</link>
       <pubDate>Fri, 13 Aug 2021 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/tags/home-ed/</guid>
+      <guid>/tags/home-ed/</guid>
       <description></description>
     </item>
     <item>
       <title>Homeedsci</title>
-      <link>//localhost:1313/tags/homeedsci/</link>
+      <link>/tags/homeedsci/</link>
       <pubDate>Fri, 13 Aug 2021 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/tags/homeedsci/</guid>
+      <guid>/tags/homeedsci/</guid>
       <description></description>
     </item>
     <item>
       <title>Jodie</title>
-      <link>//localhost:1313/tags/jodie/</link>
+      <link>/tags/jodie/</link>
       <pubDate>Fri, 13 Aug 2021 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/tags/jodie/</guid>
+      <guid>/tags/jodie/</guid>
       <description></description>
     </item>
     <item>
       <title>Makery</title>
-      <link>//localhost:1313/tags/makery/</link>
+      <link>/tags/makery/</link>
       <pubDate>Fri, 13 Aug 2021 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/tags/makery/</guid>
+      <guid>/tags/makery/</guid>
       <description></description>
     </item>
     <item>
       <title>Scavengerlabs</title>
-      <link>//localhost:1313/tags/scavengerlabs/</link>
+      <link>/tags/scavengerlabs/</link>
       <pubDate>Fri, 13 Aug 2021 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/tags/scavengerlabs/</guid>
+      <guid>/tags/scavengerlabs/</guid>
       <description></description>
     </item>
     <item>
       <title>Science</title>
-      <link>//localhost:1313/tags/science/</link>
+      <link>/tags/science/</link>
       <pubDate>Fri, 13 Aug 2021 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/tags/science/</guid>
+      <guid>/tags/science/</guid>
       <description></description>
     </item>
     <item>
       <title>Waste</title>
-      <link>//localhost:1313/tags/waste/</link>
+      <link>/tags/waste/</link>
       <pubDate>Fri, 13 Aug 2021 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/tags/waste/</guid>
+      <guid>/tags/waste/</guid>
       <description></description>
     </item>
     <item>
       <title>Campaign</title>
-      <link>//localhost:1313/tags/campaign/</link>
+      <link>/tags/campaign/</link>
       <pubDate>Tue, 10 Aug 2021 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/tags/campaign/</guid>
+      <guid>/tags/campaign/</guid>
       <description></description>
     </item>
     <item>
       <title>Ewaste</title>
-      <link>//localhost:1313/tags/ewaste/</link>
+      <link>/tags/ewaste/</link>
       <pubDate>Tue, 10 Aug 2021 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/tags/ewaste/</guid>
+      <guid>/tags/ewaste/</guid>
       <description></description>
     </item>
     <item>
       <title>Iwill</title>
-      <link>//localhost:1313/tags/iwill/</link>
+      <link>/tags/iwill/</link>
       <pubDate>Tue, 10 Aug 2021 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/tags/iwill/</guid>
+      <guid>/tags/iwill/</guid>
       <description></description>
     </item>
     <item>
       <title>Textiles</title>
-      <link>//localhost:1313/tags/textiles/</link>
+      <link>/tags/textiles/</link>
       <pubDate>Tue, 10 Aug 2021 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/tags/textiles/</guid>
+      <guid>/tags/textiles/</guid>
       <description></description>
     </item>
     <item>
       <title>Tod-Makery</title>
-      <link>//localhost:1313/tags/tod-makery/</link>
+      <link>/tags/tod-makery/</link>
       <pubDate>Wed, 21 Jul 2021 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/tags/tod-makery/</guid>
+      <guid>/tags/tod-makery/</guid>
       <description></description>
     </item>
     <item>
       <title>Maker Space</title>
-      <link>//localhost:1313/tags/maker-space/</link>
+      <link>/tags/maker-space/</link>
       <pubDate>Fri, 18 Jun 2021 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/tags/maker-space/</guid>
+      <guid>/tags/maker-space/</guid>
       <description></description>
     </item>
     <item>
       <title>Repair Cafe</title>
-      <link>//localhost:1313/tags/repair-cafe/</link>
+      <link>/tags/repair-cafe/</link>
       <pubDate>Fri, 18 Jun 2021 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/tags/repair-cafe/</guid>
+      <guid>/tags/repair-cafe/</guid>
       <description></description>
     </item>
     <item>
       <title>Todmorden</title>
-      <link>//localhost:1313/tags/todmorden/</link>
+      <link>/tags/todmorden/</link>
       <pubDate>Fri, 18 Jun 2021 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/tags/todmorden/</guid>
+      <guid>/tags/todmorden/</guid>
       <description></description>
     </item>
     <item>
       <title>Show</title>
-      <link>//localhost:1313/tags/show/</link>
+      <link>/tags/show/</link>
       <pubDate>Fri, 29 Jan 2021 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/tags/show/</guid>
+      <guid>/tags/show/</guid>
       <description></description>
     </item>
     <item>
       <title>Pics-Vids</title>
-      <link>//localhost:1313/tags/pics-vids/</link>
+      <link>/tags/pics-vids/</link>
       <pubDate>Mon, 16 Nov 2020 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/tags/pics-vids/</guid>
+      <guid>/tags/pics-vids/</guid>
       <description></description>
     </item>
     <item>
       <title>Ban</title>
-      <link>//localhost:1313/tags/ban/</link>
+      <link>/tags/ban/</link>
       <pubDate>Wed, 21 Oct 2020 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/tags/ban/</guid>
+      <guid>/tags/ban/</guid>
       <description></description>
     </item>
     <item>
       <title>Circular Economy</title>
-      <link>//localhost:1313/tags/circular-economy/</link>
+      <link>/tags/circular-economy/</link>
       <pubDate>Wed, 21 Oct 2020 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/tags/circular-economy/</guid>
+      <guid>/tags/circular-economy/</guid>
       <description></description>
     </item>
     <item>
       <title>E-Waste</title>
-      <link>//localhost:1313/tags/e-waste/</link>
+      <link>/tags/e-waste/</link>
       <pubDate>Wed, 21 Oct 2020 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/tags/e-waste/</guid>
+      <guid>/tags/e-waste/</guid>
       <description></description>
     </item>
     <item>
       <title>Health</title>
-      <link>//localhost:1313/tags/health/</link>
+      <link>/tags/health/</link>
       <pubDate>Wed, 21 Oct 2020 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/tags/health/</guid>
+      <guid>/tags/health/</guid>
       <description></description>
     </item>
     <item>
       <title>Link</title>
-      <link>//localhost:1313/tags/link/</link>
+      <link>/tags/link/</link>
       <pubDate>Wed, 21 Oct 2020 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/tags/link/</guid>
+      <guid>/tags/link/</guid>
       <description></description>
     </item>
     <item>
       <title>Who</title>
-      <link>//localhost:1313/tags/who/</link>
+      <link>/tags/who/</link>
       <pubDate>Wed, 21 Oct 2020 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/tags/who/</guid>
+      <guid>/tags/who/</guid>
       <description></description>
     </item>
     <item>
       <title>Making Change</title>
-      <link>//localhost:1313/tags/making-change/</link>
+      <link>/tags/making-change/</link>
       <pubDate>Tue, 28 Jul 2020 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/tags/making-change/</guid>
+      <guid>/tags/making-change/</guid>
       <description></description>
     </item>
     <item>
       <title>Report</title>
-      <link>//localhost:1313/tags/report/</link>
+      <link>/tags/report/</link>
       <pubDate>Sun, 05 Jul 2020 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/tags/report/</guid>
+      <guid>/tags/report/</guid>
       <description></description>
     </item>
     <item>
       <title>Global Ewaste</title>
-      <link>//localhost:1313/tags/global-ewaste/</link>
+      <link>/tags/global-ewaste/</link>
       <pubDate>Fri, 03 Jul 2020 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/tags/global-ewaste/</guid>
+      <guid>/tags/global-ewaste/</guid>
       <description></description>
     </item>
     <item>
       <title>Gallery</title>
-      <link>//localhost:1313/tags/gallery/</link>
+      <link>/tags/gallery/</link>
       <pubDate>Sun, 23 Feb 2020 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/tags/gallery/</guid>
+      <guid>/tags/gallery/</guid>
       <description></description>
     </item>
     <item>
       <title>Restart</title>
-      <link>//localhost:1313/tags/restart/</link>
+      <link>/tags/restart/</link>
       <pubDate>Sat, 26 Oct 2019 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/tags/restart/</guid>
+      <guid>/tags/restart/</guid>
       <description></description>
     </item>
     <item>
       <title>Events</title>
-      <link>//localhost:1313/tags/events/</link>
+      <link>/tags/events/</link>
       <pubDate>Sun, 06 Oct 2019 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/tags/events/</guid>
+      <guid>/tags/events/</guid>
       <description></description>
     </item>
     <item>
       <title>Example</title>
-      <link>//localhost:1313/tags/example/</link>
+      <link>/tags/example/</link>
       <pubDate>Wed, 20 Feb 2019 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/tags/example/</guid>
+      <guid>/tags/example/</guid>
       <description></description>
     </item>
     <item>
       <title>Markdown</title>
-      <link>//localhost:1313/tags/markdown/</link>
+      <link>/tags/markdown/</link>
       <pubDate>Wed, 20 Feb 2019 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/tags/markdown/</guid>
+      <guid>/tags/markdown/</guid>
       <description></description>
     </item>
     <item>
       <title>Photoswipe</title>
-      <link>//localhost:1313/tags/photoswipe/</link>
+      <link>/tags/photoswipe/</link>
       <pubDate>Mon, 20 Mar 2017 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/tags/photoswipe/</guid>
+      <guid>/tags/photoswipe/</guid>
       <description></description>
     </item>
     <item>
       <title>Bigimg</title>
-      <link>//localhost:1313/tags/bigimg/</link>
+      <link>/tags/bigimg/</link>
       <pubDate>Tue, 07 Mar 2017 00:00:00 +0000</pubDate>
-      <guid>//localhost:1313/tags/bigimg/</guid>
+      <guid>/tags/bigimg/</guid>
       <description></description>
     </item>
   </channel>

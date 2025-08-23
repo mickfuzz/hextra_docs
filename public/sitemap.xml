@@ -2,241 +2,241 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>//localhost:1313/links/</loc>
+    <loc>/links/</loc>
     <lastmod>2020-10-21T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/</loc>
+    <loc>/</loc>
     <lastmod>2025-06-25T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/page/jamm-labs_plan/</loc>
+    <loc>/page/jamm-labs_plan/</loc>
     <lastmod>2025-06-25T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/page/</loc>
+    <loc>/page/</loc>
     <lastmod>2025-06-25T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/course/</loc>
+    <loc>/tags/course/</loc>
     <lastmod>2021-08-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/family/</loc>
+    <loc>/tags/family/</loc>
     <lastmod>2021-08-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/home-ed/</loc>
+    <loc>/tags/home-ed/</loc>
     <lastmod>2021-08-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/homeedsci/</loc>
+    <loc>/tags/homeedsci/</loc>
     <lastmod>2021-08-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/jodie/</loc>
+    <loc>/tags/jodie/</loc>
     <lastmod>2021-08-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/makery/</loc>
+    <loc>/tags/makery/</loc>
     <lastmod>2021-08-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/post/</loc>
+    <loc>/post/</loc>
     <lastmod>2021-08-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/scavengerlabs/</loc>
+    <loc>/tags/scavengerlabs/</loc>
     <lastmod>2021-08-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/science/</loc>
+    <loc>/tags/science/</loc>
     <lastmod>2021-08-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/</loc>
+    <loc>/tags/</loc>
     <lastmod>2021-08-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/post/home_ed_2021/</loc>
+    <loc>/post/home_ed_2021/</loc>
     <lastmod>2021-08-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/waste/</loc>
+    <loc>/tags/waste/</loc>
     <lastmod>2021-08-13T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/campaign/</loc>
+    <loc>/tags/campaign/</loc>
     <lastmod>2021-08-10T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/ewaste/</loc>
+    <loc>/tags/ewaste/</loc>
     <lastmod>2021-08-10T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/iwill/</loc>
+    <loc>/tags/iwill/</loc>
     <lastmod>2021-08-10T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/post/making_of_family_fixit_campaign/</loc>
+    <loc>/post/making_of_family_fixit_campaign/</loc>
     <lastmod>2021-08-10T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/textiles/</loc>
+    <loc>/tags/textiles/</loc>
     <lastmod>2021-08-10T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/post/family_fixit_campaign/</loc>
+    <loc>/post/family_fixit_campaign/</loc>
     <lastmod>2021-07-21T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/tod-makery/</loc>
+    <loc>/tags/tod-makery/</loc>
     <lastmod>2021-07-21T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/maker-space/</loc>
+    <loc>/tags/maker-space/</loc>
     <lastmod>2021-06-18T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/repair-cafe/</loc>
+    <loc>/tags/repair-cafe/</loc>
     <lastmod>2021-06-18T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/todmorden/</loc>
+    <loc>/tags/todmorden/</loc>
     <lastmod>2021-06-18T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/post/todmorden-makery/</loc>
+    <loc>/post/todmorden-makery/</loc>
     <lastmod>2021-06-18T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/post/buggy-battles/</loc>
+    <loc>/post/buggy-battles/</loc>
     <lastmod>2021-01-29T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/show/</loc>
+    <loc>/tags/show/</loc>
     <lastmod>2021-01-29T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/post/50_million_tonnes_video/</loc>
+    <loc>/post/50_million_tonnes_video/</loc>
     <lastmod>2020-11-16T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/pics-vids/</loc>
+    <loc>/tags/pics-vids/</loc>
     <lastmod>2020-11-16T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/ban/</loc>
+    <loc>/tags/ban/</loc>
     <lastmod>2020-10-21T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/links/basel/</loc>
+    <loc>/links/basel/</loc>
     <lastmod>2020-10-21T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/circular-economy/</loc>
+    <loc>/tags/circular-economy/</loc>
     <lastmod>2020-10-21T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/e-waste/</loc>
+    <loc>/tags/e-waste/</loc>
     <lastmod>2020-10-21T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/health/</loc>
+    <loc>/tags/health/</loc>
     <lastmod>2020-10-21T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/link/</loc>
+    <loc>/tags/link/</loc>
     <lastmod>2020-10-21T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/who/</loc>
+    <loc>/tags/who/</loc>
     <lastmod>2020-10-21T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/links/who/</loc>
+    <loc>/links/who/</loc>
     <lastmod>2020-10-21T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/post/50_million_tonnes_stage_show/</loc>
+    <loc>/post/50_million_tonnes_stage_show/</loc>
     <lastmod>2020-10-08T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/making-change/</loc>
+    <loc>/tags/making-change/</loc>
     <lastmod>2020-07-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/post/making_change_project_update/</loc>
+    <loc>/post/making_change_project_update/</loc>
     <lastmod>2020-07-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/report/</loc>
+    <loc>/tags/report/</loc>
     <lastmod>2020-07-05T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/links/circulareconomy_ga/</loc>
+    <loc>/links/circulareconomy_ga/</loc>
     <lastmod>2020-07-05T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/global-ewaste/</loc>
+    <loc>/tags/global-ewaste/</loc>
     <lastmod>2020-07-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/links/globalewaste/</loc>
+    <loc>/links/globalewaste/</loc>
     <lastmod>2020-07-03T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/post/waste-awareness-overview/</loc>
+    <loc>/post/waste-awareness-overview/</loc>
     <lastmod>2020-05-10T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/gallery/</loc>
+    <loc>/tags/gallery/</loc>
     <lastmod>2020-02-23T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/post/repair_cafe_feb_2020_photos/</loc>
+    <loc>/post/repair_cafe_feb_2020_photos/</loc>
     <lastmod>2020-02-23T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/restart/</loc>
+    <loc>/tags/restart/</loc>
     <lastmod>2019-10-26T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/links/restart/</loc>
+    <loc>/links/restart/</loc>
     <lastmod>2019-10-26T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/post/repair_cafe_nov_2019_photos/</loc>
+    <loc>/post/repair_cafe_nov_2019_photos/</loc>
     <lastmod>2019-10-23T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/events/</loc>
+    <loc>/tags/events/</loc>
     <lastmod>2019-10-06T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/post/repair_cafe-oct2020/</loc>
+    <loc>/post/repair_cafe-oct2020/</loc>
     <lastmod>2019-10-06T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/post/repaircafe_nov_2019/</loc>
+    <loc>/post/repaircafe_nov_2019/</loc>
     <lastmod>2019-10-06T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/post/making_change_project/</loc>
+    <loc>/post/making_change_project/</loc>
     <lastmod>2019-05-10T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/example/</loc>
+    <loc>/tags/example/</loc>
     <lastmod>2019-02-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/markdown/</loc>
+    <loc>/tags/markdown/</loc>
     <lastmod>2019-02-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/sample-templates/</loc>
+    <loc>/sample-templates/</loc>
     <lastmod>2019-02-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/sample-templates/1_template/</loc>
+    <loc>/sample-templates/1_template/</loc>
     <lastmod>2019-02-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/photoswipe/</loc>
+    <loc>/tags/photoswipe/</loc>
     <lastmod>2017-03-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/sample-templates/2017-03-20-photoswipe-gallery-sample/</loc>
+    <loc>/sample-templates/2017-03-20-photoswipe-gallery-sample/</loc>
     <lastmod>2017-03-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/sample-templates/2017-03-07-bigimg-sample/</loc>
+    <loc>/sample-templates/2017-03-07-bigimg-sample/</loc>
     <lastmod>2017-03-07T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/tags/bigimg/</loc>
+    <loc>/tags/bigimg/</loc>
     <lastmod>2017-03-07T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/bundles/</loc>
+    <loc>/bundles/</loc>
     <lastmod>2015-02-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/bundles/my-bundle-test/</loc>
+    <loc>/bundles/my-bundle-test/</loc>
     <lastmod>2015-02-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/sample-templates/2015-02-20-test-markdown/</loc>
+    <loc>/sample-templates/2015-02-20-test-markdown/</loc>
     <lastmod>2015-02-20T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>//localhost:1313/drafts/draft_mick_bio/</loc>
+    <loc>/drafts/draft_mick_bio/</loc>
   </url><url>
-    <loc>//localhost:1313/drafts/jamlab_plan_cleaned/</loc>
+    <loc>/drafts/jamlab_plan_cleaned/</loc>
   </url><url>
-    <loc>//localhost:1313/drafts/jamlab_plan_refined_v2/</loc>
+    <loc>/drafts/jamlab_plan_refined_v2/</loc>
   </url><url>
-    <loc>//localhost:1313/drafts/jamlab_plan_rewritten/</loc>
+    <loc>/drafts/jamlab_plan_rewritten/</loc>
   </url><url>
-    <loc>//localhost:1313/page/about/</loc>
+    <loc>/page/about/</loc>
   </url><url>
-    <loc>//localhost:1313/categories/</loc>
+    <loc>/categories/</loc>
   </url><url>
-    <loc>//localhost:1313/drafts/</loc>
+    <loc>/drafts/</loc>
   </url><url>
-    <loc>//localhost:1313/page/jamm-labs/</loc>
+    <loc>/page/jamm-labs/</loc>
   </url><url>
-    <loc>//localhost:1313/page/jamlabs_families/</loc>
+    <loc>/page/jamlabs_families/</loc>
   </url><url>
-    <loc>//localhost:1313/page/projects/</loc>
+    <loc>/page/projects/</loc>
   </url><url>
-    <loc>//localhost:1313/page/services/</loc>
+    <loc>/page/services/</loc>
   </url><url>
-    <loc>//localhost:1313/page/ventures/</loc>
+    <loc>/page/ventures/</loc>
   </url><url>
-    <loc>//localhost:1313/page/people/</loc>
+    <loc>/page/people/</loc>
   </url><url>
-    <loc>//localhost:1313/page/strawberry-tarts/</loc>
+    <loc>/page/strawberry-tarts/</loc>
   </url><url>
-    <loc>//localhost:1313/ewaste/</loc>
+    <loc>/ewaste/</loc>
   </url><url>
-    <loc>//localhost:1313/page/unmaking/</loc>
+    <loc>/page/unmaking/</loc>
   </url><url>
-    <loc>//localhost:1313/unmaking/</loc>
+    <loc>/unmaking/</loc>
   </url><url>
-    <loc>//localhost:1313/page/workshops/</loc>
+    <loc>/page/workshops/</loc>
   </url>
 </urlset>
