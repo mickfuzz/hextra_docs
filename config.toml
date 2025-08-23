@@ -113,7 +113,7 @@ homeTitle = "Scavenger Labs" # Set a different text for the header on the home p
 
 [[menu.main]]
         name = "About Us"
-        url = "page/about/"
+        url = "/page/about/"
         weight = 1
 
 [[menu.main]]
@@ -125,31 +125,31 @@ homeTitle = "Scavenger Labs" # Set a different text for the header on the home p
             identifier = "ventures"
             name = "Ventures"
             weight = 2
-            url = "page/ventures/"
+            url = "/page/ventures/"
 
-    [[menu.main]]
-            parent = "ventures"
-            name = "Noisy Toys"
-            url = "page/ventures/#noisytoys"
-            weight = 1
+    # [[menu.main]]
+    #         parent = "ventures"
+    #         name = "Noisy Toys"
+    #         url = "page/ventures/#noisytoys"
+    #         weight = 1
+    #
+    # [[menu.main]]
+    #         parent = "ventures"
+    #         name = "Tod Makery"
+    #         url = "page/ventures/#makery"
+    #         weight = 2
+    #
+    # [[menu.main]]
+    #         parent = "ventures"
+    #         name = "JAMM Labs"
+    #         url = "page/jamm-labs"
+    #         weight = 1
 
-    [[menu.main]]
-            parent = "ventures"
-            name = "Tod Makery"
-            url = "page/ventures/#makery"
-            weight = 2
-
-    [[menu.main]]
-            parent = "ventures"
-            name = "JAMM Labs"
-            url = "page/jamm-labs"
-            weight = 1
-
-    [[menu.main]]
-            parent = "ventures"
-            name = "FLOSS Manuals"
-            url = "page/ventures/#flossmanuals"
-            weight = 4
+    # [[menu.main]]
+    #         parent = "ventures"
+    #         name = "FLOSS Manuals"
+    #         url = "page/ventures/#flossmanuals"
+    #         weight = 4
 
 [[menu.main]]
         identifier = "projects"
@@ -163,34 +163,34 @@ homeTitle = "Scavenger Labs" # Set a different text for the header on the home p
     #     weight = 1
 
 
-    [[menu.main]]
-        parent = "projects"
-        name = "Unmaking"
-        url = "unmaking"
-        weight = 1
+    # [[menu.main]]
+    #     parent = "projects"
+    #     name = "Unmaking"
+    #     url = "unmaking"
+    #     weight = 1
     # [[menu.main]]
     #     parent = "projects"
     #     name = "Waste Awareness"
     #     url = "tags/waste"
     #     weight = 1
 
-    [[menu.main]]
-          parent = "projects"
-          name = "Active Projects"
-          url = "page/projects/#active"
-          weight = 1
-    [[menu.main]]
-          parent = "projects"
-          name = "In Development"
-          url = "page/projects/#dev"
-          weight = 1
-
-
-    [[menu.main]]
-        parent = "projects"
-        name = "Making Change"
-        url = "post/making_of_family_fixit_campaign"
-        weight = 2
+    # [[menu.main]]
+    #       parent = "projects"
+    #       name = "Active Projects"
+    #       url = "page/projects/#active"
+    #       weight = 1
+    # [[menu.main]]
+    #       parent = "projects"
+    #       name = "In Development"
+    #       url = "page/projects/#dev"
+    #       weight = 1
+    #
+    #
+    # [[menu.main]]
+    #     parent = "projects"
+    #     name = "Making Change"
+    #     url = "post/making_of_family_fixit_campaign"
+    #     weight = 2
 
 # [[menu.main]]
 #         identifier = "workshops"
@@ -223,60 +223,60 @@ homeTitle = "Scavenger Labs" # Set a different text for the header on the home p
     identifier = "services"
     name = "Services"
     weight = 6
+    #
+    # [[menu.main]]
+    #     parent = "services"
+    #     name = "Research"
+    #     url = "page/services/#research_partnerships"
+    #     weight = 1
+    # [[menu.main]]
+    #     parent = "services"
+    #     name = "OER Production"
+    #     url = "page/services/#oer_production"
+    #     weight = 2
+    # [[menu.main]]
+    #     parent = "services"
+    #     name = "Outreach"
+    #     url = "page/services/#outreach"
+    #     weight = 2
+    # [[menu.main]]
+    #     parent = "services"
+    #     name = "Faciliation"
+    #     url = "page/services/#facilitation"
+    #     weight = 2
 
-    [[menu.main]]
-        parent = "services"
-        name = "Research"
-        url = "page/services/#research_partnerships"
-        weight = 1
-    [[menu.main]]
-        parent = "services"
-        name = "OER Production"
-        url = "page/services/#oer_production"
-        weight = 2
-    [[menu.main]]
-        parent = "services"
-        name = "Outreach"
-        url = "page/services/#outreach"
-        weight = 2
-    [[menu.main]]
-        parent = "services"
-        name = "Faciliation"
-        url = "page/services/#facilitation"
-        weight = 2
-
-
-[[menu.main]]
-    identifier = "themes"
-    name = "Themes"
-    weight = 7
-
-[[menu.main]]
-    parent = "themes"
-    name = "Wellbeing"
-    url = "tags/wellbeing"
-    weight = 1
-
-[[menu.main]]
-    parent = "themes"
-    name = "Media Literacy"
-    url = "tags/media_literacy"
-    weight = 2
-
-[[menu.main]]
-    parent = "themes"
-    name = "Family Learning"
-    url = "tags/family"
-    weight = 3
-
-[[menu.main]]
-    parent = "themes"
-    name = "Waste Awareness"
-    url = "tags/waste"
-    weight = 5
-
-[[menu.main]]
-    parent = "themes"
-    name = "Neurodiversity & Inclusion"
-    url = "tags/inclusion"
-    weight = 5
+#
+# [[menu.main]]
+#     identifier = "themes"
+#     name = "Themes"
+#     weight = 7
+#
+# [[menu.main]]
+#     parent = "themes"
+#     name = "Wellbeing"
+#     url = "tags/wellbeing"
+#     weight = 1
+#
+# [[menu.main]]
+#     parent = "themes"
+#     name = "Media Literacy"
+#     url = "tags/media_literacy"
+#     weight = 2
+#
+# [[menu.main]]
+#     parent = "themes"
+#     name = "Family Learning"
+#     url = "tags/family"
+#     weight = 3
+#
+# [[menu.main]]
+#     parent = "themes"
+#     name = "Waste Awareness"
+#     url = "tags/waste"
+#     weight = 5
+#
+# [[menu.main]]
+#     parent = "themes"
+#     name = "Neurodiversity & Inclusion"
+#     url = "tags/inclusion"
+#     weight = 5
