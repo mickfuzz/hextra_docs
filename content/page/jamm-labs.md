@@ -91,8 +91,6 @@ Find out about other project on our [projects page](/page/projects)
 
 <!-- - **Unmaking and Junk Making:** Take apart household and media devices to find out how they tick. Use the parts to create junk robots and jewellery and then bring them to life. -->
 
-
-
 <!-- - Noisy Toys Scavenger boxes workshop.   [Link to online information about workshop][3740e8ed]
 
   [3740e8ed]: https://noisytoys.org/what-we-do/workshops/ "Link to online information about workshop" -->
