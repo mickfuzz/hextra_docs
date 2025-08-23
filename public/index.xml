@@ -2,28 +2,28 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Scavenger Labs</title>
-    <link>https://scavengerlabs.org/</link>
+    <link>https://flossmanuals.gitlab.io/slabweb-ci/</link>
     <description>Recent content on Scavenger Labs</description>
     <generator>Hugo -- gohugo.io</generator>
     <managingEditor>admin@scavengerlabs.org.uk (Scavengerlabs)</managingEditor>
     <webMaster>admin@scavengerlabs.org.uk (Scavengerlabs)</webMaster>
-    <lastBuildDate>Wed, 25 Jun 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://scavengerlabs.org/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 25 Jun 2025 00:00:00 +0000</lastBuildDate><atom:link href="https://flossmanuals.gitlab.io/slabweb-ci/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Jam Lab Business Plan</title>
-      <link>https://scavengerlabs.org/page/jamm-labs_plan/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/page/jamm-labs_plan/</link>
       <pubDate>Wed, 25 Jun 2025 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/page/jamm-labs_plan/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/page/jamm-labs_plan/</guid>
       <description>Jam Lab Business Plan (Integrated Draft v4) Overview JAMM Labs is a collaborative initiative creates open educational resources (OER) for project-based media and technology learning. It supports research and development processes in collaboration with community and academic partners.
 Jam Lab builds on the exploratory work of Noisy Toys and The Makery, and focuses on low-cost, low-impact digital technologies used in expressive, playful, and community-based ways. Activities take place both in mobile formats and at local centres (currently in Todmorden and Hebden Bridge), supported by volunteers and local educators.</description>
     </item>
     
     <item>
       <title>Scavenger Labs Update 2025</title>
-      <link>https://scavengerlabs.org/post/update_2025/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/post/update_2025/</link>
       <pubDate>Fri, 13 Aug 2021 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/post/update_2025/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/post/update_2025/</guid>
       <description>Scavenger Labs Update The Scavenger Labs website hasn&amp;rsquo;t been updated for some time.
 The Makery and Noisy Toys Project have been taking up most of our time. Also Mick has been doing PhD on Family Game Making due for completion in November 2025.
 But check out the rough notes below on more plans for late 2025 and 2026.
@@ -32,11 +32,11 @@ dJam Labs - a scavengerlabs project - Draft Planning Text Only - not for distrib
     
     <item>
       <title>The Science Lab &amp; Game Making</title>
-      <link>https://scavengerlabs.org/post/home_ed_2021/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/post/home_ed_2021/</link>
       <pubDate>Fri, 13 Aug 2021 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/post/home_ed_2021/</guid>
-      <description>&lt;p&gt;&lt;img src=&#34;https://scavengerlabs.org/post/images/workshop_promo/game_making_2.jpg&#34; alt=&#34; Game Making&#34;&gt;&lt;/p&gt;
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/post/home_ed_2021/</guid>
+      <description>&lt;p&gt;&lt;img src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/workshop_promo/game_making_2.jpg&#34; alt=&#34; Game Making&#34;&gt;&lt;/p&gt;
 &lt;h3 id=&#34;home-education-workshops-starting-november-2021&#34;&gt;Home Education Workshops starting November 2021&lt;/h3&gt;
 &lt;p&gt;Scavenger Labs are offering a two partner workshops in our new education centre called &lt;a href=&#34;http://todmordenmakery.org.uk&#34;&gt;Todmorden Makery&lt;/a&gt;. The focus of both of these workshops is hands ons, inclusive and engaging approach to science and technology.&lt;/p&gt;
 &lt;ul&gt;
@@ -47,15 +47,15 @@ dJam Labs - a scavengerlabs project - Draft Planning Text Only - not for distrib
 &lt;li&gt;Mondays 12.00 - 13.45 - Making and Coding (Game Making) - Making games together as a fantastic and fun way to learn real computer coding practices and hands-on making skills&lt;/li&gt;
 &lt;li&gt;Mondays 14.30 - 15.45 - The Science Lab -A series of introductory science workshops exploring key concepts in biology, chemistry and physics in a safe, fun and inclusive environment&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;button type=&#34;button&#34; onclick=&#34;location.href=&#39;https://scavengerlabs.org/post/home_ed_2021#how-to-book-on&#39;&#34; id=&#34;meeting&#34;&gt;Book a Home Ed Workshop&lt;/button&gt;&lt;/p&gt;</description>
+&lt;p&gt;&lt;button type=&#34;button&#34; onclick=&#34;location.href=&#39;https://flossmanuals.gitlab.io/slabweb-ci/post/home_ed_2021#how-to-book-on&#39;&#34; id=&#34;meeting&#34;&gt;Book a Home Ed Workshop&lt;/button&gt;&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>Making the Family Fixit Campaign</title>
-      <link>https://scavengerlabs.org/post/making_of_family_fixit_campaign/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/post/making_of_family_fixit_campaign/</link>
       <pubDate>Tue, 10 Aug 2021 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/post/making_of_family_fixit_campaign/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/post/making_of_family_fixit_campaign/</guid>
       <description>&lt;p&gt;Making the Family Fixit Campaign with Ferney Lee School. A group of campaigners, artists and educators came together with the schoolchildren and staff at the school to create an environmental campaign to reduce waste.&lt;/p&gt;
 &lt;p&gt;This report describes what we did and what was valuable about the processes we used. It is aimed at other educators who may want to take inspiration from our activities and perhaps reuse them in their own way. The report covers the three main phases of the project&lt;/p&gt;
 &lt;ul&gt;
@@ -63,17 +63,17 @@ dJam Labs - a scavengerlabs project - Draft Planning Text Only - not for distrib
 &lt;li&gt;Phase Two-  Social Action workshops to create a campaign&lt;/li&gt;
 &lt;li&gt;Phase Three - Communicating the Campaign&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;img src=&#34;https://scavengerlabs.org/post/images/campaign/campaign_slide_5.jpg&#34; alt=&#34;campaign check list&#34;&gt;
+&lt;p&gt;&lt;img src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/campaign/campaign_slide_5.jpg&#34; alt=&#34;campaign check list&#34;&gt;
 &lt;em&gt;Caption - campaign check list&lt;/em&gt;&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>Family Fixit Campaign</title>
-      <link>https://scavengerlabs.org/post/family_fixit_campaign/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/post/family_fixit_campaign/</link>
       <pubDate>Wed, 21 Jul 2021 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/post/family_fixit_campaign/</guid>
-      <description>&lt;p&gt;&lt;img src=&#34;https://scavengerlabs.org/post/images/campaign/campaign_slide_test.jpg&#34; alt=&#34;campaign summary &#34;&gt;&lt;/p&gt;
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/post/family_fixit_campaign/</guid>
+      <description>&lt;p&gt;&lt;img src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/campaign/campaign_slide_test.jpg&#34; alt=&#34;campaign summary &#34;&gt;&lt;/p&gt;
 &lt;h2 id=&#34;about-this-campaign&#34;&gt;About this Campaign&lt;/h2&gt;
 &lt;p&gt;This campaign was created by Year 6 students at Ferney Lee Primary School in the Summer of 2021. The aim was to reduce waste. Later in this report you can find our more about how it came to life. This report covers the following:&lt;/p&gt;
 &lt;ul&gt;
@@ -85,11 +85,11 @@ dJam Labs - a scavengerlabs project - Draft Planning Text Only - not for distrib
     
     <item>
       <title>Todmorden Makery - a new maker space project</title>
-      <link>https://scavengerlabs.org/post/todmorden-makery/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/post/todmorden-makery/</link>
       <pubDate>Fri, 18 Jun 2021 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/post/todmorden-makery/</guid>
-      <description>&lt;p&gt;&lt;img src=&#34;https://scavengerlabs.org/post/images/bike_repair.png&#34; alt=&#34;Image of the first Repair Cafe at the new Todmorden Makery workshop&#34;&gt;&lt;/p&gt;
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/post/todmorden-makery/</guid>
+      <description>&lt;p&gt;&lt;img src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/bike_repair.png&#34; alt=&#34;Image of the first Repair Cafe at the new Todmorden Makery workshop&#34;&gt;&lt;/p&gt;
 &lt;h4 id=&#34;press-release--for-immediate-release&#34;&gt;Press Release – For immediate Release&lt;/h4&gt;
 &lt;h2 id=&#34;todmorden-makery-a-big-thank-you-to-todmorden&#34;&gt;Todmorden Makery A Big Thank You to Todmorden&lt;/h2&gt;
 &lt;p&gt;&lt;em&gt;We have been awarded Town Council grant funding to establish&lt;/em&gt; &lt;em&gt;a community workshop located in Todmorden Community College.&lt;/em&gt;&lt;/p&gt;
@@ -102,19 +102,19 @@ dJam Labs - a scavengerlabs project - Draft Planning Text Only - not for distrib
     
     <item>
       <title>Buggy Battles</title>
-      <link>https://scavengerlabs.org/post/buggy-battles/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/post/buggy-battles/</link>
       <pubDate>Fri, 29 Jan 2021 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/post/buggy-battles/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/post/buggy-battles/</guid>
       <description>Date TBC Buggy Battles is now full but please contact - steve (at) noisytoys (dot) org - if you would like to take part in futures rounds. This will be the first of what we hope will become a regular event. Buggies built from recycled materials and controlled by portable programmable devices will battle and race against each other. All participants will get experience at coding and Making and together we can start to build more intelligent, complex and brutal buggies for the next round.</description>
     </item>
     
     <item>
       <title>50 Million Tonnes Video</title>
-      <link>https://scavengerlabs.org/post/50_million_tonnes_video/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/post/50_million_tonnes_video/</link>
       <pubDate>Mon, 16 Nov 2020 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/post/50_million_tonnes_video/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/post/50_million_tonnes_video/</guid>
       <description>Watch us smashing up a printer and disecting a flashing trainer to find out more about e-waste HERE on the Bradford Science and Media Museum youtube.
 50 Million Tonnes …of electronic waste was produced last year. More than ever before, more every year. We buy more, it breaks more quickly, and more of it piles up in the poorest parts of the world.
 In this film we learn the way of the Scavenger: all this e-waste is free stuff that we can learn to hack and use for our own inventions.</description>
@@ -122,30 +122,30 @@ In this film we learn the way of the Scavenger: all this e-waste is free stuff t
     
     <item>
       <title>Basel Action Network &#39;Holes in the Circular Economy&#39;</title>
-      <link>https://scavengerlabs.org/links/basel/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/links/basel/</link>
       <pubDate>Wed, 21 Oct 2020 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/links/basel/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/links/basel/</guid>
       <description>Report on how GPS trackers hidden in e-waste reveal a fascinating story of illegal &amp;lsquo;recycling&amp;rsquo; from rich countries including the UK. Read the report here
 Also have a look at the BAN website: https://www.ban.org/</description>
     </item>
     
     <item>
       <title>World Health Organisation, e-waste and health of children</title>
-      <link>https://scavengerlabs.org/links/who/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/links/who/</link>
       <pubDate>Wed, 21 Oct 2020 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/links/who/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/links/who/</guid>
       <description>Raising awareness on e-waste and children&amp;rsquo;s health</description>
     </item>
     
     <item>
       <title>50 Million Tonnes</title>
-      <link>https://scavengerlabs.org/post/50_million_tonnes_stage_show/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/post/50_million_tonnes_stage_show/</link>
       <pubDate>Thu, 08 Oct 2020 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/post/50_million_tonnes_stage_show/</guid>
-      <description>&lt;p&gt;&lt;img src=&#34;https://scavengerlabs.org/post/images/50-million-tonnes.jpg&#34; alt=&#34;Show&#34;&gt;&lt;/p&gt;
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/post/50_million_tonnes_stage_show/</guid>
+      <description>&lt;p&gt;&lt;img src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/50-million-tonnes.jpg&#34; alt=&#34;Show&#34;&gt;&lt;/p&gt;
 &lt;h3 id=&#34;date-26-27-28-october---11am-1pm-230pm&#34;&gt;Date: 26, 27, 28 October - 11am, 1pm, 2.30pm&lt;/h3&gt;
 &lt;h3 id=&#34;free-but-booking-essential&#34;&gt;Free, but booking essential&lt;/h3&gt;
 &lt;h3 id=&#34;family-bubbles-can-sit-together&#34;&gt;Family bubbles can sit together.&lt;/h3&gt;
@@ -153,17 +153,17 @@ Also have a look at the BAN website: https://www.ban.org/</description>
 &lt;h3 id=&#34;50-million-tonnes&#34;&gt;50 Million Tonnes&lt;/h3&gt;
 &lt;p&gt;…of electronic waste was produced last year. More than ever before, more every year. We buy more, it breaks more quickly, and more of it piles up in the poorest parts of the world.&lt;/p&gt;
 &lt;p&gt;Will technology destroy our planet or could it give us the solutions we need?  -&lt;/p&gt;
-&lt;p&gt;&lt;img src=&#34;https://scavengerlabs.org/post/images/sm_500m.png&#34; alt=&#34;Show at Bradford Science and Media Museum&#34;&gt;&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/sm_500m.png&#34; alt=&#34;Show at Bradford Science and Media Museum&#34;&gt;&lt;/p&gt;
 &lt;p&gt;In this show we learn the way of the Scavenger: all this e-waste is free stuff that we can learn to hack and use for our own inventions. We can learn how the technology works, about where the materials come from and where the waste goes to and what we can do to help the situation.  Just maybe we can figure out what are we supposed to do with that drawer full of dead tech that we all have at home.&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>Making Change Project Todmorden - Delayed</title>
-      <link>https://scavengerlabs.org/post/making_change_project_update/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/post/making_change_project_update/</link>
       <pubDate>Tue, 28 Jul 2020 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/post/making_change_project_update/</guid>
-      <description>&lt;p&gt;&lt;img src=&#34;https://scavengerlabs.org/post/images/makingchange1.jpg&#34; alt=&#34;Show&#34;&gt;&lt;/p&gt;
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/post/making_change_project_update/</guid>
+      <description>&lt;p&gt;&lt;img src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/makingchange1.jpg&#34; alt=&#34;Show&#34;&gt;&lt;/p&gt;
 &lt;h2 id=&#34;span-classc16update-on-iwill--making-change-project-span&#34;&gt;&lt;span class=&#34;c16&#34;&gt;Update on #iwill / Making Change Project &lt;/span&gt;&lt;/h2&gt;
 &lt;p&gt;Due to issues of restricted access to schools in 2020 this project will now run in a similar way in 2021.&lt;/p&gt;
 &lt;h2 id=&#34;span-classc16about-iwill--making-change-project-span&#34;&gt;&lt;span class=&#34;c16&#34;&gt;About #iwill / Making Change Project &lt;/span&gt;&lt;/h2&gt;
@@ -173,32 +173,32 @@ Also have a look at the BAN website: https://www.ban.org/</description>
     
     <item>
       <title>Report from Green Alliance on Circular Economy</title>
-      <link>https://scavengerlabs.org/links/circulareconomy_ga/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/links/circulareconomy_ga/</link>
       <pubDate>Sun, 05 Jul 2020 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/links/circulareconomy_ga/</guid>
-      <description>&lt;p&gt;&lt;a href=&#34;https://www.green-alliance.org.uk/resources/Building_a_circular_economy.pdf&#34;&gt;&lt;img src=&#34;https://scavengerlabs.org/links/images/circular_economy_pdf.jpg&#34; alt=&#34;Report from Green Alliance on Circular Economy&#34;&gt;&lt;/a&gt;&lt;/p&gt;
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/links/circulareconomy_ga/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://www.green-alliance.org.uk/resources/Building_a_circular_economy.pdf&#34;&gt;&lt;img src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/links/images/circular_economy_pdf.jpg&#34; alt=&#34;Report from Green Alliance on Circular Economy&#34;&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&#34;https://www.green-alliance.org.uk/resources/Building_a_circular_economy.pdf&#34;&gt;Report from Green Alliance on Circular Economy&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>The Global E-waste Monitor 2020</title>
-      <link>https://scavengerlabs.org/links/globalewaste/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/links/globalewaste/</link>
       <pubDate>Fri, 03 Jul 2020 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/links/globalewaste/</guid>
-      <description>&lt;p&gt;&lt;a href=&#34;https://globalewaste.org/publications/&#34;&gt;&lt;img src=&#34;https://scavengerlabs.org/links/images/globalewaste.png&#34; alt=&#34;Global Ewaste Report&#34;&gt;&lt;/a&gt;&lt;/p&gt;
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/links/globalewaste/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://globalewaste.org/publications/&#34;&gt;&lt;img src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/links/images/globalewaste.png&#34; alt=&#34;Global Ewaste Report&#34;&gt;&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&#34;https://globalewaste.org/publications/&#34;&gt;The Global E-waste Monitor 2020 Quantities, flows and the circular economy potential&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href=&#34;https://www.theverge.com/21309776/record-amount-ewaste-2019-global-report-environment-health&#34;&gt;Article in the Verge&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>Waste Awareness Project</title>
-      <link>https://scavengerlabs.org/post/waste-awareness-overview/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/post/waste-awareness-overview/</link>
       <pubDate>Sun, 10 May 2020 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/post/waste-awareness-overview/</guid>
-      <description>&lt;p&gt;&lt;img src=&#34;https://scavengerlabs.org/links/images/ewaste_china_verge.jpg&#34; alt=&#34;Show&#34;&gt;&lt;/p&gt;
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/post/waste-awareness-overview/</guid>
+      <description>&lt;p&gt;&lt;img src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/links/images/ewaste_china_verge.jpg&#34; alt=&#34;Show&#34;&gt;&lt;/p&gt;
 &lt;p&gt;An estimated 54 million tons of electronic waste are produced annually and we hope to draw people’s attention to this issue, as well as to the consequences of obtaining the materials (including conflict minerals) and disposing of the waste after a very short life-span of usability.&lt;/p&gt;
 &lt;p&gt;Young people are very receptive to this message as it is often young people in developing countries who are involved in the mining and the waste processing, working in difficult and dangerous circumstances.
 Young people in rich countries like the UK are subjected to intensive marketing to obtain the latest electronic gadgets and games, which contain more and more sophisticated surveillance tools to profile their user’s lives, and are designed to produce habit-forming behaviour in even very young users. Yet we have less and less control over -or understanding of- the workings of our technology. Often, the technology seems to control the user now, instead of the other way around.&lt;/p&gt;</description>
@@ -206,10 +206,10 @@ Young people in rich countries like the UK are subjected to intensive marketing 
     
     <item>
       <title>Repair Cafe Feb 2020 Photos</title>
-      <link>https://scavengerlabs.org/post/repair_cafe_feb_2020_photos/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/post/repair_cafe_feb_2020_photos/</link>
       <pubDate>Sun, 23 Feb 2020 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/post/repair_cafe_feb_2020_photos/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/post/repair_cafe_feb_2020_photos/</guid>
       <description>&lt;p&gt;Photo Gallery of second repair cafe in Todmorden Feb 2020.&lt;/p&gt;
 
 
@@ -217,13 +217,13 @@ Young people in rich countries like the UK are subjected to intensive marketing 
 &lt;div class=&#34;gallery caption-position-bottom caption-effect-fade hover-effect-zoom hover-transition&#34; itemscope itemtype=&#34;http://schema.org/ImageGallery&#34;&gt;
 	  
   
-  &lt;link rel=&#34;stylesheet&#34; href=&#34;https://scavengerlabs.org/css/hugo-easy-gallery.css&#34; /&gt;
+  &lt;link rel=&#34;stylesheet&#34; href=&#34;https://flossmanuals.gitlab.io/slabweb-ci/css/hugo-easy-gallery.css&#34; /&gt;
   &lt;div class=&#34;box&#34; &gt;
     &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
       &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc2/IMG_5817.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5817.JPG&#34; /&gt;
+        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc2/IMG_5817.JPG&#34; /&gt;
       &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5817.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
+      &lt;a href=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc2/IMG_5817.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
     &lt;/figure&gt;
   &lt;/div&gt;
 
@@ -232,9 +232,9 @@ Young people in rich countries like the UK are subjected to intensive marketing 
   &lt;div class=&#34;box&#34; &gt;
     &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
       &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc2/IMG_5818.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5818.JPG&#34; /&gt;
+        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc2/IMG_5818.JPG&#34; /&gt;
       &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5818.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
+      &lt;a href=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc2/IMG_5818.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
     &lt;/figure&gt;
   &lt;/div&gt;
 
@@ -243,9 +243,9 @@ Young people in rich countries like the UK are subjected to intensive marketing 
   &lt;div class=&#34;box&#34; &gt;
     &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
       &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc2/IMG_5824.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5824.JPG&#34; /&gt;
+        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc2/IMG_5824.JPG&#34; /&gt;
       &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5824.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
+      &lt;a href=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc2/IMG_5824.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
     &lt;/figure&gt;
   &lt;/div&gt;
 
@@ -254,9 +254,9 @@ Young people in rich countries like the UK are subjected to intensive marketing 
   &lt;div class=&#34;box&#34; &gt;
     &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
       &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc2/IMG_5826.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5826.JPG&#34; /&gt;
+        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc2/IMG_5826.JPG&#34; /&gt;
       &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5826.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
+      &lt;a href=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc2/IMG_5826.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
     &lt;/figure&gt;
   &lt;/div&gt;
 
@@ -265,9 +265,9 @@ Young people in rich countries like the UK are subjected to intensive marketing 
   &lt;div class=&#34;box&#34; &gt;
     &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
       &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc2/IMG_5831.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5831.JPG&#34; /&gt;
+        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc2/IMG_5831.JPG&#34; /&gt;
       &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5831.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
+      &lt;a href=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc2/IMG_5831.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
     &lt;/figure&gt;
   &lt;/div&gt;
 
@@ -276,9 +276,9 @@ Young people in rich countries like the UK are subjected to intensive marketing 
   &lt;div class=&#34;box&#34; &gt;
     &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
       &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc2/IMG_5835.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5835.JPG&#34; /&gt;
+        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc2/IMG_5835.JPG&#34; /&gt;
       &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5835.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
+      &lt;a href=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc2/IMG_5835.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
     &lt;/figure&gt;
   &lt;/div&gt;
 
@@ -287,9 +287,9 @@ Young people in rich countries like the UK are subjected to intensive marketing 
   &lt;div class=&#34;box&#34; &gt;
     &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
       &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc2/IMG_5840.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5840.JPG&#34; /&gt;
+        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc2/IMG_5840.JPG&#34; /&gt;
       &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5840.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
+      &lt;a href=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc2/IMG_5840.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
     &lt;/figure&gt;
   &lt;/div&gt;
 
@@ -298,9 +298,9 @@ Young people in rich countries like the UK are subjected to intensive marketing 
   &lt;div class=&#34;box&#34; &gt;
     &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
       &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc2/IMG_5850.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5850.JPG&#34; /&gt;
+        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc2/IMG_5850.JPG&#34; /&gt;
       &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5850.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
+      &lt;a href=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc2/IMG_5850.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
     &lt;/figure&gt;
   &lt;/div&gt;
 
@@ -309,9 +309,9 @@ Young people in rich countries like the UK are subjected to intensive marketing 
   &lt;div class=&#34;box&#34; &gt;
     &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
       &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc2/IMG_5855.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5855.JPG&#34; /&gt;
+        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc2/IMG_5855.JPG&#34; /&gt;
       &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5855.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
+      &lt;a href=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc2/IMG_5855.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
     &lt;/figure&gt;
   &lt;/div&gt;
 
@@ -320,9 +320,9 @@ Young people in rich countries like the UK are subjected to intensive marketing 
   &lt;div class=&#34;box&#34; &gt;
     &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
       &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc2/IMG_5857.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5857.JPG&#34; /&gt;
+        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc2/IMG_5857.JPG&#34; /&gt;
       &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5857.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
+      &lt;a href=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc2/IMG_5857.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
     &lt;/figure&gt;
   &lt;/div&gt;
 
@@ -332,19 +332,19 @@ Young people in rich countries like the UK are subjected to intensive marketing 
     
     <item>
       <title>Restart Campaigns for Right to Repair</title>
-      <link>https://scavengerlabs.org/links/restart/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/links/restart/</link>
       <pubDate>Sat, 26 Oct 2019 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/links/restart/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/links/restart/</guid>
       <description>Restart campaigns for the Right to Repair</description>
     </item>
     
     <item>
       <title>Photo Gallery of first repair cafe in Todmorden</title>
-      <link>https://scavengerlabs.org/post/repair_cafe_nov_2019_photos/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/post/repair_cafe_nov_2019_photos/</link>
       <pubDate>Wed, 23 Oct 2019 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/post/repair_cafe_nov_2019_photos/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/post/repair_cafe_nov_2019_photos/</guid>
       <description>&lt;p&gt;Photo Gallery of first repair cafe in Todmorden 23rd Nov 2019.&lt;/p&gt;
 
 
@@ -352,13 +352,13 @@ Young people in rich countries like the UK are subjected to intensive marketing 
 &lt;div class=&#34;gallery caption-position-bottom caption-effect-fade hover-effect-zoom hover-transition&#34; itemscope itemtype=&#34;http://schema.org/ImageGallery&#34;&gt;
 	  
   
-  &lt;link rel=&#34;stylesheet&#34; href=&#34;https://scavengerlabs.org/css/hugo-easy-gallery.css&#34; /&gt;
+  &lt;link rel=&#34;stylesheet&#34; href=&#34;https://flossmanuals.gitlab.io/slabweb-ci/css/hugo-easy-gallery.css&#34; /&gt;
   &lt;div class=&#34;box&#34; &gt;
     &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
       &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc1/IMG_5714.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5714.JPG&#34; /&gt;
+        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc1/IMG_5714.JPG&#34; /&gt;
       &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5714.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
+      &lt;a href=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc1/IMG_5714.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
     &lt;/figure&gt;
   &lt;/div&gt;
 
@@ -367,9 +367,9 @@ Young people in rich countries like the UK are subjected to intensive marketing 
   &lt;div class=&#34;box&#34; &gt;
     &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
       &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc1/IMG_5715.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5715.JPG&#34; /&gt;
+        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc1/IMG_5715.JPG&#34; /&gt;
       &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5715.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
+      &lt;a href=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc1/IMG_5715.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
     &lt;/figure&gt;
   &lt;/div&gt;
 
@@ -378,9 +378,9 @@ Young people in rich countries like the UK are subjected to intensive marketing 
   &lt;div class=&#34;box&#34; &gt;
     &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
       &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc1/IMG_5721.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5721.JPG&#34; /&gt;
+        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc1/IMG_5721.JPG&#34; /&gt;
       &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5721.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
+      &lt;a href=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc1/IMG_5721.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
     &lt;/figure&gt;
   &lt;/div&gt;
 
@@ -389,9 +389,9 @@ Young people in rich countries like the UK are subjected to intensive marketing 
   &lt;div class=&#34;box&#34; &gt;
     &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
       &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc1/IMG_5724.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5724.JPG&#34; /&gt;
+        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc1/IMG_5724.JPG&#34; /&gt;
       &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5724.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
+      &lt;a href=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc1/IMG_5724.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
     &lt;/figure&gt;
   &lt;/div&gt;
 
@@ -400,9 +400,9 @@ Young people in rich countries like the UK are subjected to intensive marketing 
   &lt;div class=&#34;box&#34; &gt;
     &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
       &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc1/IMG_5727.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5727.JPG&#34; /&gt;
+        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc1/IMG_5727.JPG&#34; /&gt;
       &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5727.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
+      &lt;a href=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc1/IMG_5727.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
     &lt;/figure&gt;
   &lt;/div&gt;
 
@@ -411,9 +411,9 @@ Young people in rich countries like the UK are subjected to intensive marketing 
   &lt;div class=&#34;box&#34; &gt;
     &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
       &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc1/IMG_5731.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5731.JPG&#34; /&gt;
+        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc1/IMG_5731.JPG&#34; /&gt;
       &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5731.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
+      &lt;a href=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc1/IMG_5731.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
     &lt;/figure&gt;
   &lt;/div&gt;
 
@@ -422,9 +422,9 @@ Young people in rich countries like the UK are subjected to intensive marketing 
   &lt;div class=&#34;box&#34; &gt;
     &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
       &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc1/IMG_5732.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5732.JPG&#34; /&gt;
+        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc1/IMG_5732.JPG&#34; /&gt;
       &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5732.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
+      &lt;a href=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc1/IMG_5732.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
     &lt;/figure&gt;
   &lt;/div&gt;
 
@@ -433,9 +433,9 @@ Young people in rich countries like the UK are subjected to intensive marketing 
   &lt;div class=&#34;box&#34; &gt;
     &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
       &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc1/IMG_5737.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5737.JPG&#34; /&gt;
+        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc1/IMG_5737.JPG&#34; /&gt;
       &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5737.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
+      &lt;a href=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc1/IMG_5737.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
     &lt;/figure&gt;
   &lt;/div&gt;
 
@@ -444,9 +444,9 @@ Young people in rich countries like the UK are subjected to intensive marketing 
   &lt;div class=&#34;box&#34; &gt;
     &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
       &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc1/IMG_5741.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5741.JPG&#34; /&gt;
+        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc1/IMG_5741.JPG&#34; /&gt;
       &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5741.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
+      &lt;a href=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc1/IMG_5741.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
     &lt;/figure&gt;
   &lt;/div&gt;
 
@@ -455,9 +455,9 @@ Young people in rich countries like the UK are subjected to intensive marketing 
   &lt;div class=&#34;box&#34; &gt;
     &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
       &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc1/IMG_5743.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5743.JPG&#34; /&gt;
+        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc1/IMG_5743.JPG&#34; /&gt;
       &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5743.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
+      &lt;a href=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc1/IMG_5743.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
     &lt;/figure&gt;
   &lt;/div&gt;
 
@@ -466,9 +466,9 @@ Young people in rich countries like the UK are subjected to intensive marketing 
   &lt;div class=&#34;box&#34; &gt;
     &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
       &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc1/IMG_5747.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5747.JPG&#34; /&gt;
+        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc1/IMG_5747.JPG&#34; /&gt;
       &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5747.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
+      &lt;a href=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/todrc1/IMG_5747.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
     &lt;/figure&gt;
   &lt;/div&gt;
 
@@ -478,10 +478,10 @@ Young people in rich countries like the UK are subjected to intensive marketing 
     
     <item>
       <title>PR - Todmorden Repair Cafe</title>
-      <link>https://scavengerlabs.org/post/repair_cafe-oct2020/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/post/repair_cafe-oct2020/</link>
       <pubDate>Sun, 06 Oct 2019 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/post/repair_cafe-oct2020/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/post/repair_cafe-oct2020/</guid>
       <description>&lt;h2 id=&#34;span-classc1todmorden-repair-cafe-span&#34;&gt;&lt;span class=&#34;c1&#34;&gt;Todmorden Repair Cafe &lt;/span&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;span class=&#34;c7 c12&#34;&gt;3rd Oct 2020 - 12.00 - 15.45&lt;/span&gt;&lt;/p&gt;
 &lt;p&gt;&lt;span class=&#34;c7 c4&#34;&gt;Free Event at Todmorden Cricket Club.&lt;/span&gt;&lt;/p&gt;
@@ -493,10 +493,10 @@ Young people in rich countries like the UK are subjected to intensive marketing 
     
     <item>
       <title>PR - Todmorden Repair Cafe</title>
-      <link>https://scavengerlabs.org/post/repaircafe_nov_2019/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/post/repaircafe_nov_2019/</link>
       <pubDate>Sun, 06 Oct 2019 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/post/repaircafe_nov_2019/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/post/repaircafe_nov_2019/</guid>
       <description>&lt;h2 id=&#34;span-classc1todmorden-repair-cafe-span&#34;&gt;&lt;span class=&#34;c1&#34;&gt;Todmorden Repair Cafe &lt;/span&gt;&lt;/h2&gt;
 &lt;p&gt;&lt;span class=&#34;c7 c12&#34;&gt;23rd Nov - 12.00 - 16.00&lt;/span&gt;&lt;/p&gt;
 &lt;p&gt;&lt;span class=&#34;c7 c4&#34;&gt;Free Event at the Masonic Hall, White Hart Fold near Train Station.&lt;/span&gt;&lt;/p&gt;
@@ -508,11 +508,11 @@ Young people in rich countries like the UK are subjected to intensive marketing 
     
     <item>
       <title>Press Release Making Change Project Todmorden</title>
-      <link>https://scavengerlabs.org/post/making_change_project/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/post/making_change_project/</link>
       <pubDate>Fri, 10 May 2019 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/post/making_change_project/</guid>
-      <description>&lt;p&gt;&lt;img src=&#34;https://scavengerlabs.org/post/images/makingchange1.jpg&#34; alt=&#34;Show&#34;&gt;&lt;/p&gt;
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/post/making_change_project/</guid>
+      <description>&lt;p&gt;&lt;img src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/post/images/makingchange1.jpg&#34; alt=&#34;Show&#34;&gt;&lt;/p&gt;
 &lt;h1 id=&#34;span-classc16press-release-iwill--making-change-projectspan&#34;&gt;&lt;span class=&#34;c16&#34;&gt;Press Release #iwill / Making Change Project&lt;/span&gt;&lt;/h1&gt;
 &lt;p&gt;&lt;span&gt;Scavenger Labs are a new social enterprise concerned with environmental and science education. We are running a social action project in partnership with Todmorden High School and Todmorden Learning Centre to raise environmental awareness and promote positive behavioural change as part of the #iwill programme.&lt;/span&gt;&lt;span&gt;&lt;a href=&#34;https://www.google.com/url?q=https://www.iwill.org.uk/&amp;amp;sa=D&amp;amp;ust=1594393509882000&amp;amp;usg=AOvVaw3imKi-qnM3GL7uz3vjkO5d&#34;&gt; &lt;/a&gt;&lt;/span&gt;&lt;span class=&#34;c15&#34;&gt;&lt;a href=&#34;https://www.google.com/url?q=https://www.iwill.org.uk/&amp;amp;sa=D&amp;amp;ust=1594393509883000&amp;amp;usg=AOvVaw2OjW7nk_aTiO3rdi2EA3eX&#34;&gt;https://www.iwill.org.uk/&lt;/a&gt;&lt;/span&gt;&lt;/p&gt;
 &lt;p&gt;&lt;span class=&#34;c0&#34;&gt;Thanks to a grant from the Community Foundation for Calderdale we will work with young people and families from Todmorden High to create a campaign around waste and creative approaches to behaviour change.&lt;/span&gt;&lt;/p&gt;</description>
@@ -520,10 +520,10 @@ Young people in rich countries like the UK are subjected to intensive marketing 
     
     <item>
       <title>Test markdown</title>
-      <link>https://scavengerlabs.org/sample-templates/1_template/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/sample-templates/1_template/</link>
       <pubDate>Wed, 20 Feb 2019 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/sample-templates/1_template/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/sample-templates/1_template/</guid>
       <description>You can write regular markdown here and Hugo will automatically convert it to a nice webpage. I strongly encourage you to take 5 minutes to learn how to write in markdown - it&amp;rsquo;ll teach you how to transform regular text into bold/italics/headings/tables/etc.
 Here is some bold text
 Here is a secondary heading Here&amp;rsquo;s a useless table:
@@ -532,10 +532,10 @@ Number Next number Previous number Five Six Four Ten Eleven Nine Seven Eight Six
     
     <item>
       <title>Photoswipe Gallery Sample</title>
-      <link>https://scavengerlabs.org/sample-templates/2017-03-20-photoswipe-gallery-sample/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/sample-templates/2017-03-20-photoswipe-gallery-sample/</link>
       <pubDate>Mon, 20 Mar 2017 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/sample-templates/2017-03-20-photoswipe-gallery-sample/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/sample-templates/2017-03-20-photoswipe-gallery-sample/</guid>
       <description>&lt;p&gt;Beautiful Hugo adds a few custom shortcodes created by &lt;a href=&#34;https://www.liwen.id.au/heg/&#34;&gt;Li-Wen Yip&lt;/a&gt; and &lt;a href=&#34;https://github.com/GjjvdBurg/HugoPhotoSwipe&#34;&gt;Gert-Jan van den Berg&lt;/a&gt; for making galleries with &lt;a href=&#34;http://photoswipe.com&#34;&gt;PhotoSwipe&lt;/a&gt; .&lt;/p&gt;
 
 
@@ -543,13 +543,13 @@ Number Next number Previous number Five Six Four Ten Eleven Nine Seven Eight Six
 &lt;div class=&#34;gallery caption-position-bottom caption-effect-fade hover-effect-zoom hover-transition&#34; itemscope itemtype=&#34;http://schema.org/ImageGallery&#34;&gt;
 	  
   
-  &lt;link rel=&#34;stylesheet&#34; href=&#34;https://scavengerlabs.org/css/hugo-easy-gallery.css&#34; /&gt;
+  &lt;link rel=&#34;stylesheet&#34; href=&#34;https://flossmanuals.gitlab.io/slabweb-ci/css/hugo-easy-gallery.css&#34; /&gt;
   &lt;div class=&#34;box&#34; &gt;
     &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
       &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/img/hexagon-thumb.jpg&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/img/hexagon-thumb.jpg&#34; /&gt;
+        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/img/hexagon-thumb.jpg&#34; /&gt;
       &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/img/hexagon.jpg&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
+      &lt;a href=&#34;https://flossmanuals.gitlab.io/slabweb-ci/img/hexagon.jpg&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
     &lt;/figure&gt;
   &lt;/div&gt;
 
@@ -558,9 +558,9 @@ Number Next number Previous number Five Six Four Ten Eleven Nine Seven Eight Six
   &lt;div class=&#34;box&#34; &gt;
     &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
       &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/img/sphere-thumb.jpg&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/img/sphere-thumb.jpg&#34; alt=&#34;Sphere&#34;/&gt;
+        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/img/sphere-thumb.jpg&#34; alt=&#34;Sphere&#34;/&gt;
       &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/img/sphere.jpg&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
+      &lt;a href=&#34;https://flossmanuals.gitlab.io/slabweb-ci/img/sphere.jpg&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
         &lt;figcaption&gt;
             &lt;p&gt;Sphere&lt;/p&gt;
         &lt;/figcaption&gt;
@@ -572,9 +572,9 @@ Number Next number Previous number Five Six Four Ten Eleven Nine Seven Eight Six
   &lt;div class=&#34;box&#34; &gt;
     &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
       &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/img/triangle-thumb.jpg&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/img/triangle-thumb.jpg&#34; alt=&#34;This is a long comment about a triangle&#34;/&gt;
+        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/img/triangle-thumb.jpg&#34; alt=&#34;This is a long comment about a triangle&#34;/&gt;
       &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/img/triangle.jpg&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
+      &lt;a href=&#34;https://flossmanuals.gitlab.io/slabweb-ci/img/triangle.jpg&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
         &lt;figcaption&gt;
             &lt;p&gt;Triangle&lt;/p&gt;
         &lt;/figcaption&gt;
@@ -587,19 +587,19 @@ Number Next number Previous number Five Six Four Ten Eleven Nine Seven Eight Six
     
     <item>
       <title>Big Image Sample</title>
-      <link>https://scavengerlabs.org/sample-templates/2017-03-07-bigimg-sample/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/sample-templates/2017-03-07-bigimg-sample/</link>
       <pubDate>Tue, 07 Mar 2017 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/sample-templates/2017-03-07-bigimg-sample/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/sample-templates/2017-03-07-bigimg-sample/</guid>
       <description>&lt;p&gt;The image banners at the top of the page are refered to as &amp;ldquo;bigimg&amp;rdquo; in this theme. They are optional, and one more more can be specified. If more than one is specified, the images rotate every 10 seconds. In the front matter, bigimgs are specified using an array of hashes.&lt;/p&gt;</description>
     </item>
     
     <item>
       <title>Test markdown</title>
-      <link>https://scavengerlabs.org/bundles/my-bundle-test/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/bundles/my-bundle-test/</link>
       <pubDate>Fri, 20 Feb 2015 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/bundles/my-bundle-test/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/bundles/my-bundle-test/</guid>
       <description>You can write regular markdown here and Hugo will automatically convert it to a nice webpage. I strongly encourage you to take 5 minutes to learn how to write in markdown - it&amp;rsquo;ll teach you how to transform regular text into bold/italics/headings/tables/etc.
 Here is some bold text
 Here is a secondary heading Here&amp;rsquo;s a useless table:
@@ -608,10 +608,10 @@ Number Next number Previous number Five Six Four Ten Eleven Nine Seven Eight Six
     
     <item>
       <title>Test markdown</title>
-      <link>https://scavengerlabs.org/sample-templates/2015-02-20-test-markdown/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/sample-templates/2015-02-20-test-markdown/</link>
       <pubDate>Fri, 20 Feb 2015 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/sample-templates/2015-02-20-test-markdown/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/sample-templates/2015-02-20-test-markdown/</guid>
       <description>You can write regular markdown here and Hugo will automatically convert it to a nice webpage. I strongly encourage you to take 5 minutes to learn how to write in markdown - it&amp;rsquo;ll teach you how to transform regular text into bold/italics/headings/tables/etc.
 Here is some bold text
 Here is a secondary heading Here&amp;rsquo;s a useless table:
@@ -620,20 +620,20 @@ Number Next number Previous number Five Six Four Ten Eleven Nine Seven Eight Six
     
     <item>
       <title></title>
-      <link>https://scavengerlabs.org/drafts/draft_mick_bio/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/drafts/draft_mick_bio/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/drafts/draft_mick_bio/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/drafts/draft_mick_bio/</guid>
       <description>Mick Chesterman My current passion is teaching and researching diverse forms of digital and physical making. This involves digital game making and building arcade machines, physical computing and anything to do with the web and media making. Whenever possible I&amp;rsquo;ll bring in elements of play, social justice and thinking in systems.
 My PhD in Education (ESRI) at Manchester Met is focused on game making with families. Game Design Patterns have jumped out of my research as an area of interest.</description>
     </item>
     
     <item>
       <title></title>
-      <link>https://scavengerlabs.org/drafts/jamlab_plan_cleaned/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/drafts/jamlab_plan_cleaned/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/drafts/jamlab_plan_cleaned/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/drafts/jamlab_plan_cleaned/</guid>
       <description>Jam Lab Planning Notes Overview Ownership / Structure of Jam labs Jam labs is a new strand of activity of the Scavenger Labs company which focuses on creating packages of OER to support project-based approaches to STEAM and undertaking paid R and D work with partners.
 It is a partnership between Steve Summers from noisytoys.org and Mick Chesterman who works as Manchester Met School of Education.
 Our ethos it to do partnershiph work but to keep the financial structure of the project and the branding as simple as possible in case we want to separate activities in the future.</description>
@@ -641,30 +641,30 @@ Our ethos it to do partnershiph work but to keep the financial structure of the 
     
     <item>
       <title></title>
-      <link>https://scavengerlabs.org/drafts/jamlab_plan_refined_v2/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/drafts/jamlab_plan_refined_v2/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/drafts/jamlab_plan_refined_v2/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/drafts/jamlab_plan_refined_v2/</guid>
       <description>Jam Lab Business Plan (Refined Draft) Overview Jam Lab is a new initiative developed under Scavenger Labs. It focuses on creating open educational resources (OER) for project-based STEAM learning and carrying out funded research and development (R&amp;amp;D) in collaboration with partners.
 Led by Steve Summers (Noisy Toys) and Mick Chesterman (Manchester Met School of Education), Jam Lab is built on a collaborative ethos while retaining a lean financial and branding model.</description>
     </item>
     
     <item>
       <title></title>
-      <link>https://scavengerlabs.org/drafts/jamlab_plan_rewritten/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/drafts/jamlab_plan_rewritten/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/drafts/jamlab_plan_rewritten/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/drafts/jamlab_plan_rewritten/</guid>
       <description>Jam Lab Business Plan (Draft) Overview Jam Lab is a new initiative within Scavenger Labs, focused on creating open educational resources (OER) that support project-based STEAM learning. It also aims to undertake paid R&amp;amp;D projects in partnership with others.
 Jam Lab is led by Steve Summers (noisytoys.org) and Mick Chesterman (Manchester Met School of Education). The project is built on collaborative values while maintaining a streamlined financial and branding structure that allows for flexibility and future separation of activities if needed.</description>
     </item>
     
     <item>
       <title>About Scavenger Labs</title>
-      <link>https://scavengerlabs.org/page/about/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/page/about/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/page/about/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/page/about/</guid>
       <description>Scavenger Activities All of our activities can be undertaken with Kids, Families or Adults.
 You can see an up to date list our workshops on our workshops page here.
 Some of our recent projects include the setting up of Todmorden Makery and the #iwill social action project.
@@ -673,10 +673,10 @@ Scavenger Labs People and Places We are based in Todmorden and Hebden Bridge wit
     
     <item>
       <title>Jam Labs</title>
-      <link>https://scavengerlabs.org/page/jamm-labs/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/page/jamm-labs/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/page/jamm-labs/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/page/jamm-labs/</guid>
       <description>Jam Labs Mission Statement Draft text: not for distribution. See also:
 Draft project plan Projects Page JAMM Labs Overview JAMM Labs is a new project of the Scavenger Labs company which builds on the existing work of Noisy Toys, the Makery workshops and Mick Chesterman&amp;rsquo;s PhD research. It is founded on exploratory, expressive and collaborative uses of low cost, low impact, open source digital technology.
 JAMM Labs are workshops or short courses involving a collaborative approach to playing with technology as a way of learning diverse skills, as a way to express ourselves in communities, and which build teamwork skills.</description>
@@ -684,10 +684,10 @@ JAMM Labs are workshops or short courses involving a collaborative approach to p
     
     <item>
       <title>JAMM Labs - Family Workshops</title>
-      <link>https://scavengerlabs.org/page/jamlabs_families/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/page/jamlabs_families/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/page/jamlabs_families/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/page/jamlabs_families/</guid>
       <description>JAMM Labs - Family Workshops We are running two pilot workshops in Spring 2025.
 Game making - a subject of Mick&amp;rsquo;s PhD work. We have extensive resources to support game making via block coding or text coding
 Sketchy Robots - We have good documentation of a pilot project at Ferney Lee school.
@@ -697,20 +697,20 @@ To find out more please join out mailing list.</description>
     
     <item>
       <title>JAMM Labs Projects</title>
-      <link>https://scavengerlabs.org/page/jamm_project_status/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/page/jamm_project_status/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/page/jamm_project_status/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/page/jamm_project_status/</guid>
       <description>JAMM Labs projects The projects here are divided into those currently active, and those requiring more development. We include those needed development as a way of gauging interest and also as a way of encouraging partnerships to develop them. Please contact us if they are of interest here.
 Currently Active JAMM Labs projects Game making with text code (JavaScript) Making retro arcade games is a well explored way of learning how to code.</description>
     </item>
     
     <item>
       <title>Scavenger Labs People</title>
-      <link>https://scavengerlabs.org/page/people/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/page/people/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/page/people/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/page/people/</guid>
       <description>Scavenger Labs People This section includes bios of our team and photo galleries of the team in action on different projects.
 Home Education workshops One of our favourite activities are our Home Education workshops. We love finding the right kind of challenge and support to fire up home ed families. We also provide a lot of home based learning activities for free via our partner project FLOSS Manuals.
 Steve Summers, and Mick Chesterman are our Home Ed team based in the Makery workshops in Todmorden College.</description>
@@ -718,10 +718,10 @@ Steve Summers, and Mick Chesterman are our Home Ed team based in the Makery work
     
     <item>
       <title>Strawberry Tarts Recycled Laptops</title>
-      <link>https://scavengerlabs.org/page/strawberry-tarts/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/page/strawberry-tarts/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/page/strawberry-tarts/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/page/strawberry-tarts/</guid>
       <description>Strawberry Tarts Strawberry TARTS are recycled laptops which have been installed with a Linux operating system. TARTS stands for The Adaptable Recycled Teaching System.
 The Strawberry TARTS Federation invites you to share your resources on using Linux and Free Software applications.
 Learning about computers has never been so important. Digital communication is becoming vital for many people. As technology and surrounding issues become more complex we need to learn more about it to be able to make informed decisions.</description>
@@ -729,10 +729,10 @@ Learning about computers has never been so important. Digital communication is b
     
     <item>
       <title>UnMaking with Scavenger Labs</title>
-      <link>https://scavengerlabs.org/ewaste/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/ewaste/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/ewaste/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/ewaste/</guid>
       <description>On this page we hope to give some simple advice on what you can do with your dead tech, and to provide useful links where you can find out more.
 Go to our list of ewaste information and find out more.
 Electronic Waste
@@ -741,20 +741,20 @@ Over 50 million metric tonnes of electrical waste was produced globally in 2019.
     
     <item>
       <title>UnMaking with Scavenger Labs</title>
-      <link>https://scavengerlabs.org/page/unmaking/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/page/unmaking/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/page/unmaking/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/page/unmaking/</guid>
       <description>Unmaking Screwdrivers in hand we will take apart old computers and other electrical cadavers and find the treasure inside, and then we learn how to easily and safely turn it into mechanical, acoustic and electromagnetic instruments that we use to make glorious noise machines.
 Unmaking is great because: 1- It’s fun to break things. There is no better way to re-establish the natural relationship between human and technology than by taking a hammer to it (although we tend to use screwdrivers in a workshop setting).</description>
     </item>
     
     <item>
       <title>UnMaking with Scavenger Labs</title>
-      <link>https://scavengerlabs.org/unmaking/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/unmaking/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/unmaking/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/unmaking/</guid>
       <description>Unmaking
 We didn’t invent this- people have been dismantling things as long as they have been mantling them. We did invent the term ‘Unmaking’ so it’s only fair that we should get all of the credit, because that’s what branding is all about.
 How?
@@ -764,10 +764,10 @@ We are producing a short video ‘the Art of Unmaking’ in association with the
     
     <item>
       <title>Workshops, Installations and Activities</title>
-      <link>https://scavengerlabs.org/page/workshops/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/page/workshops/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/page/workshops/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/page/workshops/</guid>
       <description>This page gives an overview of our current workshops and activities. It starts with our more structured workshops and the second part of the page describes some of our drop-in activities and installations.
 Upcoming Public Workshops We are running some workshops for home educating families starting in October 2021.
 Age Range - 10-14 Dates: Mondays starting November 1st till 13th December Cost per course - £95 for 7 sessions - (discount if you also book both £150) Location: Todmorden Makery in Todmorden College Mondays 12.</description>

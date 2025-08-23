@@ -2,18 +2,18 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>markdown on Scavenger Labs</title>
-    <link>https://scavengerlabs.org/tags/markdown/</link>
+    <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/markdown/</link>
     <description>Recent content in markdown on Scavenger Labs</description>
     <generator>Hugo -- gohugo.io</generator>
     <managingEditor>admin@scavengerlabs.org.uk (Scavengerlabs)</managingEditor>
     <webMaster>admin@scavengerlabs.org.uk (Scavengerlabs)</webMaster>
-    <lastBuildDate>Wed, 20 Feb 2019 00:00:00 +0000</lastBuildDate><atom:link href="https://scavengerlabs.org/tags/markdown/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 20 Feb 2019 00:00:00 +0000</lastBuildDate><atom:link href="https://flossmanuals.gitlab.io/slabweb-ci/tags/markdown/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Test markdown</title>
-      <link>https://scavengerlabs.org/sample-templates/1_template/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/sample-templates/1_template/</link>
       <pubDate>Wed, 20 Feb 2019 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/sample-templates/1_template/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/sample-templates/1_template/</guid>
       <description>You can write regular markdown here and Hugo will automatically convert it to a nice webpage. I strongly encourage you to take 5 minutes to learn how to write in markdown - it&amp;rsquo;ll teach you how to transform regular text into bold/italics/headings/tables/etc.
 Here is some bold text
 Here is a secondary heading Here&amp;rsquo;s a useless table:
@@ -22,10 +22,10 @@ Number Next number Previous number Five Six Four Ten Eleven Nine Seven Eight Six
     
     <item>
       <title>Test markdown</title>
-      <link>https://scavengerlabs.org/bundles/my-bundle-test/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/bundles/my-bundle-test/</link>
       <pubDate>Fri, 20 Feb 2015 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/bundles/my-bundle-test/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/bundles/my-bundle-test/</guid>
       <description>You can write regular markdown here and Hugo will automatically convert it to a nice webpage. I strongly encourage you to take 5 minutes to learn how to write in markdown - it&amp;rsquo;ll teach you how to transform regular text into bold/italics/headings/tables/etc.
 Here is some bold text
 Here is a secondary heading Here&amp;rsquo;s a useless table:
@@ -34,10 +34,10 @@ Number Next number Previous number Five Six Four Ten Eleven Nine Seven Eight Six
     
     <item>
       <title>Test markdown</title>
-      <link>https://scavengerlabs.org/sample-templates/2015-02-20-test-markdown/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/sample-templates/2015-02-20-test-markdown/</link>
       <pubDate>Fri, 20 Feb 2015 00:00:00 +0000</pubDate>
       <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/sample-templates/2015-02-20-test-markdown/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/sample-templates/2015-02-20-test-markdown/</guid>
       <description>You can write regular markdown here and Hugo will automatically convert it to a nice webpage. I strongly encourage you to take 5 minutes to learn how to write in markdown - it&amp;rsquo;ll teach you how to transform regular text into bold/italics/headings/tables/etc.
 Here is some bold text
 Here is a secondary heading Here&amp;rsquo;s a useless table:
