@@ -8,6 +8,7 @@ DefaultContentLanguage = "en"
 title = "Scavenger Labs"
 #theme = "PaperMod"
 theme = "beautifulhugo"
+# theme = "aafu"
 metaDataFormat = "yaml"
 pygmentsStyle = "trac"
 pygmentsUseClasses = true
