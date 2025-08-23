@@ -77,13 +77,38 @@ Our process is based on Project Based Learning with particular supports around t
 
 ### Case Studies: Game Making through coding and Buggy Battles
 
-This section outlines two examples of our existing projects  undertaken as 4-6 week projects.
+This section outlines two examples of our existing projects  undertaken as 4-6 week projects.  
 
-- **Game making:** Make a retro arcade game with text coding or a block coding approach.
+## Game making
 
-- **Sketchy Robots:** Create a wonky robot with and bring it to life to distribute a positive message if your choice.
+![ Game Making](/post/images/workshop_promo/game_making_2.jpg)
+
+The process of learning from making and coding games is well established and can have many benefits. Our approach has a focus on the community and collaborative elements of the process.
+
+The importance of being able to bring your own interests and experience into the game making process is really useful to keep young people engaged and help intergenerational peer learning.
+
+Find out more here [projects page](/page/projects)
+
+<!-- [Find out more here ](/page/game-making) -->
+
+
+#### Sketchy Robots
+
+![Robots](/post/images/week2/image060.jpg)
+
+Create a wonky robot with and bring it to life to distribute a positive message if your choice. Read about how we used Sketchy Robots within the [Family Fixit campaign within Ferney Lee Primary School](https://scavengerlabs.org/post/making_of_family_fixit_campaign/).
+
+
+### Buggy Battles: Coding & Making & Battling
+
+![ Buggy Battles ](/images/buggybattles.jpg)
+
+We will learn to use the Crumble micro-controller to make intelligent buggies that can sense and respond to their environment (and then attack other buggies). We will also learn about basic circuits, as well as designing and building using everyday materials from the recycle bin. The coding is Scratch-based; easy and accessible. The last session will be an open Battle event that family can attend; there will be no winners or losers, it will be chaotic and fun.
 
 Find out about other project on our [projects page](/page/projects)
+
+
+
 
 <!-- - **Battle buggies:** A mini robot-wars electronics project.  
 
