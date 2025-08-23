@@ -52,12 +52,14 @@ We are investigating different models to try to make our work sustainable and re
 
 ### Family Workshops and Courses
 
-- 1) **Workshops** – One-off creative sessions
-- 2) **Projects** – 5–6 week learning programmes
-
 Participants are invited to 1) as a taster session which can progress  to a 2) 4-6 week project sessions.
 
-**Audience:** Home educators, after school clubs in schools / community groups, holiday clubs. 
+**Audience:** Home educators, after school clubs in schools / community groups, holiday clubs.
+
+**Typical Product:** Price needed.
+
+- 1) **Workshops** – One-off creative sessions
+- 2) **Projects** – 4–6 week learning programmes
 
 Our current areas of activity are shown on [our project page](/pages/projects).
 
@@ -74,16 +76,18 @@ We come to you and delivery workshops to your participants at train your staff t
   - Ongoing support
   - Optional kits for delivery
 
-### Bespoke support for partners undertaking partnership research, education and outreach projects
+
+### OER Production (Partnered or Funded)
+
+Project-based learning kits as Open Educational Resources created for community use including participant and facilitator resources.
+
+### Varied services for partners
 
 We help partners needing support in areas of learning design, facilitation, documentation of projects.
 
-**OER Packages (Partnered or Funded)**
+See [our services page](/page/services) for more partner focused information.
 
-We can create project-based learning kits as Open Educational Resources created for community use including participant and facilitator resources. See [our services page](/page/services) for more partner focused information.
-
-
-## Audiences and Themes
+<!-- ## Audiences and Themes
 
 ### Jam Labs audience
 
@@ -109,7 +113,7 @@ We provide consultation and hands-on support for institutional partners.
 - Volunteers wanting to help our mission to provide education for young people
 - Adults wishing to develop technical skills in an accessible and creative way
 - Team building creative exercise (especially for researchers and educators)
-
+ -->
 
 
 ## Funding Strategy

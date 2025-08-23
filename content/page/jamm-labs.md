@@ -75,11 +75,7 @@ Our process is based on Project Based Learning with particular supports around t
 - A final show case event to work towards.
 - Being part of an ongoing community to share ongoing creations and ask questions after the life of the group project.
 
-### Case Studies: Game Making through coding and Buggy Battles
-
-This section outlines two examples of our existing projects  undertaken as 4-6 week projects.  
-
-## Game making
+## Case Study -  Game making
 
 ![ Game Making](/post/images/workshop_promo/game_making_2.jpg)
 
@@ -92,22 +88,21 @@ Find out more here [projects page](/page/projects)
 <!-- [Find out more here ](/page/game-making) -->
 
 
-#### Sketchy Robots
+## Case Study - Sketchy Robots
 
 ![Robots](/post/images/week2/image060.jpg)
 
 Create a wonky robot with and bring it to life to distribute a positive message if your choice. Read about how we used Sketchy Robots within the [Family Fixit campaign within Ferney Lee Primary School](https://scavengerlabs.org/post/making_of_family_fixit_campaign/).
 
+Find out more here [projects page](/page/projects)
 
-### Buggy Battles: Coding & Making & Battling
+## Case Study -  Buggy Battles: Coding & Making & Battling
 
 ![ Buggy Battles ](/images/buggybattles.jpg)
 
 We will learn to use the Crumble micro-controller to make intelligent buggies that can sense and respond to their environment (and then attack other buggies). We will also learn about basic circuits, as well as designing and building using everyday materials from the recycle bin. The coding is Scratch-based; easy and accessible. The last session will be an open Battle event that family can attend; there will be no winners or losers, it will be chaotic and fun.
 
 Find out about other project on our [projects page](/page/projects)
-
-
 
 
 <!-- - **Battle buggies:** A mini robot-wars electronics project.  
