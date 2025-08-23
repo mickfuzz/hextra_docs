@@ -2,255 +2,255 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Tags on Scavenger Labs</title>
-    <link>/tags/</link>
+    <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/</link>
     <description>Recent content in Tags on Scavenger Labs</description>
     <generator>Hugo</generator>
     <language>en</language>
     <lastBuildDate>Fri, 13 Aug 2021 00:00:00 +0000</lastBuildDate>
-    <atom:link href="/tags/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://flossmanuals.gitlab.io/slabweb-ci/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Course</title>
-      <link>/tags/course/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/course/</link>
       <pubDate>Fri, 13 Aug 2021 00:00:00 +0000</pubDate>
-      <guid>/tags/course/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/tags/course/</guid>
       <description></description>
     </item>
     <item>
       <title>Family</title>
-      <link>/tags/family/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/family/</link>
       <pubDate>Fri, 13 Aug 2021 00:00:00 +0000</pubDate>
-      <guid>/tags/family/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/tags/family/</guid>
       <description></description>
     </item>
     <item>
       <title>Home-Ed</title>
-      <link>/tags/home-ed/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/home-ed/</link>
       <pubDate>Fri, 13 Aug 2021 00:00:00 +0000</pubDate>
-      <guid>/tags/home-ed/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/tags/home-ed/</guid>
       <description></description>
     </item>
     <item>
       <title>Homeedsci</title>
-      <link>/tags/homeedsci/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/homeedsci/</link>
       <pubDate>Fri, 13 Aug 2021 00:00:00 +0000</pubDate>
-      <guid>/tags/homeedsci/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/tags/homeedsci/</guid>
       <description></description>
     </item>
     <item>
       <title>Jodie</title>
-      <link>/tags/jodie/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/jodie/</link>
       <pubDate>Fri, 13 Aug 2021 00:00:00 +0000</pubDate>
-      <guid>/tags/jodie/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/tags/jodie/</guid>
       <description></description>
     </item>
     <item>
       <title>Makery</title>
-      <link>/tags/makery/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/makery/</link>
       <pubDate>Fri, 13 Aug 2021 00:00:00 +0000</pubDate>
-      <guid>/tags/makery/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/tags/makery/</guid>
       <description></description>
     </item>
     <item>
       <title>Scavengerlabs</title>
-      <link>/tags/scavengerlabs/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/scavengerlabs/</link>
       <pubDate>Fri, 13 Aug 2021 00:00:00 +0000</pubDate>
-      <guid>/tags/scavengerlabs/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/tags/scavengerlabs/</guid>
       <description></description>
     </item>
     <item>
       <title>Science</title>
-      <link>/tags/science/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/science/</link>
       <pubDate>Fri, 13 Aug 2021 00:00:00 +0000</pubDate>
-      <guid>/tags/science/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/tags/science/</guid>
       <description></description>
     </item>
     <item>
       <title>Waste</title>
-      <link>/tags/waste/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/waste/</link>
       <pubDate>Fri, 13 Aug 2021 00:00:00 +0000</pubDate>
-      <guid>/tags/waste/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/tags/waste/</guid>
       <description></description>
     </item>
     <item>
       <title>Campaign</title>
-      <link>/tags/campaign/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/campaign/</link>
       <pubDate>Tue, 10 Aug 2021 00:00:00 +0000</pubDate>
-      <guid>/tags/campaign/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/tags/campaign/</guid>
       <description></description>
     </item>
     <item>
       <title>Ewaste</title>
-      <link>/tags/ewaste/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/ewaste/</link>
       <pubDate>Tue, 10 Aug 2021 00:00:00 +0000</pubDate>
-      <guid>/tags/ewaste/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/tags/ewaste/</guid>
       <description></description>
     </item>
     <item>
       <title>Iwill</title>
-      <link>/tags/iwill/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/iwill/</link>
       <pubDate>Tue, 10 Aug 2021 00:00:00 +0000</pubDate>
-      <guid>/tags/iwill/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/tags/iwill/</guid>
       <description></description>
     </item>
     <item>
       <title>Textiles</title>
-      <link>/tags/textiles/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/textiles/</link>
       <pubDate>Tue, 10 Aug 2021 00:00:00 +0000</pubDate>
-      <guid>/tags/textiles/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/tags/textiles/</guid>
       <description></description>
     </item>
     <item>
       <title>Tod-Makery</title>
-      <link>/tags/tod-makery/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/tod-makery/</link>
       <pubDate>Wed, 21 Jul 2021 00:00:00 +0000</pubDate>
-      <guid>/tags/tod-makery/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/tags/tod-makery/</guid>
       <description></description>
     </item>
     <item>
       <title>Maker Space</title>
-      <link>/tags/maker-space/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/maker-space/</link>
       <pubDate>Fri, 18 Jun 2021 00:00:00 +0000</pubDate>
-      <guid>/tags/maker-space/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/tags/maker-space/</guid>
       <description></description>
     </item>
     <item>
       <title>Repair Cafe</title>
-      <link>/tags/repair-cafe/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/repair-cafe/</link>
       <pubDate>Fri, 18 Jun 2021 00:00:00 +0000</pubDate>
-      <guid>/tags/repair-cafe/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/tags/repair-cafe/</guid>
       <description></description>
     </item>
     <item>
       <title>Todmorden</title>
-      <link>/tags/todmorden/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/todmorden/</link>
       <pubDate>Fri, 18 Jun 2021 00:00:00 +0000</pubDate>
-      <guid>/tags/todmorden/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/tags/todmorden/</guid>
       <description></description>
     </item>
     <item>
       <title>Show</title>
-      <link>/tags/show/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/show/</link>
       <pubDate>Fri, 29 Jan 2021 00:00:00 +0000</pubDate>
-      <guid>/tags/show/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/tags/show/</guid>
       <description></description>
     </item>
     <item>
       <title>Pics-Vids</title>
-      <link>/tags/pics-vids/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/pics-vids/</link>
       <pubDate>Mon, 16 Nov 2020 00:00:00 +0000</pubDate>
-      <guid>/tags/pics-vids/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/tags/pics-vids/</guid>
       <description></description>
     </item>
     <item>
       <title>Ban</title>
-      <link>/tags/ban/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/ban/</link>
       <pubDate>Wed, 21 Oct 2020 00:00:00 +0000</pubDate>
-      <guid>/tags/ban/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/tags/ban/</guid>
       <description></description>
     </item>
     <item>
       <title>Circular Economy</title>
-      <link>/tags/circular-economy/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/circular-economy/</link>
       <pubDate>Wed, 21 Oct 2020 00:00:00 +0000</pubDate>
-      <guid>/tags/circular-economy/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/tags/circular-economy/</guid>
       <description></description>
     </item>
     <item>
       <title>E-Waste</title>
-      <link>/tags/e-waste/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/e-waste/</link>
       <pubDate>Wed, 21 Oct 2020 00:00:00 +0000</pubDate>
-      <guid>/tags/e-waste/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/tags/e-waste/</guid>
       <description></description>
     </item>
     <item>
       <title>Health</title>
-      <link>/tags/health/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/health/</link>
       <pubDate>Wed, 21 Oct 2020 00:00:00 +0000</pubDate>
-      <guid>/tags/health/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/tags/health/</guid>
       <description></description>
     </item>
     <item>
       <title>Link</title>
-      <link>/tags/link/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/link/</link>
       <pubDate>Wed, 21 Oct 2020 00:00:00 +0000</pubDate>
-      <guid>/tags/link/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/tags/link/</guid>
       <description></description>
     </item>
     <item>
       <title>Who</title>
-      <link>/tags/who/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/who/</link>
       <pubDate>Wed, 21 Oct 2020 00:00:00 +0000</pubDate>
-      <guid>/tags/who/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/tags/who/</guid>
       <description></description>
     </item>
     <item>
       <title>Making Change</title>
-      <link>/tags/making-change/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/making-change/</link>
       <pubDate>Tue, 28 Jul 2020 00:00:00 +0000</pubDate>
-      <guid>/tags/making-change/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/tags/making-change/</guid>
       <description></description>
     </item>
     <item>
       <title>Report</title>
-      <link>/tags/report/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/report/</link>
       <pubDate>Sun, 05 Jul 2020 00:00:00 +0000</pubDate>
-      <guid>/tags/report/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/tags/report/</guid>
       <description></description>
     </item>
     <item>
       <title>Global Ewaste</title>
-      <link>/tags/global-ewaste/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/global-ewaste/</link>
       <pubDate>Fri, 03 Jul 2020 00:00:00 +0000</pubDate>
-      <guid>/tags/global-ewaste/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/tags/global-ewaste/</guid>
       <description></description>
     </item>
     <item>
       <title>Gallery</title>
-      <link>/tags/gallery/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/gallery/</link>
       <pubDate>Sun, 23 Feb 2020 00:00:00 +0000</pubDate>
-      <guid>/tags/gallery/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/tags/gallery/</guid>
       <description></description>
     </item>
     <item>
       <title>Restart</title>
-      <link>/tags/restart/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/restart/</link>
       <pubDate>Sat, 26 Oct 2019 00:00:00 +0000</pubDate>
-      <guid>/tags/restart/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/tags/restart/</guid>
       <description></description>
     </item>
     <item>
       <title>Events</title>
-      <link>/tags/events/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/events/</link>
       <pubDate>Sun, 06 Oct 2019 00:00:00 +0000</pubDate>
-      <guid>/tags/events/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/tags/events/</guid>
       <description></description>
     </item>
     <item>
       <title>Example</title>
-      <link>/tags/example/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/example/</link>
       <pubDate>Wed, 20 Feb 2019 00:00:00 +0000</pubDate>
-      <guid>/tags/example/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/tags/example/</guid>
       <description></description>
     </item>
     <item>
       <title>Markdown</title>
-      <link>/tags/markdown/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/markdown/</link>
       <pubDate>Wed, 20 Feb 2019 00:00:00 +0000</pubDate>
-      <guid>/tags/markdown/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/tags/markdown/</guid>
       <description></description>
     </item>
     <item>
       <title>Photoswipe</title>
-      <link>/tags/photoswipe/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/photoswipe/</link>
       <pubDate>Mon, 20 Mar 2017 00:00:00 +0000</pubDate>
-      <guid>/tags/photoswipe/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/tags/photoswipe/</guid>
       <description></description>
     </item>
     <item>
       <title>Bigimg</title>
-      <link>/tags/bigimg/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/bigimg/</link>
       <pubDate>Tue, 07 Mar 2017 00:00:00 +0000</pubDate>
-      <guid>/tags/bigimg/</guid>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/tags/bigimg/</guid>
       <description></description>
     </item>
   </channel>

@@ -2,18 +2,18 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Who on Scavenger Labs</title>
-    <link>/tags/who/</link>
+    <link>https://flossmanuals.gitlab.io/slabweb-ci/tags/who/</link>
     <description>Recent content in Who on Scavenger Labs</description>
     <generator>Hugo</generator>
     <language>en</language>
     <lastBuildDate>Wed, 21 Oct 2020 00:00:00 +0000</lastBuildDate>
-    <atom:link href="/tags/who/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://flossmanuals.gitlab.io/slabweb-ci/tags/who/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>World Health Organisation, e-waste and health of children</title>
-      <link>/links/who/</link>
+      <link>https://flossmanuals.gitlab.io/slabweb-ci/links/who/</link>
       <pubDate>Wed, 21 Oct 2020 00:00:00 +0000</pubDate>
-      <guid>/links/who/</guid>
-      <description>&lt;p&gt;&lt;a href=&#34;https://www.who.int/activities/raising-awareness-on-e-waste-and-children-s-health&#34;&gt;&lt;img src=&#34;/links/images/WHO.jpg&#34; alt=&#34;Restart&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.who.int/activities/raising-awareness-on-e-waste-and-children-s-health&#34;&gt;Raising awareness on e-waste and children&amp;rsquo;s health&lt;/a&gt;&lt;/p&gt;</description>
+      <guid>https://flossmanuals.gitlab.io/slabweb-ci/links/who/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://www.who.int/activities/raising-awareness-on-e-waste-and-children-s-health&#34;&gt;&lt;img src=&#34;https://flossmanuals.gitlab.io/slabweb-ci/links/images/WHO.jpg&#34; alt=&#34;Restart&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.who.int/activities/raising-awareness-on-e-waste-and-children-s-health&#34;&gt;Raising awareness on e-waste and children&amp;rsquo;s health&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

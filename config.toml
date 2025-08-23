@@ -1,4 +1,4 @@
-#baseurl = "https://flossmanuals.gitlab.io/slabweb-ci/"
+baseurl = "https://flossmanuals.gitlab.io/slabweb-ci/"
 #[module]
 #[[module.imports]]
 #  path = 'github.com/adityatelange/hugo-PaperMod'
