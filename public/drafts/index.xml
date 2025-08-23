@@ -2,51 +2,38 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Drafts on Scavenger Labs</title>
-    <link>https://scavengerlabs.org/drafts/</link>
+    <link>//localhost:1313/drafts/</link>
     <description>Recent content in Drafts on Scavenger Labs</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <managingEditor>admin@scavengerlabs.org.uk (Scavengerlabs)</managingEditor>
-    <webMaster>admin@scavengerlabs.org.uk (Scavengerlabs)</webMaster><atom:link href="https://scavengerlabs.org/drafts/index.xml" rel="self" type="application/rss+xml" />
+    <generator>Hugo</generator>
+    <language>en</language>
+    <atom:link href="//localhost:1313/drafts/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title></title>
-      <link>https://scavengerlabs.org/drafts/draft_mick_bio/</link>
+      <link>//localhost:1313/drafts/draft_mick_bio/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/drafts/draft_mick_bio/</guid>
-      <description>Mick Chesterman My current passion is teaching and researching diverse forms of digital and physical making. This involves digital game making and building arcade machines, physical computing and anything to do with the web and media making. Whenever possible I&amp;rsquo;ll bring in elements of play, social justice and thinking in systems.
-My PhD in Education (ESRI) at Manchester Met is focused on game making with families. Game Design Patterns have jumped out of my research as an area of interest.</description>
+      <guid>//localhost:1313/drafts/draft_mick_bio/</guid>
+      <description>&lt;h3 id=&#34;mick-chesterman&#34;&gt;Mick Chesterman&lt;/h3&gt;&#xA;&lt;p&gt;&lt;img src=&#34;//localhost:1313/page/images/mick-crop.jpg&#34; alt=&#34;photo of mick&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;My current passion is teaching and researching diverse forms of digital and physical making. This involves digital game making and building arcade machines, physical computing and anything to do with the web and media making. Whenever possible I&amp;rsquo;ll bring in elements of play, social justice and thinking in systems.&lt;/p&gt;&#xA;&lt;p&gt;My PhD in Education (ESRI) at Manchester Met is focused on game making with families. Game Design Patterns  have jumped out of my research as an area of interest. Firstly leveraging the broad recognition of game patterns and secondly tapping the value design patterns as a way into learning coding.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title></title>
-      <link>https://scavengerlabs.org/drafts/jamlab_plan_cleaned/</link>
+      <link>//localhost:1313/drafts/jamlab_plan_cleaned/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/drafts/jamlab_plan_cleaned/</guid>
-      <description>Jam Lab Planning Notes Overview Ownership / Structure of Jam labs Jam labs is a new strand of activity of the Scavenger Labs company which focuses on creating packages of OER to support project-based approaches to STEAM and undertaking paid R and D work with partners.
-It is a partnership between Steve Summers from noisytoys.org and Mick Chesterman who works as Manchester Met School of Education.
-Our ethos it to do partnershiph work but to keep the financial structure of the project and the branding as simple as possible in case we want to separate activities in the future.</description>
+      <guid>//localhost:1313/drafts/jamlab_plan_cleaned/</guid>
+      <description>&lt;h1 id=&#34;jam-lab-planning-notes&#34;&gt;Jam Lab Planning Notes&lt;/h1&gt;&#xA;&lt;h2 id=&#34;overview&#34;&gt;Overview&lt;/h2&gt;&#xA;&lt;h3 id=&#34;ownership--structure-of-jam-labs&#34;&gt;Ownership / Structure of Jam labs&lt;/h3&gt;&#xA;&lt;p&gt;Jam labs is a new strand of activity of the Scavenger Labs company which focuses on creating packages of OER to support project-based approaches to STEAM and undertaking paid R and D work with partners.&lt;/p&gt;&#xA;&lt;p&gt;It is a partnership between Steve Summers from noisytoys.org and Mick Chesterman who works as Manchester Met School of Education.&lt;/p&gt;&#xA;&lt;p&gt;Our ethos it to do partnershiph work but to keep the financial structure of the project and the branding as  simple as possible in case we want to separate activities in the future.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title></title>
-      <link>https://scavengerlabs.org/drafts/jamlab_plan_refined_v2/</link>
+      <link>//localhost:1313/drafts/jamlab_plan_refined_v2/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/drafts/jamlab_plan_refined_v2/</guid>
-      <description>Jam Lab Business Plan (Refined Draft) Overview Jam Lab is a new initiative developed under Scavenger Labs. It focuses on creating open educational resources (OER) for project-based STEAM learning and carrying out funded research and development (R&amp;amp;D) in collaboration with partners.
-Led by Steve Summers (Noisy Toys) and Mick Chesterman (Manchester Met School of Education), Jam Lab is built on a collaborative ethos while retaining a lean financial and branding model.</description>
+      <guid>//localhost:1313/drafts/jamlab_plan_refined_v2/</guid>
+      <description>&lt;h1 id=&#34;jam-lab-business-plan-refined-draft&#34;&gt;Jam Lab Business Plan (Refined Draft)&lt;/h1&gt;&#xA;&lt;h2 id=&#34;overview&#34;&gt;Overview&lt;/h2&gt;&#xA;&lt;p&gt;&lt;strong&gt;Jam Lab&lt;/strong&gt; is a new initiative developed under &lt;em&gt;Scavenger Labs&lt;/em&gt;. It focuses on creating open educational resources (OER) for project-based STEAM learning and carrying out funded research and development (R&amp;amp;D) in collaboration with partners.&lt;/p&gt;&#xA;&lt;p&gt;Led by &lt;strong&gt;Steve Summers&lt;/strong&gt; (Noisy Toys) and &lt;strong&gt;Mick Chesterman&lt;/strong&gt; (Manchester Met School of Education), Jam Lab is built on a collaborative ethos while retaining a lean financial and branding model. This approach allows flexibility for separating activities in the future if needed.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title></title>
-      <link>https://scavengerlabs.org/drafts/jamlab_plan_rewritten/</link>
+      <link>//localhost:1313/drafts/jamlab_plan_rewritten/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
-      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/drafts/jamlab_plan_rewritten/</guid>
-      <description>Jam Lab Business Plan (Draft) Overview Jam Lab is a new initiative within Scavenger Labs, focused on creating open educational resources (OER) that support project-based STEAM learning. It also aims to undertake paid R&amp;amp;D projects in partnership with others.
-Jam Lab is led by Steve Summers (noisytoys.org) and Mick Chesterman (Manchester Met School of Education). The project is built on collaborative values while maintaining a streamlined financial and branding structure that allows for flexibility and future separation of activities if needed.</description>
+      <guid>//localhost:1313/drafts/jamlab_plan_rewritten/</guid>
+      <description>&lt;h1 id=&#34;jam-lab-business-plan-draft&#34;&gt;Jam Lab Business Plan (Draft)&lt;/h1&gt;&#xA;&lt;h2 id=&#34;overview&#34;&gt;Overview&lt;/h2&gt;&#xA;&lt;p&gt;&lt;strong&gt;Jam Lab&lt;/strong&gt; is a new initiative within &lt;em&gt;Scavenger Labs&lt;/em&gt;, focused on creating open educational resources (OER) that support project-based STEAM learning. It also aims to undertake paid R&amp;amp;D projects in partnership with others.&lt;/p&gt;&#xA;&lt;p&gt;Jam Lab is led by &lt;strong&gt;Steve Summers&lt;/strong&gt; (noisytoys.org) and &lt;strong&gt;Mick Chesterman&lt;/strong&gt; (Manchester Met School of Education). The project is built on collaborative values while maintaining a streamlined financial and branding structure that allows for flexibility and future separation of activities if needed.&lt;/p&gt;</description>
     </item>
-    
   </channel>
 </rss>

@@ -1,32 +1,26 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>circular economy on Scavenger Labs</title>
-    <link>https://scavengerlabs.org/tags/circular-economy/</link>
-    <description>Recent content in circular economy on Scavenger Labs</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <managingEditor>admin@scavengerlabs.org.uk (Scavengerlabs)</managingEditor>
-    <webMaster>admin@scavengerlabs.org.uk (Scavengerlabs)</webMaster>
-    <lastBuildDate>Wed, 21 Oct 2020 00:00:00 +0000</lastBuildDate><atom:link href="https://scavengerlabs.org/tags/circular-economy/index.xml" rel="self" type="application/rss+xml" />
+    <title>Circular Economy on Scavenger Labs</title>
+    <link>//localhost:1313/tags/circular-economy/</link>
+    <description>Recent content in Circular Economy on Scavenger Labs</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Wed, 21 Oct 2020 00:00:00 +0000</lastBuildDate>
+    <atom:link href="//localhost:1313/tags/circular-economy/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Basel Action Network &#39;Holes in the Circular Economy&#39;</title>
-      <link>https://scavengerlabs.org/links/basel/</link>
+      <link>//localhost:1313/links/basel/</link>
       <pubDate>Wed, 21 Oct 2020 00:00:00 +0000</pubDate>
-      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/links/basel/</guid>
-      <description>Report on how GPS trackers hidden in e-waste reveal a fascinating story of illegal &amp;lsquo;recycling&amp;rsquo; from rich countries including the UK. Read the report here
-Also have a look at the BAN website: https://www.ban.org/</description>
+      <guid>//localhost:1313/links/basel/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;http://wiki.ban.org/images/f/f4/Holes_in_the_Circular_Economy-_WEEE_Leakage_from_Europe.pdf&#34;&gt;&lt;img src=&#34;//localhost:1313/links/images/BAN-holes.png&#34; alt=&#34;Ban&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Report on how GPS trackers hidden in e-waste reveal a fascinating story of illegal &amp;lsquo;recycling&amp;rsquo; from rich countries including the UK. &lt;a href=&#34;http://wiki.ban.org/images/f/f4/Holes_in_the_Circular_Economy-_WEEE_Leakage_from_Europe.pdf&#34;&gt;Read the report here&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;Also have a look at the BAN website:&#xA;&lt;a href=&#34;https://www.ban.org/&#34;&gt;https://www.ban.org/&lt;/a&gt;&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Report from Green Alliance on Circular Economy</title>
-      <link>https://scavengerlabs.org/links/circulareconomy_ga/</link>
+      <link>//localhost:1313/links/circulareconomy_ga/</link>
       <pubDate>Sun, 05 Jul 2020 00:00:00 +0000</pubDate>
-      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/links/circulareconomy_ga/</guid>
-      <description>&lt;p&gt;&lt;a href=&#34;https://www.green-alliance.org.uk/resources/Building_a_circular_economy.pdf&#34;&gt;&lt;img src=&#34;https://scavengerlabs.org/links/images/circular_economy_pdf.jpg&#34; alt=&#34;Report from Green Alliance on Circular Economy&#34;&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.green-alliance.org.uk/resources/Building_a_circular_economy.pdf&#34;&gt;Report from Green Alliance on Circular Economy&lt;/a&gt;&lt;/p&gt;</description>
+      <guid>//localhost:1313/links/circulareconomy_ga/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://www.green-alliance.org.uk/resources/Building_a_circular_economy.pdf&#34;&gt;&lt;img src=&#34;//localhost:1313/links/images/circular_economy_pdf.jpg&#34; alt=&#34;Report from Green Alliance on Circular Economy&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.green-alliance.org.uk/resources/Building_a_circular_economy.pdf&#34;&gt;Report from Green Alliance on Circular Economy&lt;/a&gt;&lt;/p&gt;</description>
     </item>
-    
   </channel>
 </rss>

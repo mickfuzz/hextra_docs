@@ -1,48 +1,33 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>markdown on Scavenger Labs</title>
-    <link>https://scavengerlabs.org/tags/markdown/</link>
-    <description>Recent content in markdown on Scavenger Labs</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <managingEditor>admin@scavengerlabs.org.uk (Scavengerlabs)</managingEditor>
-    <webMaster>admin@scavengerlabs.org.uk (Scavengerlabs)</webMaster>
-    <lastBuildDate>Wed, 20 Feb 2019 00:00:00 +0000</lastBuildDate><atom:link href="https://scavengerlabs.org/tags/markdown/index.xml" rel="self" type="application/rss+xml" />
+    <title>Markdown on Scavenger Labs</title>
+    <link>//localhost:1313/tags/markdown/</link>
+    <description>Recent content in Markdown on Scavenger Labs</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Wed, 20 Feb 2019 00:00:00 +0000</lastBuildDate>
+    <atom:link href="//localhost:1313/tags/markdown/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Test markdown</title>
-      <link>https://scavengerlabs.org/sample-templates/1_template/</link>
+      <link>//localhost:1313/sample-templates/1_template/</link>
       <pubDate>Wed, 20 Feb 2019 00:00:00 +0000</pubDate>
-      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/sample-templates/1_template/</guid>
-      <description>You can write regular markdown here and Hugo will automatically convert it to a nice webpage. I strongly encourage you to take 5 minutes to learn how to write in markdown - it&amp;rsquo;ll teach you how to transform regular text into bold/italics/headings/tables/etc.
-Here is some bold text
-Here is a secondary heading Here&amp;rsquo;s a useless table:
-Number Next number Previous number Five Six Four Ten Eleven Nine Seven Eight Six Two Three One How about a yummy crepe?</description>
+      <guid>//localhost:1313/sample-templates/1_template/</guid>
+      <description>&lt;p&gt;You can write regular &lt;a href=&#34;http://markdowntutorial.com/&#34;&gt;markdown&lt;/a&gt; here and &lt;a href=&#34;https://gohugo.io&#34;&gt;Hugo&lt;/a&gt; will automatically convert it to a nice webpage.  I strongly encourage you to &lt;a href=&#34;http://markdowntutorial.com/&#34;&gt;take 5 minutes to learn how to write in markdown&lt;/a&gt; - it&amp;rsquo;ll teach you how to transform regular text into bold/italics/headings/tables/etc.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Here is some bold text&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;here-is-a-secondary-heading&#34;&gt;Here is a secondary heading&lt;/h2&gt;&#xA;&lt;p&gt;Here&amp;rsquo;s a useless table:&lt;/p&gt;&#xA;&lt;table&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th style=&#34;text-align: left&#34;&gt;Number&lt;/th&gt;&#xA;          &lt;th style=&#34;text-align: left&#34;&gt;Next number&lt;/th&gt;&#xA;          &lt;th style=&#34;text-align: left&#34;&gt;Previous number&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Five&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Six&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Four&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Ten&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Eleven&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Nine&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Seven&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Eight&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Six&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Two&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Three&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;One&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;p&gt;How about a yummy crepe?&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Test markdown</title>
-      <link>https://scavengerlabs.org/bundles/my-bundle-test/</link>
+      <link>//localhost:1313/bundles/my-bundle-test/</link>
       <pubDate>Fri, 20 Feb 2015 00:00:00 +0000</pubDate>
-      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/bundles/my-bundle-test/</guid>
-      <description>You can write regular markdown here and Hugo will automatically convert it to a nice webpage. I strongly encourage you to take 5 minutes to learn how to write in markdown - it&amp;rsquo;ll teach you how to transform regular text into bold/italics/headings/tables/etc.
-Here is some bold text
-Here is a secondary heading Here&amp;rsquo;s a useless table:
-Number Next number Previous number Five Six Four Ten Eleven Nine Seven Eight Six Two Three One How about a yummy crepe?</description>
+      <guid>//localhost:1313/bundles/my-bundle-test/</guid>
+      <description>&lt;p&gt;You can write regular &lt;a href=&#34;http://markdowntutorial.com/&#34;&gt;markdown&lt;/a&gt; here and &lt;a href=&#34;https://gohugo.io&#34;&gt;Hugo&lt;/a&gt; will automatically convert it to a nice webpage.  I strongly encourage you to &lt;a href=&#34;http://markdowntutorial.com/&#34;&gt;take 5 minutes to learn how to write in markdown&lt;/a&gt; - it&amp;rsquo;ll teach you how to transform regular text into bold/italics/headings/tables/etc.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Here is some bold text&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;here-is-a-secondary-heading&#34;&gt;Here is a secondary heading&lt;/h2&gt;&#xA;&lt;p&gt;Here&amp;rsquo;s a useless table:&lt;/p&gt;&#xA;&lt;table&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th style=&#34;text-align: left&#34;&gt;Number&lt;/th&gt;&#xA;          &lt;th style=&#34;text-align: left&#34;&gt;Next number&lt;/th&gt;&#xA;          &lt;th style=&#34;text-align: left&#34;&gt;Previous number&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Five&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Six&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Four&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Ten&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Eleven&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Nine&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Seven&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Eight&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Six&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Two&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Three&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;One&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;p&gt;How about a yummy crepe?&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Test markdown</title>
-      <link>https://scavengerlabs.org/sample-templates/2015-02-20-test-markdown/</link>
+      <link>//localhost:1313/sample-templates/2015-02-20-test-markdown/</link>
       <pubDate>Fri, 20 Feb 2015 00:00:00 +0000</pubDate>
-      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/sample-templates/2015-02-20-test-markdown/</guid>
-      <description>You can write regular markdown here and Hugo will automatically convert it to a nice webpage. I strongly encourage you to take 5 minutes to learn how to write in markdown - it&amp;rsquo;ll teach you how to transform regular text into bold/italics/headings/tables/etc.
-Here is some bold text
-Here is a secondary heading Here&amp;rsquo;s a useless table:
-Number Next number Previous number Five Six Four Ten Eleven Nine Seven Eight Six Two Three One How about a yummy crepe?</description>
+      <guid>//localhost:1313/sample-templates/2015-02-20-test-markdown/</guid>
+      <description>&lt;p&gt;You can write regular &lt;a href=&#34;http://markdowntutorial.com/&#34;&gt;markdown&lt;/a&gt; here and &lt;a href=&#34;https://gohugo.io&#34;&gt;Hugo&lt;/a&gt; will automatically convert it to a nice webpage.  I strongly encourage you to &lt;a href=&#34;http://markdowntutorial.com/&#34;&gt;take 5 minutes to learn how to write in markdown&lt;/a&gt; - it&amp;rsquo;ll teach you how to transform regular text into bold/italics/headings/tables/etc.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Here is some bold text&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;h2 id=&#34;here-is-a-secondary-heading&#34;&gt;Here is a secondary heading&lt;/h2&gt;&#xA;&lt;p&gt;Here&amp;rsquo;s a useless table:&lt;/p&gt;&#xA;&lt;table&gt;&#xA;  &lt;thead&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;th style=&#34;text-align: left&#34;&gt;Number&lt;/th&gt;&#xA;          &lt;th style=&#34;text-align: left&#34;&gt;Next number&lt;/th&gt;&#xA;          &lt;th style=&#34;text-align: left&#34;&gt;Previous number&lt;/th&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/thead&gt;&#xA;  &lt;tbody&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Five&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Six&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Four&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Ten&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Eleven&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Nine&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Seven&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Eight&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Six&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;      &lt;tr&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Two&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;Three&lt;/td&gt;&#xA;          &lt;td style=&#34;text-align: left&#34;&gt;One&lt;/td&gt;&#xA;      &lt;/tr&gt;&#xA;  &lt;/tbody&gt;&#xA;&lt;/table&gt;&#xA;&lt;p&gt;How about a yummy crepe?&lt;/p&gt;</description>
     </item>
-    
   </channel>
 </rss>

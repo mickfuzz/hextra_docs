@@ -1,32 +1,19 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>science on Scavenger Labs</title>
-    <link>https://scavengerlabs.org/tags/science/</link>
-    <description>Recent content in science on Scavenger Labs</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <managingEditor>admin@scavengerlabs.org.uk (Scavengerlabs)</managingEditor>
-    <webMaster>admin@scavengerlabs.org.uk (Scavengerlabs)</webMaster>
-    <lastBuildDate>Fri, 13 Aug 2021 00:00:00 +0000</lastBuildDate><atom:link href="https://scavengerlabs.org/tags/science/index.xml" rel="self" type="application/rss+xml" />
+    <title>Science on Scavenger Labs</title>
+    <link>//localhost:1313/tags/science/</link>
+    <description>Recent content in Science on Scavenger Labs</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Fri, 13 Aug 2021 00:00:00 +0000</lastBuildDate>
+    <atom:link href="//localhost:1313/tags/science/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>The Science Lab &amp; Game Making</title>
-      <link>https://scavengerlabs.org/post/home_ed_2021/</link>
+      <link>//localhost:1313/post/home_ed_2021/</link>
       <pubDate>Fri, 13 Aug 2021 00:00:00 +0000</pubDate>
-      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/post/home_ed_2021/</guid>
-      <description>&lt;p&gt;&lt;img src=&#34;https://scavengerlabs.org/post/images/workshop_promo/game_making_2.jpg&#34; alt=&#34; Game Making&#34;&gt;&lt;/p&gt;
-&lt;h3 id=&#34;home-education-workshops-starting-november-2021&#34;&gt;Home Education Workshops starting November 2021&lt;/h3&gt;
-&lt;p&gt;Scavenger Labs are offering a two partner workshops in our new education centre called &lt;a href=&#34;http://todmordenmakery.org.uk&#34;&gt;Todmorden Makery&lt;/a&gt;. The focus of both of these workshops is hands ons, inclusive and engaging approach to science and technology.&lt;/p&gt;
-&lt;ul&gt;
-&lt;li&gt;Age Range - 10-14&lt;/li&gt;
-&lt;li&gt;Dates: Mondays starting November 1st till 13th December&lt;/li&gt;
-&lt;li&gt;Cost per course - £95  for 7 sessions - (discount if you also book both £150)~&lt;/li&gt;
-&lt;li&gt;Location: Todmorden Makery in Todmorden College&lt;/li&gt;
-&lt;li&gt;Mondays 12.00 - 13.45 - Making and Coding (Game Making) - Making games together as a fantastic and fun way to learn real computer coding practices and hands-on making skills&lt;/li&gt;
-&lt;li&gt;Mondays 14.30 - 15.45 - The Science Lab -A series of introductory science workshops exploring key concepts in biology, chemistry and physics in a safe, fun and inclusive environment&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;button type=&#34;button&#34; onclick=&#34;location.href=&#39;https://scavengerlabs.org/post/home_ed_2021#how-to-book-on&#39;&#34; id=&#34;meeting&#34;&gt;Book a Home Ed Workshop&lt;/button&gt;&lt;/p&gt;</description>
+      <guid>//localhost:1313/post/home_ed_2021/</guid>
+      <description>&lt;p&gt;&lt;img src=&#34;//localhost:1313/post/images/workshop_promo/game_making_2.jpg&#34; alt=&#34; Game Making&#34;&gt;&lt;/p&gt;&#xA;&lt;h3 id=&#34;home-education-workshops-starting-november-2021&#34;&gt;Home Education Workshops starting November 2021&lt;/h3&gt;&#xA;&lt;p&gt;Scavenger Labs are offering a two partner workshops in our new education centre called &lt;a href=&#34;http://todmordenmakery.org.uk&#34;&gt;Todmorden Makery&lt;/a&gt;. The focus of both of these workshops is hands ons, inclusive and engaging approach to science and technology.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Age Range - 10-14&lt;/li&gt;&#xA;&lt;li&gt;Dates: Mondays starting November 1st till 13th December&lt;/li&gt;&#xA;&lt;li&gt;Cost per course - £95  for 7 sessions - (discount if you also book both £150)~&lt;/li&gt;&#xA;&lt;li&gt;Location: Todmorden Makery in Todmorden College&lt;/li&gt;&#xA;&lt;li&gt;Mondays 12.00 - 13.45 - Making and Coding (Game Making) - Making games together as a fantastic and fun way to learn real computer coding practices and hands-on making skills&lt;/li&gt;&#xA;&lt;li&gt;Mondays 14.30 - 15.45 - The Science Lab -A series of introductory science workshops exploring key concepts in biology, chemistry and physics in a safe, fun and inclusive environment&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;&lt;button type=&#34;button&#34; onclick=&#34;location.href=&#39;//localhost:1313/post/home_ed_2021#how-to-book-on&#39;&#34; id=&#34;meeting&#34;&gt;Book a Home Ed Workshop&lt;/button&gt;&lt;/p&gt;</description>
     </item>
-    
   </channel>
 </rss>

@@ -1,23 +1,19 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>global ewaste on Scavenger Labs</title>
-    <link>https://scavengerlabs.org/tags/global-ewaste/</link>
-    <description>Recent content in global ewaste on Scavenger Labs</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <managingEditor>admin@scavengerlabs.org.uk (Scavengerlabs)</managingEditor>
-    <webMaster>admin@scavengerlabs.org.uk (Scavengerlabs)</webMaster>
-    <lastBuildDate>Fri, 03 Jul 2020 00:00:00 +0000</lastBuildDate><atom:link href="https://scavengerlabs.org/tags/global-ewaste/index.xml" rel="self" type="application/rss+xml" />
+    <title>Global Ewaste on Scavenger Labs</title>
+    <link>//localhost:1313/tags/global-ewaste/</link>
+    <description>Recent content in Global Ewaste on Scavenger Labs</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Fri, 03 Jul 2020 00:00:00 +0000</lastBuildDate>
+    <atom:link href="//localhost:1313/tags/global-ewaste/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>The Global E-waste Monitor 2020</title>
-      <link>https://scavengerlabs.org/links/globalewaste/</link>
+      <link>//localhost:1313/links/globalewaste/</link>
       <pubDate>Fri, 03 Jul 2020 00:00:00 +0000</pubDate>
-      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/links/globalewaste/</guid>
-      <description>&lt;p&gt;&lt;a href=&#34;https://globalewaste.org/publications/&#34;&gt;&lt;img src=&#34;https://scavengerlabs.org/links/images/globalewaste.png&#34; alt=&#34;Global Ewaste Report&#34;&gt;&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://globalewaste.org/publications/&#34;&gt;The Global E-waste Monitor 2020 Quantities, flows and the circular economy potential&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;a href=&#34;https://www.theverge.com/21309776/record-amount-ewaste-2019-global-report-environment-health&#34;&gt;Article in the Verge&lt;/a&gt;&lt;/p&gt;</description>
+      <guid>//localhost:1313/links/globalewaste/</guid>
+      <description>&lt;p&gt;&lt;a href=&#34;https://globalewaste.org/publications/&#34;&gt;&lt;img src=&#34;//localhost:1313/links/images/globalewaste.png&#34; alt=&#34;Global Ewaste Report&#34;&gt;&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://globalewaste.org/publications/&#34;&gt;The Global E-waste Monitor 2020 Quantities, flows and the circular economy potential&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;a href=&#34;https://www.theverge.com/21309776/record-amount-ewaste-2019-global-report-environment-health&#34;&gt;Article in the Verge&lt;/a&gt;&lt;/p&gt;</description>
     </item>
-    
   </channel>
 </rss>

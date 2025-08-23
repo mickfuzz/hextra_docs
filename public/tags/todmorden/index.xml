@@ -1,292 +1,33 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>todmorden on Scavenger Labs</title>
-    <link>https://scavengerlabs.org/tags/todmorden/</link>
-    <description>Recent content in todmorden on Scavenger Labs</description>
-    <generator>Hugo -- gohugo.io</generator>
-    <managingEditor>admin@scavengerlabs.org.uk (Scavengerlabs)</managingEditor>
-    <webMaster>admin@scavengerlabs.org.uk (Scavengerlabs)</webMaster>
-    <lastBuildDate>Fri, 18 Jun 2021 00:00:00 +0000</lastBuildDate><atom:link href="https://scavengerlabs.org/tags/todmorden/index.xml" rel="self" type="application/rss+xml" />
+    <title>Todmorden on Scavenger Labs</title>
+    <link>//localhost:1313/tags/todmorden/</link>
+    <description>Recent content in Todmorden on Scavenger Labs</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Fri, 18 Jun 2021 00:00:00 +0000</lastBuildDate>
+    <atom:link href="//localhost:1313/tags/todmorden/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Todmorden Makery - a new maker space project</title>
-      <link>https://scavengerlabs.org/post/todmorden-makery/</link>
+      <link>//localhost:1313/post/todmorden-makery/</link>
       <pubDate>Fri, 18 Jun 2021 00:00:00 +0000</pubDate>
-      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/post/todmorden-makery/</guid>
-      <description>&lt;p&gt;&lt;img src=&#34;https://scavengerlabs.org/post/images/bike_repair.png&#34; alt=&#34;Image of the first Repair Cafe at the new Todmorden Makery workshop&#34;&gt;&lt;/p&gt;
-&lt;h4 id=&#34;press-release--for-immediate-release&#34;&gt;Press Release – For immediate Release&lt;/h4&gt;
-&lt;h2 id=&#34;todmorden-makery-a-big-thank-you-to-todmorden&#34;&gt;Todmorden Makery A Big Thank You to Todmorden&lt;/h2&gt;
-&lt;p&gt;&lt;em&gt;We have been awarded Town Council grant funding to establish&lt;/em&gt; &lt;em&gt;a community workshop located in Todmorden Community College.&lt;/em&gt;&lt;/p&gt;
-&lt;p&gt;Following the success of the pre-covid monthly Repair Café , Mick Chesterman decided more could be done to create a long-term space for people to make, create and repair, as well as provide a home for like-minded community focused projects.&lt;/p&gt;
-&lt;p&gt;Mick said&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;“Todmorden Makery is a community workshop for repairing and making all manner of things located in Todmorden Community College. One of the leading contributions to climate gas emissions are the textile and electronics industries. This project encourages repairing objects, sharing tools and spreading knowledge of repairing.&lt;/p&gt;
-&lt;/blockquote&gt;</description>
+      <guid>//localhost:1313/post/todmorden-makery/</guid>
+      <description>&lt;p&gt;&lt;img src=&#34;//localhost:1313/post/images/bike_repair.png&#34; alt=&#34;Image of the first Repair Cafe at the new Todmorden Makery workshop&#34;&gt;&lt;/p&gt;&#xA;&lt;h4 id=&#34;press-release--for-immediate-release&#34;&gt;Press Release – For immediate Release&lt;/h4&gt;&#xA;&lt;h2 id=&#34;todmorden-makery-a-big-thank-you-to-todmorden&#34;&gt;Todmorden Makery A Big Thank You to Todmorden&lt;/h2&gt;&#xA;&lt;p&gt;&lt;em&gt;We have been awarded Town Council grant funding to establish&lt;/em&gt; &lt;em&gt;a community workshop located in Todmorden Community College.&lt;/em&gt;&lt;/p&gt;&#xA;&lt;p&gt;Following the success of the pre-covid monthly Repair Café , Mick Chesterman decided more could be done to create a long-term space for people to make, create and repair, as well as provide a home for like-minded community focused projects.&lt;/p&gt;&#xA;&lt;p&gt;Mick said&lt;/p&gt;&#xA;&lt;blockquote&gt;&#xA;&lt;p&gt;“Todmorden Makery is a community workshop for repairing and making all manner of things located in Todmorden Community College. One of the leading contributions to climate gas emissions are the textile and electronics industries. This project encourages repairing objects, sharing tools and spreading knowledge of repairing.&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
     </item>
-    
     <item>
       <title>Repair Cafe Feb 2020 Photos</title>
-      <link>https://scavengerlabs.org/post/repair_cafe_feb_2020_photos/</link>
+      <link>//localhost:1313/post/repair_cafe_feb_2020_photos/</link>
       <pubDate>Sun, 23 Feb 2020 00:00:00 +0000</pubDate>
-      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/post/repair_cafe_feb_2020_photos/</guid>
-      <description>&lt;p&gt;Photo Gallery of second repair cafe in Todmorden Feb 2020.&lt;/p&gt;
-
-
-
-&lt;div class=&#34;gallery caption-position-bottom caption-effect-fade hover-effect-zoom hover-transition&#34; itemscope itemtype=&#34;http://schema.org/ImageGallery&#34;&gt;
-	  
-  
-  &lt;link rel=&#34;stylesheet&#34; href=&#34;https://scavengerlabs.org/css/hugo-easy-gallery.css&#34; /&gt;
-  &lt;div class=&#34;box&#34; &gt;
-    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
-      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc2/IMG_5817.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5817.JPG&#34; /&gt;
-      &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5817.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
-    &lt;/figure&gt;
-  &lt;/div&gt;
-
-  
-  
-  &lt;div class=&#34;box&#34; &gt;
-    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
-      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc2/IMG_5818.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5818.JPG&#34; /&gt;
-      &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5818.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
-    &lt;/figure&gt;
-  &lt;/div&gt;
-
-  
-  
-  &lt;div class=&#34;box&#34; &gt;
-    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
-      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc2/IMG_5824.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5824.JPG&#34; /&gt;
-      &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5824.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
-    &lt;/figure&gt;
-  &lt;/div&gt;
-
-  
-  
-  &lt;div class=&#34;box&#34; &gt;
-    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
-      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc2/IMG_5826.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5826.JPG&#34; /&gt;
-      &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5826.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
-    &lt;/figure&gt;
-  &lt;/div&gt;
-
-  
-  
-  &lt;div class=&#34;box&#34; &gt;
-    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
-      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc2/IMG_5831.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5831.JPG&#34; /&gt;
-      &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5831.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
-    &lt;/figure&gt;
-  &lt;/div&gt;
-
-  
-  
-  &lt;div class=&#34;box&#34; &gt;
-    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
-      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc2/IMG_5835.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5835.JPG&#34; /&gt;
-      &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5835.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
-    &lt;/figure&gt;
-  &lt;/div&gt;
-
-  
-  
-  &lt;div class=&#34;box&#34; &gt;
-    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
-      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc2/IMG_5840.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5840.JPG&#34; /&gt;
-      &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5840.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
-    &lt;/figure&gt;
-  &lt;/div&gt;
-
-  
-  
-  &lt;div class=&#34;box&#34; &gt;
-    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
-      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc2/IMG_5850.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5850.JPG&#34; /&gt;
-      &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5850.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
-    &lt;/figure&gt;
-  &lt;/div&gt;
-
-  
-  
-  &lt;div class=&#34;box&#34; &gt;
-    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
-      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc2/IMG_5855.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5855.JPG&#34; /&gt;
-      &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5855.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
-    &lt;/figure&gt;
-  &lt;/div&gt;
-
-  
-  
-  &lt;div class=&#34;box&#34; &gt;
-    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
-      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc2/IMG_5857.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5857.JPG&#34; /&gt;
-      &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc2/IMG_5857.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
-    &lt;/figure&gt;
-  &lt;/div&gt;
-
-
-&lt;/div&gt;</description>
+      <guid>//localhost:1313/post/repair_cafe_feb_2020_photos/</guid>
+      <description>&lt;p&gt;Photo Gallery of second repair cafe in Todmorden Feb 2020.&lt;/p&gt;&#xA;&#xA;&#xA;&#xA;&lt;div class=&#34;gallery caption-position-bottom caption-effect-fade hover-effect-zoom hover-transition&#34; itemscope itemtype=&#34;http://schema.org/ImageGallery&#34;&gt;&#xA;&#x9;  &#xA;  &#xA;  &lt;link rel=&#34;stylesheet&#34; href=&#34;//localhost:1313/css/hugo-easy-gallery.css&#34; /&gt;&#xA;  &lt;div class=&#34;box&#34; &gt;&#xA;    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;&#xA;      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc2/IMG_5817.JPG&#39;);&#34;&gt;&#xA;        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;//localhost:1313/post/images/todrc2/IMG_5817.JPG&#34; /&gt;&#xA;      &lt;/div&gt;&#xA;      &lt;a href=&#34;//localhost:1313/post/images/todrc2/IMG_5817.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;&#xA;    &lt;/figure&gt;&#xA;  &lt;/div&gt;&#xA;&#xA;  &#xA;  &#xA;  &lt;div class=&#34;box&#34; &gt;&#xA;    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;&#xA;      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc2/IMG_5818.JPG&#39;);&#34;&gt;&#xA;        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;//localhost:1313/post/images/todrc2/IMG_5818.JPG&#34; /&gt;&#xA;      &lt;/div&gt;&#xA;      &lt;a href=&#34;//localhost:1313/post/images/todrc2/IMG_5818.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;&#xA;    &lt;/figure&gt;&#xA;  &lt;/div&gt;&#xA;&#xA;  &#xA;  &#xA;  &lt;div class=&#34;box&#34; &gt;&#xA;    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;&#xA;      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc2/IMG_5824.JPG&#39;);&#34;&gt;&#xA;        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;//localhost:1313/post/images/todrc2/IMG_5824.JPG&#34; /&gt;&#xA;      &lt;/div&gt;&#xA;      &lt;a href=&#34;//localhost:1313/post/images/todrc2/IMG_5824.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;&#xA;    &lt;/figure&gt;&#xA;  &lt;/div&gt;&#xA;&#xA;  &#xA;  &#xA;  &lt;div class=&#34;box&#34; &gt;&#xA;    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;&#xA;      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc2/IMG_5826.JPG&#39;);&#34;&gt;&#xA;        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;//localhost:1313/post/images/todrc2/IMG_5826.JPG&#34; /&gt;&#xA;      &lt;/div&gt;&#xA;      &lt;a href=&#34;//localhost:1313/post/images/todrc2/IMG_5826.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;&#xA;    &lt;/figure&gt;&#xA;  &lt;/div&gt;&#xA;&#xA;  &#xA;  &#xA;  &lt;div class=&#34;box&#34; &gt;&#xA;    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;&#xA;      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc2/IMG_5831.JPG&#39;);&#34;&gt;&#xA;        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;//localhost:1313/post/images/todrc2/IMG_5831.JPG&#34; /&gt;&#xA;      &lt;/div&gt;&#xA;      &lt;a href=&#34;//localhost:1313/post/images/todrc2/IMG_5831.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;&#xA;    &lt;/figure&gt;&#xA;  &lt;/div&gt;&#xA;&#xA;  &#xA;  &#xA;  &lt;div class=&#34;box&#34; &gt;&#xA;    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;&#xA;      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc2/IMG_5835.JPG&#39;);&#34;&gt;&#xA;        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;//localhost:1313/post/images/todrc2/IMG_5835.JPG&#34; /&gt;&#xA;      &lt;/div&gt;&#xA;      &lt;a href=&#34;//localhost:1313/post/images/todrc2/IMG_5835.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;&#xA;    &lt;/figure&gt;&#xA;  &lt;/div&gt;&#xA;&#xA;  &#xA;  &#xA;  &lt;div class=&#34;box&#34; &gt;&#xA;    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;&#xA;      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc2/IMG_5840.JPG&#39;);&#34;&gt;&#xA;        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;//localhost:1313/post/images/todrc2/IMG_5840.JPG&#34; /&gt;&#xA;      &lt;/div&gt;&#xA;      &lt;a href=&#34;//localhost:1313/post/images/todrc2/IMG_5840.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;&#xA;    &lt;/figure&gt;&#xA;  &lt;/div&gt;&#xA;&#xA;  &#xA;  &#xA;  &lt;div class=&#34;box&#34; &gt;&#xA;    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;&#xA;      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc2/IMG_5850.JPG&#39;);&#34;&gt;&#xA;        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;//localhost:1313/post/images/todrc2/IMG_5850.JPG&#34; /&gt;&#xA;      &lt;/div&gt;&#xA;      &lt;a href=&#34;//localhost:1313/post/images/todrc2/IMG_5850.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;&#xA;    &lt;/figure&gt;&#xA;  &lt;/div&gt;&#xA;&#xA;  &#xA;  &#xA;  &lt;div class=&#34;box&#34; &gt;&#xA;    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;&#xA;      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc2/IMG_5855.JPG&#39;);&#34;&gt;&#xA;        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;//localhost:1313/post/images/todrc2/IMG_5855.JPG&#34; /&gt;&#xA;      &lt;/div&gt;&#xA;      &lt;a href=&#34;//localhost:1313/post/images/todrc2/IMG_5855.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;&#xA;    &lt;/figure&gt;&#xA;  &lt;/div&gt;&#xA;&#xA;  &#xA;  &#xA;  &lt;div class=&#34;box&#34; &gt;&#xA;    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;&#xA;      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc2/IMG_5857.JPG&#39;);&#34;&gt;&#xA;        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;//localhost:1313/post/images/todrc2/IMG_5857.JPG&#34; /&gt;&#xA;      &lt;/div&gt;&#xA;      &lt;a href=&#34;//localhost:1313/post/images/todrc2/IMG_5857.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;&#xA;    &lt;/figure&gt;&#xA;  &lt;/div&gt;&#xA;&#xA;&#xA;&lt;/div&gt;</description>
     </item>
-    
     <item>
       <title>Photo Gallery of first repair cafe in Todmorden</title>
-      <link>https://scavengerlabs.org/post/repair_cafe_nov_2019_photos/</link>
+      <link>//localhost:1313/post/repair_cafe_nov_2019_photos/</link>
       <pubDate>Wed, 23 Oct 2019 00:00:00 +0000</pubDate>
-      <author>admin@scavengerlabs.org.uk (Scavengerlabs)</author>
-      <guid>https://scavengerlabs.org/post/repair_cafe_nov_2019_photos/</guid>
-      <description>&lt;p&gt;Photo Gallery of first repair cafe in Todmorden 23rd Nov 2019.&lt;/p&gt;
-
-
-
-&lt;div class=&#34;gallery caption-position-bottom caption-effect-fade hover-effect-zoom hover-transition&#34; itemscope itemtype=&#34;http://schema.org/ImageGallery&#34;&gt;
-	  
-  
-  &lt;link rel=&#34;stylesheet&#34; href=&#34;https://scavengerlabs.org/css/hugo-easy-gallery.css&#34; /&gt;
-  &lt;div class=&#34;box&#34; &gt;
-    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
-      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc1/IMG_5714.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5714.JPG&#34; /&gt;
-      &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5714.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
-    &lt;/figure&gt;
-  &lt;/div&gt;
-
-  
-  
-  &lt;div class=&#34;box&#34; &gt;
-    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
-      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc1/IMG_5715.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5715.JPG&#34; /&gt;
-      &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5715.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
-    &lt;/figure&gt;
-  &lt;/div&gt;
-
-  
-  
-  &lt;div class=&#34;box&#34; &gt;
-    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
-      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc1/IMG_5721.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5721.JPG&#34; /&gt;
-      &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5721.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
-    &lt;/figure&gt;
-  &lt;/div&gt;
-
-  
-  
-  &lt;div class=&#34;box&#34; &gt;
-    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
-      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc1/IMG_5724.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5724.JPG&#34; /&gt;
-      &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5724.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
-    &lt;/figure&gt;
-  &lt;/div&gt;
-
-  
-  
-  &lt;div class=&#34;box&#34; &gt;
-    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
-      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc1/IMG_5727.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5727.JPG&#34; /&gt;
-      &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5727.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
-    &lt;/figure&gt;
-  &lt;/div&gt;
-
-  
-  
-  &lt;div class=&#34;box&#34; &gt;
-    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
-      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc1/IMG_5731.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5731.JPG&#34; /&gt;
-      &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5731.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
-    &lt;/figure&gt;
-  &lt;/div&gt;
-
-  
-  
-  &lt;div class=&#34;box&#34; &gt;
-    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
-      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc1/IMG_5732.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5732.JPG&#34; /&gt;
-      &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5732.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
-    &lt;/figure&gt;
-  &lt;/div&gt;
-
-  
-  
-  &lt;div class=&#34;box&#34; &gt;
-    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
-      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc1/IMG_5737.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5737.JPG&#34; /&gt;
-      &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5737.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
-    &lt;/figure&gt;
-  &lt;/div&gt;
-
-  
-  
-  &lt;div class=&#34;box&#34; &gt;
-    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
-      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc1/IMG_5741.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5741.JPG&#34; /&gt;
-      &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5741.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
-    &lt;/figure&gt;
-  &lt;/div&gt;
-
-  
-  
-  &lt;div class=&#34;box&#34; &gt;
-    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
-      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc1/IMG_5743.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5743.JPG&#34; /&gt;
-      &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5743.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
-    &lt;/figure&gt;
-  &lt;/div&gt;
-
-  
-  
-  &lt;div class=&#34;box&#34; &gt;
-    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;
-      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc1/IMG_5747.JPG&#39;);&#34;&gt;
-        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5747.JPG&#34; /&gt;
-      &lt;/div&gt;
-      &lt;a href=&#34;https://scavengerlabs.org/post/images/todrc1/IMG_5747.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;
-    &lt;/figure&gt;
-  &lt;/div&gt;
-
-
-&lt;/div&gt;</description>
+      <guid>//localhost:1313/post/repair_cafe_nov_2019_photos/</guid>
+      <description>&lt;p&gt;Photo Gallery of first repair cafe in Todmorden 23rd Nov 2019.&lt;/p&gt;&#xA;&#xA;&#xA;&#xA;&lt;div class=&#34;gallery caption-position-bottom caption-effect-fade hover-effect-zoom hover-transition&#34; itemscope itemtype=&#34;http://schema.org/ImageGallery&#34;&gt;&#xA;&#x9;  &#xA;  &#xA;  &lt;link rel=&#34;stylesheet&#34; href=&#34;//localhost:1313/css/hugo-easy-gallery.css&#34; /&gt;&#xA;  &lt;div class=&#34;box&#34; &gt;&#xA;    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;&#xA;      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc1/IMG_5714.JPG&#39;);&#34;&gt;&#xA;        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;//localhost:1313/post/images/todrc1/IMG_5714.JPG&#34; /&gt;&#xA;      &lt;/div&gt;&#xA;      &lt;a href=&#34;//localhost:1313/post/images/todrc1/IMG_5714.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;&#xA;    &lt;/figure&gt;&#xA;  &lt;/div&gt;&#xA;&#xA;  &#xA;  &#xA;  &lt;div class=&#34;box&#34; &gt;&#xA;    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;&#xA;      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc1/IMG_5715.JPG&#39;);&#34;&gt;&#xA;        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;//localhost:1313/post/images/todrc1/IMG_5715.JPG&#34; /&gt;&#xA;      &lt;/div&gt;&#xA;      &lt;a href=&#34;//localhost:1313/post/images/todrc1/IMG_5715.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;&#xA;    &lt;/figure&gt;&#xA;  &lt;/div&gt;&#xA;&#xA;  &#xA;  &#xA;  &lt;div class=&#34;box&#34; &gt;&#xA;    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;&#xA;      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc1/IMG_5721.JPG&#39;);&#34;&gt;&#xA;        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;//localhost:1313/post/images/todrc1/IMG_5721.JPG&#34; /&gt;&#xA;      &lt;/div&gt;&#xA;      &lt;a href=&#34;//localhost:1313/post/images/todrc1/IMG_5721.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;&#xA;    &lt;/figure&gt;&#xA;  &lt;/div&gt;&#xA;&#xA;  &#xA;  &#xA;  &lt;div class=&#34;box&#34; &gt;&#xA;    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;&#xA;      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc1/IMG_5724.JPG&#39;);&#34;&gt;&#xA;        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;//localhost:1313/post/images/todrc1/IMG_5724.JPG&#34; /&gt;&#xA;      &lt;/div&gt;&#xA;      &lt;a href=&#34;//localhost:1313/post/images/todrc1/IMG_5724.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;&#xA;    &lt;/figure&gt;&#xA;  &lt;/div&gt;&#xA;&#xA;  &#xA;  &#xA;  &lt;div class=&#34;box&#34; &gt;&#xA;    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;&#xA;      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc1/IMG_5727.JPG&#39;);&#34;&gt;&#xA;        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;//localhost:1313/post/images/todrc1/IMG_5727.JPG&#34; /&gt;&#xA;      &lt;/div&gt;&#xA;      &lt;a href=&#34;//localhost:1313/post/images/todrc1/IMG_5727.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;&#xA;    &lt;/figure&gt;&#xA;  &lt;/div&gt;&#xA;&#xA;  &#xA;  &#xA;  &lt;div class=&#34;box&#34; &gt;&#xA;    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;&#xA;      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc1/IMG_5731.JPG&#39;);&#34;&gt;&#xA;        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;//localhost:1313/post/images/todrc1/IMG_5731.JPG&#34; /&gt;&#xA;      &lt;/div&gt;&#xA;      &lt;a href=&#34;//localhost:1313/post/images/todrc1/IMG_5731.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;&#xA;    &lt;/figure&gt;&#xA;  &lt;/div&gt;&#xA;&#xA;  &#xA;  &#xA;  &lt;div class=&#34;box&#34; &gt;&#xA;    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;&#xA;      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc1/IMG_5732.JPG&#39;);&#34;&gt;&#xA;        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;//localhost:1313/post/images/todrc1/IMG_5732.JPG&#34; /&gt;&#xA;      &lt;/div&gt;&#xA;      &lt;a href=&#34;//localhost:1313/post/images/todrc1/IMG_5732.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;&#xA;    &lt;/figure&gt;&#xA;  &lt;/div&gt;&#xA;&#xA;  &#xA;  &#xA;  &lt;div class=&#34;box&#34; &gt;&#xA;    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;&#xA;      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc1/IMG_5737.JPG&#39;);&#34;&gt;&#xA;        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;//localhost:1313/post/images/todrc1/IMG_5737.JPG&#34; /&gt;&#xA;      &lt;/div&gt;&#xA;      &lt;a href=&#34;//localhost:1313/post/images/todrc1/IMG_5737.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;&#xA;    &lt;/figure&gt;&#xA;  &lt;/div&gt;&#xA;&#xA;  &#xA;  &#xA;  &lt;div class=&#34;box&#34; &gt;&#xA;    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;&#xA;      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc1/IMG_5741.JPG&#39;);&#34;&gt;&#xA;        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;//localhost:1313/post/images/todrc1/IMG_5741.JPG&#34; /&gt;&#xA;      &lt;/div&gt;&#xA;      &lt;a href=&#34;//localhost:1313/post/images/todrc1/IMG_5741.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;&#xA;    &lt;/figure&gt;&#xA;  &lt;/div&gt;&#xA;&#xA;  &#xA;  &#xA;  &lt;div class=&#34;box&#34; &gt;&#xA;    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;&#xA;      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc1/IMG_5743.JPG&#39;);&#34;&gt;&#xA;        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;//localhost:1313/post/images/todrc1/IMG_5743.JPG&#34; /&gt;&#xA;      &lt;/div&gt;&#xA;      &lt;a href=&#34;//localhost:1313/post/images/todrc1/IMG_5743.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;&#xA;    &lt;/figure&gt;&#xA;  &lt;/div&gt;&#xA;&#xA;  &#xA;  &#xA;  &lt;div class=&#34;box&#34; &gt;&#xA;    &lt;figure  itemprop=&#34;associatedMedia&#34; itemscope itemtype=&#34;http://schema.org/ImageObject&#34;&gt;&#xA;      &lt;div class=&#34;img&#34; style=&#34;background-image: url(&#39;/post/images/todrc1/IMG_5747.JPG&#39;);&#34;&gt;&#xA;        &lt;img itemprop=&#34;thumbnail&#34; src=&#34;//localhost:1313/post/images/todrc1/IMG_5747.JPG&#34; /&gt;&#xA;      &lt;/div&gt;&#xA;      &lt;a href=&#34;//localhost:1313/post/images/todrc1/IMG_5747.JPG&#34; itemprop=&#34;contentUrl&#34;&gt;&lt;/a&gt;&#xA;    &lt;/figure&gt;&#xA;  &lt;/div&gt;&#xA;&#xA;&#xA;&lt;/div&gt;</description>
     </item>
-    
   </channel>
 </rss>
