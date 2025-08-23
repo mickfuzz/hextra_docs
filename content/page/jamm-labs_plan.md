@@ -118,25 +118,39 @@ We provide consultation and hands-on support for institutional partners.
 
 ## Funding Strategy
 
-### Through Partnerships
+### Funding through institutional partnerships
 
 - Collaborate with like-minded organisations to co-create resources and deliver training and mentoring
 
-### Through Funding
+### Leading local and community funding applications
 
-- **Small-scale grants (£3–5K)**: Local youth and family engagement (e.g. Todmorden Makery model)
-- **Larger grants**: £200K bid to Reaching Communities (2026–2027) supported by strong community evidence and evaluation
+Scavenger Labs C.I.C has infrastructure in place and a track record of undertaking successful projects via funding applications from community and lottery sources. For the JAMM Labs venture we are working with two tiers of funding.
 
-### Direct Payment
+**Smaller-scale grants (£500–£5000)**: Local foundations and local government grants are suitable for us to develop and deliver workshops independently or with community partners in the area of youth and family engagement. This follows the funding model of the founding and development of Todmorden Makery.
 
-Direct payment from families for workshops and events. We will aim to keep workshops affordable and ideally subsidise this aspect of our work through some of other funding strategies.
+**Larger scale grants:** We are working towards a larger grant to allow us some incubation time to put in place practices documentation of our practices and dissemination of resources via events, networking and online publication. Suitable funds identified include: Reaching Communities Lottery Fund, Heritage Lottery and Network for Social Change.
+
+### Direct delivery to families and young people
+
+Direct payment from families for workshops and events.
+
+We will aim to keep workshops affordable and ideally subsidise this aspect of our work through some of other funding strategies.
 
 
-## Marketing and Identity
+## Marketing, Brand and Identity
 
-- Cute & Cheeky branding with media-savvy animal mascots
+Our marketing and brand identity for JAMM labs should reflect our ethos (see above). We have a strong focus on participant co-creation and participants being able to incorporate their interests and identity. We are playful but also productive, dealing with serious subjects but not taking ourselves too seriously. We engage with science and technology but we are not in thrall to it.  Some ideas follow for brand identity.
+
+- Cute & cheeky branding with media-savvy animal, fruit and vegetable mascots
 - Game related imagery of pixel art / controllers
-- Strong focus on participant co-creation and narrative building
+
+In terms of marketing, we hope our activities themselves and the resulting word of mouth will drive engagement with what we offer. However, in addition the following activities are relevant to kick start that process.
+
+- An announcement email list for marketing
+- Stalls and talks at relevant networking events
+- Social media presence, via sharing photos and video of activities, and links to resources, especially in Home Education groups.
+- A podcast exploring informal and community education.
+- A series of Linked in posts with content focused for academic partners, and links to relevant academic blogs and publications.
 
 
 ## Timeline
@@ -159,7 +173,9 @@ Direct payment from families for workshops and events. We will aim to keep works
   - Reflect and iterate through advisor feedback and funding cycles
 
 
-## Related Freelance Work by Jamm Labs Directors
+## Related work by Scavenger Labs and freelance work by JAMM Labs Directors
+
+JAMM Labs is focused on informal education and pedagogy. Related work within partner organisations is outlined below.
 
 - Collaborative research, delivery and resource authoring work is delivered through Scavenger Labs C.I.C.
 
