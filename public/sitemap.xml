@@ -2,22 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://gitlab.io/flossmanuals/docs-io/categories/</loc>
+    <loc>/categories/</loc>
   </url><url>
-    <loc>https://gitlab.io/flossmanuals/docs-io/docs/first-page/</loc>
+    <loc>/docs/first-page/</loc>
   </url><url>
-    <loc>https://gitlab.io/flossmanuals/docs-io/docs/</loc>
+    <loc>/docs/folder/</loc>
   </url><url>
-    <loc>https://gitlab.io/flossmanuals/docs-io/docs/folder/</loc>
+    <loc>/docs/folder/leaf/</loc>
   </url><url>
-    <loc>https://gitlab.io/flossmanuals/docs-io/docs/folder/leaf/</loc>
+    <loc>/docs/</loc>
   </url><url>
-    <loc>https://gitlab.io/flossmanuals/docs-io/docs/test/</loc>
+    <loc>/docs/test/</loc>
   </url><url>
-    <loc>https://gitlab.io/flossmanuals/docs-io/docs/test2/</loc>
+    <loc>/docs/test2/</loc>
   </url><url>
-    <loc>https://gitlab.io/flossmanuals/docs-io/</loc>
+    <loc>/</loc>
   </url><url>
-    <loc>https://gitlab.io/flossmanuals/docs-io/tags/</loc>
+    <loc>/tags/</loc>
   </url>
 </urlset>

@@ -1,4 +1,5 @@
-baseURL: https://gitlab.io/flossmanuals/docs-io
+#baseURL: https://gitlab.io/flossmanuals/docs-io/
 languageCode: en-gb
 title: My Docs
 theme: hextra
+# relativeURLs: false
